@@ -49,6 +49,7 @@ Kodlar kitaptaki uygulama sırasına ve derste ilerleyeceğimiz konulara göre a
 11. 🧭 [11 Labirent Robot](Arduino_Kodlari/11_Labirent_Robot/README.md)
 12. 🏁 [12 Mini Sumo Robot](Arduino_Kodlari/12_Mini_Sumo_Robot/README.md)
 13. 📱 [13 Bluetooth Kontrollu Robot](Arduino_Kodlari/13_Bluetooth_Kontrollu_Robot/README.md)
+14. 🔎 [14 MQ-2 Gaz Sensörü Uygulamaları](Arduino_Kodlari/14_MQ2_Gaz_Sensoru_Uygulamalari/README.md)
 
 ## 🧭 Öğrenciler için yol haritası
 

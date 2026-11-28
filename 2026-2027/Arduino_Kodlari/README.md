@@ -26,6 +26,7 @@ Bu klasorde kodlar konularina gore ayrilmistir. Boylece aradiginiz uygulamayi da
 - `11_Labirent_Robot`: Duvar takip ve labirent cozme.
 - `12_Mini_Sumo_Robot`: Mini sumo robot taktikleri.
 - `13_Bluetooth_Kontrollu_Robot`: Telefon veya Bluetooth ile robot kontrolu.
+- [14 MQ-2 Gaz Sensörü Uygulamaları](14_MQ2_Gaz_Sensoru_Uygulamalari/README.md): LED testi, analog sensör okuma ve gaz uyarısı.
 
 ## ✅ Şu anda hazır olan örnekler
 
@@ -42,6 +43,7 @@ Bu klasorde kodlar konularina gore ayrilmistir. Boylece aradiginiz uygulamayi da
 - Labirent robot: 1 ornek
 - Mini sumo robot: 1 ornek
 - Bluetooth kontrollu robot: 1 ornek
+- MQ-2 gaz sensörü: 3 örnek
 
 ## 🧭 Nasıl kullanılır?
 
