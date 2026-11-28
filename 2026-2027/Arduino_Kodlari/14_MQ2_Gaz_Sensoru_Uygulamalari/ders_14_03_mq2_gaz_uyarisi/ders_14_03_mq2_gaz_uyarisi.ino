@@ -1,4 +1,6 @@
 // Ders 14, adım 3. Sensör değerine göre LED'leri ve buzzer'ı çalıştır.
+// int bir tam sayı saklar. Bu sayı program içinde değiştirilebilir.
+// const int bir tam sayıyı sabit tutar. Pinleri ve eşikleri böyle tanımlıyoruz.
 const int sensorPini = A0;
 const int led11 = 11;
 const int led12 = 12;
@@ -23,6 +25,7 @@ void setup() {
 }
 
 void loop() {
+  // Her turda sensörden gelen yeni tam sayıyı int değişkenine al.
   int gazDegeri = analogRead(sensorPini);
   Serial.print("MQ-2 degeri: ");
   Serial.println(gazDegeri);
