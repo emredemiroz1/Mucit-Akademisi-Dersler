@@ -47,7 +47,7 @@ Karta **USB’den** güç ver. Ek devre gerekmez.
 
 1. Kodu açıp `AG_ADI` ve `AG_SIFRESI` değerlerine **2,4 GHz** ev ağının adını ve şifresini yaz. Gerçek şifreni yalnızca kendi bilgisayarındaki kopyaya yaz.
 2. Kodu yükle ve **Seri Monitör**’ü 115200 baud’da aç. Kart yaklaşık 20 saniyeye kadar Wi-Fi bağlantısını bekler.
-3. **Wi-Fi tamam!** satırında kartın yerel IP adresini görürsün. Ardından kart, internet erişimini denemek için `example.com` adresine TCP bağlantısı açmayı dener. İkinci mesaj internet testinin sonucunu gösterir. [Espressif Wi-Fi istasyon modu](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/wifi.html#wi-fista)
+3. **Wi-Fi tamam!** satırında kartın yerel IP adresini görürsün. Ardından kart, internet erişimini denemek için `example.com` adresine TCP bağlantısı açmayı dener. İkinci mesaj internet testinin sonucunu gösterir. [Espressif Wi-Fi istasyon modu](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/wifi.html#wifista)
 
 **İpucu.** Bağlanamazsa 2,4 GHz bandını, ağ adını ve şifreyi kontrol edip kartı yeniden başlat. Şifreni yazdığın dosyayı internete yükleme.
 
@@ -64,8 +64,8 @@ Karta **USB’den** güç ver. Ek devre gerekmez.
 ![Tek SG90 servo için sinyal, ayrı 5 V besleme ve ortak GND bağlantısı](gorseller/sg90-test.svg)
 
 1. Servo kolunu motorun miline takmadan bağlantıları hazırla.
-2. Kartı USB ile besle ve testi yükle. Servo beslemesini aç.
-3. Motor önce 90° merkez komutunu alır. Sonra **70° → 90° → 110° → 90°** döngüsünü yapar. Değerler komut açısıdır, gerçek hareket motoruna göre değişebilir.
+2. Kartı USB ile besle ve testi yükle. Servo beslemesini aç, ardından kartın **EN/RESET** düğmesine bas.
+3. Motor yeni açılışta 90° merkez komutunu alır. Sonra **70° → 90° → 110° → 90°** döngüsünü yapar. Değerler komut açısıdır, gerçek hareket motoruna göre değişebilir.
 4. Robot kolu monte etmeden önce **dört servoyu da** aynı yöntemle birer birer dene.
 
 ## 🤖 6 · Dört SG90 ile telefon kontrollü robot kol
