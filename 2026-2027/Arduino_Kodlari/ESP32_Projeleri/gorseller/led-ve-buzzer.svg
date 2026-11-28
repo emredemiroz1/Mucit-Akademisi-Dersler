@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 380" role="img" aria-labelledby="baslik">
+  <title id="baslik">GPIO23 üzerinden LED ve GPIO18 üzerinden pasif piezo buzzer bağlantısı</title>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="0" y="0" width="1040" height="380" rx="25" fill="#eef3fe" stroke="none" />
+    <text x="35" y="54" font-size="31" fill="#172347" font-weight="600" text-anchor="start">LED ve buzzer bağlantıları</text>
+    <text x="35" y="87" font-size="20" fill="#405172" font-weight="500" text-anchor="start">Bu iki deneyde NodeMCU-32S’ye USB’den güç ver.</text>
+    <rect x="35" y="114" width="475" height="230" rx="19" fill="#fff" stroke="#d9e3f3" />
+    <rect x="530" y="114" width="475" height="230" rx="19" fill="#fff" stroke="#d9e3f3" />
+    <text x="58" y="153" font-size="25" fill="#172347" font-weight="600" text-anchor="start">Harici LED</text>
+    <text x="553" y="153" font-size="25" fill="#172347" font-weight="600" text-anchor="start">Pasif piezo buzzer</text>
+    <rect x="59" y="187" width="100" height="47" rx="10" fill="#e7e7ff" stroke="none" />
+    <text x="109" y="217" font-size="19" fill="#4337b6" font-weight="750" text-anchor="middle">GPIO23</text>
+    <rect x="55" y="264" width="107" height="43" rx="10" fill="#f0e7e2" stroke="none" />
+    <text x="108" y="291" font-size="19" fill="#643c31" font-weight="750" text-anchor="middle">GND</text>
+    <path d="M159 210H195L201 202L211 218L221 202L231 218L241 202L247 210H293" fill="none" stroke="#4636b2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M162 286H405V210H373" fill="none" stroke="#643c31" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="293" y="187" width="80" height="47" rx="12" fill="#fff0cd" stroke="#dfad48" />
+    <text x="333" y="218" font-size="21" fill="#6b4300" font-weight="750" text-anchor="middle">LED</text>
+    <text x="222" y="179" font-size="16" fill="#172347" font-weight="650" text-anchor="middle">330 Ω</text>
+    <text x="284" y="254" font-size="17" fill="#4337b6" font-weight="700" text-anchor="middle">+ Uzun</text>
+    <text x="378" y="254" font-size="17" fill="#643c31" font-weight="700" text-anchor="middle">– Kısa</text>
+    <rect x="554" y="187" width="100" height="47" rx="10" fill="#e7e7ff" stroke="none" />
+    <text x="604" y="217" font-size="19" fill="#4337b6" font-weight="750" text-anchor="middle">GPIO18</text>
+    <rect x="550" y="264" width="107" height="43" rx="10" fill="#f0e7e2" stroke="none" />
+    <text x="603" y="291" font-size="19" fill="#643c31" font-weight="750" text-anchor="middle">GND</text>
+    <path d="M654 210H690L696 202L706 218L716 202L726 218L736 202L742 210H792" fill="none" stroke="#4636b2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M657 286H943V210H903" fill="none" stroke="#643c31" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="792" y="187" width="111" height="47" rx="12" fill="#e4f8f1" stroke="#84cdb8" />
+    <text x="847" y="218" font-size="20" fill="#137460" font-weight="750" text-anchor="middle">Piezo</text>
+    <text x="718" y="179" font-size="16" fill="#172347" font-weight="650" text-anchor="middle">100 Ω</text>
+    <text x="788" y="254" font-size="17" fill="#4337b6" font-weight="700" text-anchor="middle">+ Giriş</text>
+    <text x="915" y="254" font-size="17" fill="#643c31" font-weight="700" text-anchor="middle">– GND</text>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 521" role="img" aria-labelledby="baslik">
+  <title id="baslik">Tek SG90 servo bağlantısı</title>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="0" y="0" width="1040" height="521" rx="25" fill="#eef3fe" stroke="none" />
+    <text x="35" y="54" font-size="31" fill="#172347" font-weight="600" text-anchor="start">Tek SG90 servo bağlantısı</text>
+    <text x="35" y="87" font-size="19" fill="#405172" font-weight="500" text-anchor="start">ESP32’ye USB’den, servolara ayrı DC kaynaktan güç ver.</text>
+    <rect x="35" y="112" width="970" height="91" rx="17" fill="#fff" stroke="#d9e3f3" />
+    <text x="57" y="148" font-size="21" fill="#172347" font-weight="800" text-anchor="start">NodeMCU-32S</text>
+    <text x="408" y="148" font-size="21" fill="#172347" font-weight="800" text-anchor="start">SG90 servo</text>
+    <rect x="675" y="132" width="306" height="35" rx="17" fill="#e7e7ff" stroke="none" />
+    <text x="828" y="155" font-size="16" fill="#4337b6" font-weight="750" text-anchor="middle">Sinyal kablosu • turuncu / sarı</text>
+    <text x="59" y="182" font-size="20" fill="#4337b6" font-weight="750" text-anchor="start">GPIO25</text>
+    <path d="M151 175H389" fill="none" stroke="#4337b6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="389" cy="175" r="5" fill="#4337b6" />
+    <text x="408" y="182" font-size="20" fill="#172347" font-weight="750" text-anchor="start">SG90 sinyal</text>
+    <rect x="35" y="222" width="970" height="249" rx="17" fill="#fff" stroke="#d9e3f3" />
+    <text x="57" y="258" font-size="22" fill="#172347" font-weight="800" text-anchor="start">Motor gücü ve ortak GND</text>
+    <rect x="57" y="281" width="255" height="120" rx="13" fill="#f1f5fd" stroke="#d9e3f3" />
+    <text x="77" y="313" font-size="20" fill="#172347" font-weight="780" text-anchor="start">Harici DC kaynak</text>
+    <text x="77" y="346" font-size="19" fill="#b52948" font-weight="750" text-anchor="start">+5 V / 2 A</text>
+    <text x="77" y="379" font-size="19" fill="#643c31" font-weight="750" text-anchor="start">– GND</text>
+    <path d="M312 339H675" fill="none" stroke="#b52948" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M312 372H675" fill="none" stroke="#643c31" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="675" y="281" width="306" height="120" rx="13" fill="#f1f5fd" stroke="#d9e3f3" />
+    <text x="696" y="313" font-size="20" fill="#172347" font-weight="780" text-anchor="start">SG90 güç kabloları</text>
+    <text x="696" y="346" font-size="19" fill="#b52948" font-weight="740" text-anchor="start">Kırmızı → +5 V</text>
+    <text x="696" y="379" font-size="18" fill="#643c31" font-weight="740" text-anchor="start">Kahverengi / siyah → GND</text>
+    <path d="M500 372V420" fill="none" stroke="#643c31" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="500" cy="372" r="7" fill="#643c31" />
+    <rect x="355" y="413" width="290" height="37" rx="16" fill="#f0e7e2" stroke="none" />
+    <text x="500" y="438" font-size="18" fill="#643c31" font-weight="760" text-anchor="middle">NodeMCU-32S GND</text>
+    <text x="53" y="461" font-size="15" fill="#405172" font-weight="500" text-anchor="start">Renkleri motorunun etiketiyle doğrula.</text>
+  </g>
+</svg>

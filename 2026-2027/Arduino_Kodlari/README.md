@@ -27,6 +27,7 @@ Bu klasorde kodlar konularina gore ayrilmistir. Boylece aradiginiz uygulamayi da
 - `12_Mini_Sumo_Robot`: Mini sumo robot taktikleri.
 - `13_Bluetooth_Kontrollu_Robot`: Telefon veya Bluetooth ile robot kontrolu.
 - [14 MQ-2 Gaz Sensörü Uygulamaları](14_MQ2_Gaz_Sensoru_Uygulamalari/README.md): LED testi, analog sensör okuma ve gaz uyarısı.
+- [ESP32 Projeleri](ESP32_Projeleri/README.md): NodeMCU-32S ile LED, buzzer, Wi-Fi, SG90 servo ve telefon kontrollü robot kol.
 
 ## ✅ Şu anda hazır olan örnekler
 
