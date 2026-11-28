@@ -1,6 +1,6 @@
 # 🔎 Ders 14 · MQ-2 Gaz Sensörü
 
-💡 **LED’i dene** → 📊 **Sensörü oku** → 🔔 **Gaz uyarısını çalıştır**
+💡 **LED’i dene** → 📊 **Sensörü oku** → 🔔 **Gaz uyarısını çalıştır** → 📚 **Kütüphaneyi kullan**
 
 Her adımın kendi Arduino dosyası var. Kodları sırayla Arduino IDE’de açıp karta yükle.
 
@@ -54,3 +54,19 @@ Arduino her ölçümden sonra `if / else` bloklarıyla ne yapacağına karar ver
 ### 🧠 Mini görev
 
 Sensör tam **500** okursa kaç LED yanar? Alarm sırasında LED’lerin ve buzzer’ın bir saniye açık, bir saniye kapalı kalması için hangi sayıyı değiştirirsin?
+
+## 📚 4. Kütüphaneyle voltajı oku
+
+[📂 Kütüphaneli MQ-2 kodunu aç](ders_14_04_mq2_kutuphane/ders_14_04_mq2_kutuphane.ino)
+
+Kütüphane, programımıza hazır komutlar ekler. Örneğimizde **MQUnifiedsensor** kütüphanesi MQ-2’nin A0’daki çıkış gerilimini volt cinsinden hesaplıyor.
+
+1. Arduino IDE’nin solundaki **Kütüphane Yöneticisi**’ni aç. **MQUnifiedsensor** yaz, Miguel Califa ve ekibinin kütüphanesini yükle. [Arduino IDE kurulum anlatımı](https://docs.arduino.cc/software/ide-v2/tutorials/ide-v2-installing-a-library/)
+2. İkinci adımdaki **AO → A0**, **VCC → 5V** ve **GND → GND** bağlantılarıyla yeni kodu Arduino Nano’ya yükle.
+3. **Seri Monitör**’ü **9600 baud** ile aç. Aynı satırda ham değeri ve gerilimi göreceksin.
+
+- `analogRead(sensorPini)` A0’dan bir tam sayı okur. Bu sayıyı `int hamDeger` değişkeninde saklarız.
+- `mq2.getVoltage()` birkaç ölçümün ortalamasını alıp volt cinsinden verir. `float gerilim` bu ondalıklı değeri saklar. [MQUnifiedsensor kaynak kodu](https://github.com/miguel5612/MQSensorsLib/blob/master/src/MQUnifiedsensor.cpp)
+
+> [!TIP]
+> **Mini görev.** Seri Monitör’den üç satır seç. Ham sayı yükseldiğinde volt değeri nasıl değişiyor? Ölçümün yaklaşık 512 civarında sabit kaldığını düşün. Ekranda yaklaşık kaç volt görmeyi beklersin?

@@ -43,7 +43,7 @@ Bu klasorde kodlar konularina gore ayrilmistir. Boylece aradiginiz uygulamayi da
 - Labirent robot: 1 ornek
 - Mini sumo robot: 1 ornek
 - Bluetooth kontrollu robot: 1 ornek
-- MQ-2 gaz sensörü: 3 örnek
+- MQ-2 gaz sensörü: 4 örnek
 
 ## 🧭 Nasıl kullanılır?
 
