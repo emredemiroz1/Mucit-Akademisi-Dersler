@@ -1,4 +1,14 @@
-![⚙️ DC motor: Manyetik kuvvetten harekete - Mucit Akademisi konu görseli](gorseller/konu-kapagi.svg)
+## 📸 Gerçek parçayı tanı
+
+![Fırçalı DC motorun iç parçaları](https://commons.wikimedia.org/wiki/Special:FilePath/Brushed_dc_motor_assembly.jpg)
+
+*Gerçek fırçalı DC motorun içi: rotor, fırçalar, komütatör ve mıknatıslar. Fotoğraf: [Ilia Krivoruk, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Brushed_dc_motor_assembly.jpg).*
+
+## 🔬 Parçanın içindeki bilim
+
+DC motorun bobinlerinden akım geçince **manyetik alan** oluşur ve rotor hareket eder. Fırçalı DC motorun iki besleme ucunu ters çevirince manyetik kuvvetin yönü de değişir; motor ters yöne dönebilir. **Servo motor** hedef açıyı tutmak için geri besleme kullanırken **step motor** adımlarla hareket eder. **Mini deney:** Motor sürücü üzerinden yön komutunu değiştir ve dönüşü gözlemle.
+
+---
 
 > 📘 **Mucit Akademisi | 2026–2027 Robotik Kodlama Ders Kitabı**
 
