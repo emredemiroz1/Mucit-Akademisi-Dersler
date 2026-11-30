@@ -1,8 +1,8 @@
 ## 📸 Gerçek parçayı tanı
 
-![Buzzer dersinin konu çizimi](gorseller/konu-kapagi.svg)
+![Gerçek buzzer iç yapısı: piezo disk ve osilatör](https://commons.wikimedia.org/wiki/Special:FilePath/Buzzer_interior.JPG)
 
-*Buzzer'ın çalışma prensibini anlatan gerçek fotoğraf ve kesit görseli henüz doğrulanmış açık lisanslı bir kaynakla değiştirilmedi.*
+*Gerçek buzzer iç yapısı: piezoelektrik disk ve osilatör. [RIT RAJARSHI, Wikimedia Commons — lisans ve kaynak bilgisi](https://commons.wikimedia.org/wiki/File:Buzzer_interior.JPG).*
 
 ## 🔬 Parçanın içindeki bilim
 
