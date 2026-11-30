@@ -1,3 +1,38 @@
+![🎵 Buzzer: Elektrik nasıl ses olur? - Mucit Akademisi konu görseli](gorseller/konu-kapagi.svg)
+
+> 📘 **Mucit Akademisi | 2026–2027 Robotik Kodlama Ders Kitabı**
+
+## 🔍 🎵 Buzzer: Elektrik nasıl ses olur?
+
+Buzzer, elektrik enerjisini **titreşime**, titreşimi de duyduğumuz **ses dalgalarına** dönüştürür. Piezo buzzerlarda özel bir malzeme elektrik uygulanınca çok küçük biçimde şekil değiştirir.
+
+### 🧒 Meraklı Mucit: Nasıl çalışıyor?
+
+**Aktif buzzer** uygun DC besleme verilince kendi sesini üretir. **Pasif buzzer** ise dışarıdan değişen bir sinyal ister; bu yüzden farklı notalar çalabilir. Modülün türünü etiketinden ve veri sayfasından doğrula.
+
+### 🛠️ Genç Mühendis: Karşılaştıralım
+
+| Özellik | Açıklama |
+|---|---|
+| Aktif | Genellikle tek bir uyarı sesi | 
+| Pasif | Frekansı değiştirerek farklı notalar | 
+
+Frekans arttıkça ses incelir. Ses yüksekliği (şiddet) ile frekans (incelik) aynı şey değildir.
+
+### 🤯 Biliyor muydun?
+
+**Mühendislik sırrı:** `tone()` belirli frekansta kare dalga üretebilir; PWM ile ses üretmek, yalnızca voltajı düşürmek değildir.
+
+### 🧪 Deney zamanı!
+
+Aynı pasif buzzerda 262 Hz ve 523 Hz dene. İkinci ses neden daha ince?
+
+> ⚠️ **Güvenlik:** Bağlantı değiştirirken enerjiyi kes. LED için akım sınırlama direnci kullan; motorları uygun sürücü ve beslemeyle çalıştır. Gerçek gaz kaçağıyla deney yapma.
+
+---
+
+## 📂 Bu bölümün uygulama kodları ve önceki ders notları
+
 # 🔊 02 - Buzzer Uygulamaları
 
 Bu kategori buzzer ile ses cikarma, uyari sesi ve nota calismalari icindir.
