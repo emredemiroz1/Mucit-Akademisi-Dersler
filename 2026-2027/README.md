@@ -69,3 +69,6 @@ Kodlar kitaptaki uygulama sırasına ve derste ilerleyeceğimiz konulara göre a
 
 Her kod küçük bir deneydir. Bir satırı değiştir, sonucu gözlemle ve “Neden böyle oldu?” sorusunu sormayı unutma.
 
+
+
+📸 [Gerçek fotoğrafların yazar, kaynak ve Creative Commons lisans bilgileri](GORSEL_KAYNAKLARI.md)
