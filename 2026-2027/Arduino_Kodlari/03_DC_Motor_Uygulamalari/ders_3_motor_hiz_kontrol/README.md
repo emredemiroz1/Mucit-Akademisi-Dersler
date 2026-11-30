@@ -1,18 +1,54 @@
-# 🏎️ Ders 3 - Motor Hız Kontrol
+# 🔧 ders 3 motor hiz kontrol
 
-Bu ornekte motor hizini PWM ile degistiriyoruz.
+![Gerçek parça fotoğrafı: Brushed_dc_motor_assembly.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Brushed_dc_motor_assembly.jpg)
 
-## 🎯 Ne öğreneceğiz?
+*📷 Kaynak: [Ilia Krivoruk](https://commons.wikimedia.org/wiki/File:Brushed_dc_motor_assembly.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Fotoğraf değiştirilmemiştir.*
 
-- `analogWrite()` ile motor hizini ayarlamayi
-- Dusuk hiz ve yuksek hiz arasindaki farki gormeyi
+## 🎯 Bu kodun amacı
 
-## 🚀 Mini görev
+Sağ motor D5–D6 sürücü hatlarıyla önce PWM 100, sonra PWM 220 hızında çalışır ve durur.
 
-Kodu bir kez çalıştır. Sonra küçük bir değişiklik yap ve robotun ya da devrenin nasıl tepki verdiğini gözlemle.
+## 🧠 Kod satırlarında neler oluyor?
 
-## ⭐ Mucit notu
+`analogWrite(5,100)` ve `analogWrite(5,220)` farklı PWM doluluk oranları üretir. `digitalWrite(6,LOW)` yön girişini düşük tutar.
 
-Hata almak sorun değil. Her hata, devrenin ve kodun nasıl çalıştığını anlamak için yeni bir ipucudur.
+## 🔬 Mühendislik sırrı
 
+DC motorun bobinindeki akım manyetik alan oluşturur. Fırçalı motorda besleme uçlarını ters bağlamak genellikle dönüş yönünü ters çevirir. Bir motoru **H-köprüsü sürücü** üzerinden çalıştırmak gerekir.
 
+## 💻 Çalışan Arduino kodu
+
+```cpp
+// Ders 3 - Motor Hiz Kontrol
+// Sag motor once yavas, sonra hizli calisir.
+
+int sagMotor1 = 5;
+int sagMotor2 = 6;
+
+void setup() {
+  pinMode(sagMotor1, OUTPUT);
+  pinMode(sagMotor2, OUTPUT);
+}
+
+void loop() {
+  analogWrite(sagMotor1, 100);
+  digitalWrite(sagMotor2, LOW);
+  delay(2000);
+
+  analogWrite(sagMotor1, 220);
+  digitalWrite(sagMotor2, LOW);
+  delay(2000);
+
+  digitalWrite(sagMotor1, LOW);
+  digitalWrite(sagMotor2, LOW);
+  delay(1000);
+}
+```
+
+## 🎯 Küçük bir görev
+
+PWM 100 ile 220 karşılaştırmasında motorun dönüşü nasıl değişir? Motoru doğrudan kart pininden besleme.
+
+> ⚠️ Motorları doğrudan Arduino pinlerine bağlama. Bağlantı değişikliklerinden önce güç bağlantısını ayır.
+
+[⬅️ Gerçek fotoğraflı konu dersine dön](../README.md) · [Arduino kodunu aç](ders_3_motor_hiz_kontrol.ino)
