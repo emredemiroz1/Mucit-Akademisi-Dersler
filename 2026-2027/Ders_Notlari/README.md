@@ -1,19 +1,23 @@
-![Öğrenme yolculuğumuz](../../gorseller/donem-2026.svg)
+![Gerçek Arduino Nano mikrodenetleyici kartına örnek](https://commons.wikimedia.org/wiki/Special:FilePath/Arduino%20Nano%20V3.0.JPG)
+
+*📷 Arduino Nano fotoğrafı (Mucitek'in birebir fotoğrafı değildir): [Mauricio V., Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino_Nano_V3.0.JPG) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
 [🏠 Kitabın girişi](../../README.md) · [🚀 Dönem haritası](../README.md)
 
-# 📚 Mucit Akademisi — Öğrenci Ders Notları
+# 📚 Mucitek robotik — Öğrenci Ders Notları
 
 Merhaba Mucit! 👋 Burada robotunun nasıl çalıştığını öğrenebilir, unuttuğun konuları tekrar edebilir ve küçük deneylerle kendini geliştirebilirsin.
 
 > [!TIP]
 > 🧠 Önce oku → sonucu tahmin et → kendin dene → gözlemle → nedenini açıkla.
 
+**💡 Bu bölümdeki 5 notun tamamına gerçek parça fotoğrafları ve mühendislik açıklamaları eklendi.** [33 uygulamalı dersin resimli kod kütüphanesi](../Arduino_Kodlari/README.md).
+
 ## 🗺️ Nereden başlamalıyım?
 
 | Sıra | Ders | Öğreneceğin konu |
 |---|---|---|
-| 1 | [🤖 RoboMer kartını tanıyalım](01_RoboMer_Kart_Tanitimi.md) | Pin, giriş, çıkış ve kart bağlantıları |
+| 1 | [🤖 Mucitek (eski RoboMer) kartını tanıyalım](01_RoboMer_Kart_Tanitimi.md) | Pin, giriş, çıkış ve kart bağlantıları |
 | 2 | [🧠 Algoritmik düşünme](02_Algoritmik_Dusunme.md) | İşlem sırası, koşul ve tekrar |
 | 3 | [💻 Satır kodlamaya başlangıç](03_Satir_Kodlamaya_Baslangic.md) | Arduino kodunun yapısı ve temel komutlar |
 | 4 | [💡 LED uygulamaları](04_LED_Uygulamalari.md) | Yakma, söndürme, bekleme ve sıralama |
