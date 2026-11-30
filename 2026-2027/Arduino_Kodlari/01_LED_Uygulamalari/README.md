@@ -1,4 +1,14 @@
-![💡 LED: Elektrik nasıl ışığa dönüşür? - Mucit Akademisi konu görseli](gorseller/konu-kapagi.svg)
+## 📸 Gerçek parçayı tanı
+
+![LED anot ve katot çizimi](https://commons.wikimedia.org/wiki/Special:FilePath/%2B-_of_Led.svg)
+
+*Gerçek LED'in anot (+) ve katot (−) uçları. Kaynak: [Adam850, Wikimedia Commons — kamu malı](https://commons.wikimedia.org/wiki/File:%2B-_of_Led.svg).*
+
+## 🔬 Parçanın içindeki bilim
+
+LED'in içindeki yarı iletken malzemede elektronlar ve oyuklar birleştiğinde ışık oluşur. **Anot (+)** ve **katot (−)** yönüne dikkat et; LED'i uygun akım sınırlama direnci olmadan çalıştırma. 🔴 Kırmızı LED'in ileri gerilimi çoğunlukla yaklaşık 1,8–2,2 V, 🔵 mavi LED'inki 2,8–3,5 V civarındadır; kesin değer için üretici veri sayfasına bak. **Mini deney:** Multimetreyle farklı LED renklerinin ileri gerilimini ölç.
+
+---
 
 > 📘 **Mucit Akademisi | 2026–2027 Robotik Kodlama Ders Kitabı**
 
