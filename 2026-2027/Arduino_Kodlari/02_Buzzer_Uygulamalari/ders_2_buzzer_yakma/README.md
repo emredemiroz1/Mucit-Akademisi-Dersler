@@ -1,19 +1,52 @@
-# 🔊 Ders 2 - Buzzer Çaldırma
+# 🧪 ders 2 buzzer yakma
 
-Bu ornekte D3 pinine bagli buzzer'i acip kapatiyoruz.
+![Gerçek parça fotoğrafı](https://commons.wikimedia.org/wiki/Special:FilePath/Buzzer_interior.JPG)
 
-## 🎯 Ne öğreneceğiz?
+*Fotoğraf/çizim: [RIT RAJARSHI](https://commons.wikimedia.org/wiki/File:Buzzer_interior.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Değiştirilmemiş Commons görseli.*
 
-- Buzzer'in cikis elemani gibi kullanilmasini
-- `digitalWrite()` komutu ile ses acip kapatmayi
-- Bekleme suresini degistirerek ritim olusturmayi
+## 🎯 Deney ne yapıyor?
 
-## 🚀 Mini görev
+D3 buzzer HIGH ile 500 ms çalışır, LOW ile 500 ms susar.
 
-Kodu bir kez çalıştır. Sonra küçük bir değişiklik yap ve robotun ya da devrenin nasıl tepki verdiğini gözlemle.
+## 🧠 Kodun mantığı
 
-## ⭐ Mucit notu
+Bu kod DC ile etkinleşen aktif buzzer için uygundur; pasif buzzerda nota için değişen sinyal gerekir.
 
-Hata almak sorun değil. Her hata, devrenin ve kodun nasıl çalıştığını anlamak için yeni bir ipucudur.
+## 🔬 Elektroniğin içindeki bilim
 
+Buzzer elektriksel sinyali titreşime, titreşimi sese çevirir. **Aktif** buzzer içinde osilatör bulunabilir; **pasif** buzzer dışarıdan frekanslı sinyal ister. Sesin frekansı inceliğini belirler.
 
+## 🔌 Kullanılan pinler
+
+Mucitek buzzer kontrol hattı D3'tür.
+
+## 💻 Gerçek Arduino kodu
+
+```cpp
+// BU KOD MUCİT AKADEMİSİ İÇİN EMRE DEMİRÖZ HOCA TARAFINDAN HAZIRLANMIŞTIR.
+// Ders 2 - Buzzer Caldirma
+// Amac: D3 pinine bagli buzzer'i caldirmak ve susturmak.
+
+int buzzer3 = 3; // Buzzer D3 pinine bagli.
+
+void setup() {
+  // Buzzer pinini cikis olarak ayarliyoruz.
+  pinMode(buzzer3, OUTPUT);
+}
+
+void loop() {
+  // HIGH komutu buzzer'i caldirir.
+  digitalWrite(buzzer3, HIGH);
+  delay(500);
+
+  // LOW komutu buzzer'i susturur.
+  digitalWrite(buzzer3, LOW);
+  delay(500);
+}
+```
+
+## 🤯 Mini mühendislik görevi
+
+Aktif ve pasif buzzerı karşılaştır; hangisi yalnızca HIGH ile uyarı verir?
+
+[⬅️ Fotoğraflı ve ayrıntılı bilim dersine dön](../README.md) · [Arduino dosyasını aç](ders_2_buzzer_yakma.ino)
