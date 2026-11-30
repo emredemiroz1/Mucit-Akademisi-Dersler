@@ -1,73 +1,53 @@
-## 📸 Gerçek parçayı tanı
+# 💡 LED: Elektrikten ışığa
 
-![LED anot ve katot çizimi](https://commons.wikimedia.org/wiki/Special:FilePath/%2B-_of_Led.svg)
+> **2026–2027 | Arduino dersleri** · Gerçek parça fotoğrafları + mühendislik mantığı + küçük deneyler
 
-*Gerçek LED'in anot (+) ve katot (−) uçları. Kaynak: [Adam850, Wikimedia Commons — kamu malı](https://commons.wikimedia.org/wiki/File:%2B-_of_Led.svg).*
+## 📷 Gerçek parçayı tanı
 
-## 🔬 Parçanın içindeki bilim
+![Standart LED'in anot ve katot bacakları](https://commons.wikimedia.org/wiki/Special:FilePath/LED_leads.png)
 
-LED'in içindeki yarı iletken malzemede elektronlar ve oyuklar birleştiğinde ışık oluşur. **Anot (+)** ve **katot (−)** yönüne dikkat et; LED'i uygun akım sınırlama direnci olmadan çalıştırma. 🔴 Kırmızı LED'in ileri gerilimi çoğunlukla yaklaşık 1,8–2,2 V, 🔵 mavi LED'inki 2,8–3,5 V civarındadır; kesin değer için üretici veri sayfasına bak. **Mini deney:** Multimetreyle farklı LED renklerinin ileri gerilimini ölç.
+*📷 Standart LED'in anot ve katot bacakları. Kaynak: [Wikimedia Commons katkıda bulunanlar](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Görsel değiştirilmeden Wikimedia Commons üzerinden gösteriliyor.*
 
----
+![LED'in iç yapısı ve yarı iletken çipi](https://commons.wikimedia.org/wiki/Special:FilePath/Basic_led.svg)
 
-> 📘 **Mucit Akademisi | 2026–2027 Robotik Kodlama Ders Kitabı**
+*📷 LED'in iç yapısı ve yarı iletken çipi. Kaynak: [KDS4444](https://commons.wikimedia.org/wiki/File:Basic_led.svg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Görsel değiştirilmeden Wikimedia Commons üzerinden gösteriliyor.*
 
-## 🔍 💡 LED: Elektrik nasıl ışığa dönüşür?
+## 🧒 Meraklı Mucit: Bu parça ne işe yarar?
 
-LED, **ışık yayan diyottur**. İçindeki P ve N tipi yarı iletken bölgelerde elektronlarla oyuklar birleştiğinde ışık ortaya çıkar. Birçok LED, silisyum yerine galyum içeren bileşik yarı iletkenlerle üretilir.
+**LED (Light Emitting Diode)**, elektrik akımı geçtiğinde ışık üreten bir yarı iletken diyottur. Küçücük kapsülün içinde **P ve N tipi yarı iletken bölgeler**, çok ince bağlantı teli ve ışığın çıktığı çip vardır.
 
-### 🧒 Meraklı Mucit: Nasıl çalışıyor?
+## 🔬 Genç mühendis: İçinde ne oluyor?
 
-**Anot (+)** genellikle uzun bacak, **katot (−)** kısa bacaktır; gövdedeki düz kenar da çoğu LED'de katodu gösterir. Akımın yönü önemlidir. LED'i dirençsiz bağlama!
+Elektronlar ile **oyuklar** birleştiğinde enerji açığa çıkar; uygun malzemede bu enerjinin bir kısmı **foton**, yani ışık olur. LED'lerin çoğu silisyum/germanyum yerine **galyum fosfit, galyum arsenit veya indiyum galyum nitrür** gibi bileşiklerle yapılır. Malzeme ve yapı renk üzerinde etkilidir.
 
-### 🛠️ Genç Mühendis: Karşılaştıralım
+## 📐 Karşılaştırma ve teknik bilgiler
 
-| Özellik | Açıklama |
+| Renk | Tipik ileri gerilim (yaklaşık) |
 |---|---|
-| 🔴 Kırmızı | yaklaşık 1,8–2,2 V |
-| 🟡 Sarı | yaklaşık 1,9–2,2 V |
-| 🟢 Yeşil | yaklaşık 2,0–3,3 V |
-| 🔵 Mavi | yaklaşık 2,8–3,5 V |
-| ⚪ Beyaz | yaklaşık 2,8–3,5 V |
+| 🔴 Kırmızı | 1,8–2,2 V |
+| 🟡 Sarı | 1,9–2,2 V |
+| 🟢 Yeşil | 2,0–3,3 V (teknolojiye bağlı) |
+| 🔵 Mavi | 2,8–3,5 V |
+| ⚪ Beyaz | 2,8–3,5 V |
 
-Bunlar **ileri yön gerilimi** için tipik aralıklardır; gerçek değer LED modeline göre değişir. Küçük gösterge LED'lerinde çoğunlukla birkaç mA ile 20 mA arası kullanılır; akımı direnç belirler.
+Bu değerler **besleme gerilimi** değil, LED'in üzerinde oluşan **ileri yön gerilim düşümüdür**. Sıradan gösterge LED'leri genellikle birkaç mA–20 mA akımla çalıştırılır; kesin sınır için veri sayfasına bak.
 
-### 🤯 Biliyor muydun?
+## 🤯 Biliyor muydun?
 
-**Mühendislik sırrı:** Mavi ışığın foton enerjisi kırmızıdan yüksektir. LED'in yarı iletken malzemesi, ışığın rengini ve ileri gerilimini etkiler.
+🔌 **Anot (+)** çoğu yeni LED'de uzun bacaktır, **katot (−)** kısa bacaktır; düz kesilmiş plastik kenar da çoğunlukla katodu gösterir. Harici LED'e seri direnç gerekir: örneğin 5 V kaynak, 2 V LED ve 10 mA hedef için R ≈ (5−2)/0,01 = **300 Ω**; **330 Ω** yaygın seçimdir. Mucitek'in kart üzerindeki hazır LED'lerinde akım sınırlama devresi bulunduğundan bağlantıyı kart şemasına göre yap.
 
-### 🧪 Deney zamanı!
+## 🎯 Mini mühendislik görevi
 
-Farklı renk LED'lerin üzerindeki gerilimi multimetreyle karşılaştır. LED'in uzun ve kısa bacağını değiştirince ne oluyor?
+D11, D12, D13 LED'lerini sırayla yak. Sonra bekleme süresini 1000 ms'den 200 ms'ye düşür. Hangisi yanıp sönüyor gibi, hangisi sürekli yanıyor gibi görünüyor? PWM destekli **D11** ile parlaklığı değiştir.
 
-> ⚠️ **Güvenlik:** Bağlantı değiştirirken enerjiyi kes. LED için akım sınırlama direnci kullan; motorları uygun sürücü ve beslemeyle çalıştır. Gerçek gaz kaçağıyla deney yapma.
+## 📁 Bu bölümdeki uygulamalar
 
----
+- 🧪 **ders 1 led hizli yavas** — [ders açıklaması](ders_1_led_hizli_yavas/README.md) · [Arduino kodu](ders_1_led_hizli_yavas/ders_1_led_hizli_yavas.ino)
+- 🧪 **ders 1 led parlaklik** — [ders açıklaması](ders_1_led_parlaklik/README.md) · [Arduino kodu](ders_1_led_parlaklik/ders_1_led_parlaklik.ino)
+- 🧪 **ders 1 led yakma** — [ders açıklaması](ders_1_led_yakma/README.md) · [Arduino kodu](ders_1_led_yakma/ders_1_led_yakma.ino)
+- 🧪 **ders 1 ledleri sirayla yakma** — [ders açıklaması](ders_1_ledleri_sirayla_yakma/README.md) · [Arduino kodu](ders_1_ledleri_sirayla_yakma/ders_1_ledleri_sirayla_yakma.ino)
+- 🧪 **ders 1 trafik lambasi** — [ders açıklaması](ders_1_trafik_lambasi/README.md) · [Arduino kodu](ders_1_trafik_lambasi/ders_1_trafik_lambasi.ino)
 
-## 📂 Bu bölümün uygulama kodları ve önceki ders notları
+> ⚠️ **Güvenlik:** Devre bağlantılarını değiştirmeden önce gücü kes. Harici motorları doğrudan Arduino pininden sürme. Deneylerde uygun sürücü, direnç ve besleme kullan.
 
-# 💡 01 - LED Uygulamaları
-
-Bu kategoride LED yakma ve isik animasyonu ornekleri bulunur.
-
-ROBOMER anakartinda LED'ler sadece 11, 12 ve 13 numarali pinlerdedir. Bu klasordeki kodlar bu pinlere gore hazirlanmistir.
-
-## Bu bolumdeki ornekler
-
-- `ders_1_led_yakma`: Tek LED yakma.
-- `ders_1_ledleri_sirayla_yakma`: 11, 12 ve 13 numarali pinlerdeki LED'leri sirayla yakma.
-- `ders_1_led_hizli_yavas`: LED'i farkli hizlarda yakip sondurme.
-- `ders_1_trafik_lambasi`: Kirmizi, sari ve yesil LED ile trafik lambasi.
-- `ders_1_led_parlaklik`: PWM ile LED parlakligi degistirme.
-
-## Kullanilan temel komutlar
-
-- `pinMode()`
-- `digitalWrite()`
-- `delay()`
-- `analogWrite()`
-## ⭐ Mucit notu
-
-Bu bölümdeki örnekleri sırayla dene. Küçük adımlar birleşince büyük robot projelerine dönüşür.
-
-
+[⬅️ Tüm 2026–2027 Arduino dersleri](../README.md)
