@@ -1,21 +1,49 @@
-# 📱 13 - Bluetooth Kontrollü Robot
+# 📱 Bluetooth: Görünmeyen kablosuz komutlar
 
-Bu kategori Bluetooth ile robot kontrolu uygulamalari icindir.
+> 📘 **2026–2027 robotik kodlama** · Parçayı tanı → çalışma mantığını öğren → uygulamayı dene
 
-## 🌟 Bu bölümde neler olacak?
+## 📷 Gerçek fotoğraf ve mühendislik çizimi
 
-- HC05 / HC06 Bluetooth modul kullanimi
-- Telefondan komut alma
-- Gelen komuta gore robotu hareket ettirme
-- Ileri, geri, sag, sol ve dur komutlari
+![Gerçek Bluetooth haberleşme modülü](https://commons.wikimedia.org/wiki/Special:FilePath/Bluetooth_module.jpg)
 
-Yeni Bluetooth robot kodlari bu klasore eklenecek.
+*📷 Gerçek Bluetooth haberleşme modülü. Kaynak: [Vikas shetty14](https://commons.wikimedia.org/wiki/File:Bluetooth_module.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Görsel değiştirilmeden Commons üzerinden gösteriliyor.*
 
-## 📁 Eklenen örnekler
+![Arduino ve HC-05 bağlantı örneği (temsili)](https://commons.wikimedia.org/wiki/Special:FilePath/Arduino_Bluetooth_HC05_Interface_Sketch.png)
 
-- `ders_13_bluetooth_robot_kontrol`: Bluetooth/seri komutlara gore robotu hareket ettirir.
-## ⭐ Mucit notu
+*📷 Arduino ve HC-05 bağlantı örneği (temsili). Kaynak: [Mahendra Raisinghani](https://commons.wikimedia.org/wiki/File:Arduino_Bluetooth_HC05_Interface_Sketch.png) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Görsel değiştirilmeden Commons üzerinden gösteriliyor.*
 
-Bu bölümdeki örnekleri sırayla dene. Küçük adımlar birleşince büyük robot projelerine dönüşür.
+## 🧒 Meraklı Mucit: Ne işe yarar?
 
+Bluetooth, iki cihazın yakın mesafede **radyo dalgaları** ile veri alışverişi yapmasını sağlar. Telefondan gönderilen bir harf, robotun yön komutuna dönüşebilir.
 
+## 🔬 Genç mühendis: İçinde ne oluyor?
+
+HC-05/HC-06 gibi klasik Bluetooth seri modülleri veriyi UART üzerinden Arduino'ya iletebilir. Kart gelen karakteri karşılaştırıp motor sürücüye komut verir. Kartın gerçek pinleri için kendi `.ino` dosyasını incele.
+
+## 📐 Bilim ve elektronik tablosu
+
+| Gelen karakter (örnek) | Anlamı |
+|---|---|
+| `F` | İleri |
+| `B` | Geri |
+| `L` | Sol |
+| `R` | Sağ |
+| `S` | Dur |
+
+Gerçek eşleştirme ve baud hızı **koda göre değişebilir**; tablo örnek amaçlıdır.
+
+## 🤯 Biliyor muydun?
+
+⚠️ Bluetooth bağlantısı kesildiğinde robotun sonsuza kadar devam etmesi tehlikeli olabilir. **Zaman aşımı** ekleyip komut gelmezse motorları durdurmak iyi bir uygulamadır.
+
+## 🎯 Mini deney / mühendislik görevi
+
+Telefonla bir komut gönderip Arduino'nun Seri Monitör'ünde hangi karakterin geldiğini incele. Komut gelmezse robot nasıl güvenli durabilir?
+
+## 📁 Bu bölümdeki uygulama kodları
+
+- 🔧 [ders 13 bluetooth robot kontrol](ders_13_bluetooth_robot_kontrol/ders_13_bluetooth_robot_kontrol.ino) — [örnek açıklaması](ders_13_bluetooth_robot_kontrol/README.md)
+
+> ⚠️ **Güvenlik:** Bağlantıları değiştirmeden önce gücü kes. Motor ve sensörleri üretici gerilim sınırlarına göre bağla.
+
+[⬅️ Arduino kodları ana listesine dön](../README.md)
