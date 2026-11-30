@@ -61,3 +61,6 @@ Pull-up direnci giriş ucunu **VCC'ye**, pull-down direnci **GND'ye** çeker. Bu
 > ⚠️ **Güvenlik:** Kablolamayı enerji kapalıyken değiştir. LED'e uygun akım sınırlama direnci kullan; motorları Arduino pinlerine doğrudan bağlama; ESP32'nin 3,3 V giriş sınırlarını aşma. Gaz sensörünü gerçek gaz alarmı yerine kullanma.
 
 [⬅️ 2026–2027 dönemi ana sayfasına dön](../README.md) · [📚 Öğrenci ders notları](../Ders_Notlari/README.md)
+
+
+📸 [Gerçek fotoğrafların yazar, kaynak ve Creative Commons lisans bilgileri](../GORSEL_KAYNAKLARI.md)
