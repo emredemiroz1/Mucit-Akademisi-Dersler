@@ -1,70 +1,44 @@
-## 📸 Gerçek parçayı tanı
+# ⚙️ DC motor: Manyetik alan nasıl döndürür?
 
-![Fırçalı DC motorun iç parçaları](https://commons.wikimedia.org/wiki/Special:FilePath/Brushed_dc_motor_assembly.jpg)
+> **2026–2027 | Arduino dersleri** · Gerçek parça fotoğrafları + mühendislik mantığı + küçük deneyler
 
-*Gerçek fırçalı DC motorun içi: rotor, fırçalar, komütatör ve mıknatıslar. Fotoğraf: [Ilia Krivoruk, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Brushed_dc_motor_assembly.jpg).*
+## 📷 Gerçek parçayı tanı
 
-## 🔬 Parçanın içindeki bilim
+![Fırçalı DC motorun bobin, mıknatıs ve komütatör parçaları](https://commons.wikimedia.org/wiki/Special:FilePath/Brushed_dc_motor_assembly.jpg)
 
-DC motorun bobinlerinden akım geçince **manyetik alan** oluşur ve rotor hareket eder. Fırçalı DC motorun iki besleme ucunu ters çevirince manyetik kuvvetin yönü de değişir; motor ters yöne dönebilir. **Servo motor** hedef açıyı tutmak için geri besleme kullanırken **step motor** adımlarla hareket eder. **Mini deney:** Motor sürücü üzerinden yön komutunu değiştir ve dönüşü gözlemle.
+*📷 Fırçalı DC motorun bobin, mıknatıs ve komütatör parçaları. Kaynak: [Ilia Krivoruk (Iliakriv)](https://commons.wikimedia.org/wiki/File:Brushed_dc_motor_assembly.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Görsel değiştirilmeden Wikimedia Commons üzerinden gösteriliyor.*
 
----
+## 🧒 Meraklı Mucit: Bu parça ne işe yarar?
 
-> 📘 **Mucit Akademisi | 2026–2027 Robotik Kodlama Ders Kitabı**
+Motor elektrik enerjisini **mekanik dönme hareketine** çevirir. Fırçalı DC motorda sabit mıknatıslar, dönen bobinler, fırçalar ve **komütatör** birlikte çalışır.
 
-## 🔍 ⚙️ DC motor: Manyetik kuvvetten harekete
+## 🔬 Genç mühendis: İçinde ne oluyor?
 
-Fırçalı DC motorun içinde **bobin, mıknatıs ve komütatör** bulunur. Bobinden akım geçtiğinde manyetik kuvvet oluşur; rotor dönmeye başlar. Komütatör, dönüşün sürmesini sağlayacak biçimde bobindeki akımı değiştirir.
+Bobinden akım geçince manyetik alan oluşur. Bu alan mıknatısların alanıyla etkileşerek **tork** üretir. Komütatör, rotor döndükçe bobindeki akım yönünü uygun anlarda değiştirir ve dönüş sürer. İki besleme kablosunun yerini değiştirince fırçalı DC motorun yönü genellikle tersine döner.
 
-### 🧒 Meraklı Mucit: Nasıl çalışıyor?
+## 📐 Karşılaştırma ve teknik bilgiler
 
-Motorun iki ucundaki **besleme kutuplarını ters çevirmek**, manyetik kuvvetin yönünü değiştirerek dönüş yönünü tersine çevirebilir. Ancak bu, bütün motor türleri için geçerli değildir. Motoru doğrudan Arduino pininden besleme; motor sürücü kullan.
+| Motor | Ne yapar? | Nerede kullanılır? |
+|---|---|---|
+| Fırçalı DC | Sürekli döner; hız/yön kontrol edilir | Robot tekerleği |
+| Konum servosu | Belirli açıyı tutmaya çalışır | Robot kol |
+| Step motor | Komutla belirli adımlar atar | 3D yazıcı |
 
-### 🛠️ Genç Mühendis: Karşılaştıralım
+**H-köprüsü** adlı sürücü, motor uçlarındaki gerilim yönünü değiştirebilir. **PWM** açık/kapalı süre oranıyla hızı etkiler.
 
-| Özellik | Açıklama |
-|---|---|
-| DC motor | Sürekli döner; hız ve yön kontrolü |
-| Servo motor | Geri beslemeyle belirli konuma gider (standart konum servosu) |
-| Step motor | Elektrik darbeleriyle adım adım ilerler |
+## 🤯 Biliyor muydun?
 
-PWM, motorun ortalama besleme etkisini değiştirerek hız kontrolünde kullanılır.
+⚠️ Bir DC motorun iki ucu elektriksel olarak hep sabit '+/-' sayılmaz: iki uçtaki polariteyi ters çevirmek dönüş yönünü değiştirir. **Arduino pininden motoru doğrudan besleme.** Mucitek'te sağ motor D5–D6, sol motor D9–D10 kontrol hatlarıyla sürülür (koddaki motor sürücüsü üzerinden).
 
-### 🤯 Biliyor muydun?
+## 🎯 Mini mühendislik görevi
 
-**Mühendislik sırrı:** Motor çalışırken aynı zamanda gerilim de üretebilir (ters EMK). Yük arttığında motorun çektiği akım artabilir.
+Önce yavaş PWM, sonra yüksek PWM kullan. Robot havadayken yön değiştir; tekerleğin hangi yönde döndüğünü ve nedenini anlat.
 
-### 🧪 Deney zamanı!
+## 📁 Bu bölümdeki uygulamalar
 
-Motor sürücüsündeki yön girişlerini değiştir ve tekerleğin yönünü gözlemle. Neden sadece tek bir kabloyu değiştirmek yeterli olmayabilir?
+- 🧪 **ders 3 motor hiz kontrol** — [ders açıklaması](ders_3_motor_hiz_kontrol/README.md) · [Arduino kodu](ders_3_motor_hiz_kontrol/ders_3_motor_hiz_kontrol.ino)
+- 🧪 **ders 3 tek motor kontrol** — [ders açıklaması](ders_3_tek_motor_kontrol/README.md) · [Arduino kodu](ders_3_tek_motor_kontrol/ders_3_tek_motor_kontrol.ino)
 
-> ⚠️ **Güvenlik:** Bağlantı değiştirirken enerjiyi kes. LED için akım sınırlama direnci kullan; motorları uygun sürücü ve beslemeyle çalıştır. Gerçek gaz kaçağıyla deney yapma.
+> ⚠️ **Güvenlik:** Devre bağlantılarını değiştirmeden önce gücü kes. Harici motorları doğrudan Arduino pininden sürme. Deneylerde uygun sürücü, direnç ve besleme kullan.
 
----
-
-## 📂 Bu bölümün uygulama kodları ve önceki ders notları
-
-# ⚙️ 03 - DC Motor Uygulamaları
-
-Bu kategori DC motorlari calistirma, yon verme ve hiz ayarlama kodlari icindir.
-
-ROBOMER anakartinda sag motor D5-D6, sol motor D9-D10 pinlerine baglidir.
-
-## 🌟 Bu bölümde neler olacak?
-
-- Tek motor calistirma
-- Motor yon kontrolu
-- Motor hiz kontrolu
-- Iki motoru birlikte kullanma
-
-Yeni motor kodlari bu klasore eklenecek.
-
-## 📁 Eklenen örnekler
-
-- `ders_3_tek_motor_kontrol`: Sag motoru ileri yonde calistirir.
-- `ders_3_motor_hiz_kontrol`: Motoru once yavas, sonra hizli calistirir.
-## ⭐ Mucit notu
-
-Bu bölümdeki örnekleri sırayla dene. Küçük adımlar birleşince büyük robot projelerine dönüşür.
-
-
+[⬅️ Tüm 2026–2027 Arduino dersleri](../README.md)
