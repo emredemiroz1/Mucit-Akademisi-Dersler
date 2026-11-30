@@ -1,3 +1,13 @@
+![Algoritma dersindeki gerçek LED bileşenleri](https://commons.wikimedia.org/wiki/Special:FilePath/LED_leads.png)
+
+*📷 LED anot ve katot örneği: [QuodScripsiScripsi, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
+
+## 🧠 Mühendislikte algoritma neden işe yarar?
+
+Bir LED'i yakmak için **pini seç → çıkış ayarla → HIGH yaz → bekle → LOW yaz** sırasını kullanırız. Robot için de **sensörü oku → koşulu kontrol et → motoru sür** sırasını izleriz. Aynı mantık hem mutfak tariflerinde hem robotlarda çalışır! [Gerçek kodlarla örnekleri aç](../Arduino_Kodlari/README.md).
+
+---
+
 # 🧠 Algoritmik düşünme
 
 [⬅️ Kart tanıtımı](01_RoboMer_Kart_Tanitimi.md) · [📚 Ders notları](README.md) · [Satır kodlama ➡️](03_Satir_Kodlamaya_Baslangic.md)
