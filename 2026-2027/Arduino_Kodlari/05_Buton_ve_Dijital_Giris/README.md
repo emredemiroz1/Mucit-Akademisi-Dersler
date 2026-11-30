@@ -1,54 +1,58 @@
-![🔘 Buton: Bir dokunuş nasıl komut olur? - Mucit Akademisi konu görseli](gorseller/konu-kapagi.svg)
+# 🔘 Mucitek butonu: Pull-up ve pull-down
 
-> 📘 **Mucit Akademisi | 2026–2027 Robotik Kodlama Ders Kitabı**
+> **2026–2027 | Arduino dersleri** · Gerçek parça fotoğrafları + mühendislik mantığı + küçük deneyler
 
-## 🔍 🔘 Buton: Bir dokunuş nasıl komut olur?
+## 📷 Gerçek parçayı tanı
 
-Buton, devreyi **açıp kapatan mekanik anahtardır**. Mikrodenetleyici girişinde HIGH veya LOW seviyeleri okunur. Boşta kalan girişin rastgele değer üretmesine **floating giriş** denir.
+![Gerçek basmalı butonun üstten görünüşü](https://commons.wikimedia.org/wiki/Special:FilePath/Push_Button-top.jpg)
 
-### 🧒 Meraklı Mucit: Nasıl çalışıyor?
+*📷 Gerçek basmalı butonun üstten görünüşü. Kaynak: [Edwiyanto](https://commons.wikimedia.org/wiki/File:Push_Button-top.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Görsel değiştirilmeden Wikimedia Commons üzerinden gösteriliyor.*
 
-**Pull-up** direnci butona basılmadığında girişi belirli bir seviyede tutar. `INPUT_PULLUP` kullanıldığında birçok devrede basılan buton LOW okunur.
+## 🧒 Meraklı Mucit: Bu parça ne işe yarar?
 
-### 🛠️ Genç Mühendis: Karşılaştıralım
+Buton küçük bir **anahtardır**: basınca iki bağlantıyı birleştirir, bırakınca ayırır. Ama mikrodenetleyici girişi serbest kalırsa rastgele 0/1 görebiliriz. İşte **pull-up** ve **pull-down** dirençleri bu sorunu çözer.
 
-Mekanik butonun kontakları çok kısa süre zıplayabilir: buna **debounce** (sekme giderme) denir.
+## 🔬 Genç mühendis: İçinde ne oluyor?
 
-### 🤯 Biliyor muydun?
+**Mucitek'te D7 butonu `INPUT_PULLUP` ile okunuyor:** basılmamışken giriş dirençle **VCC'ye çekilir → HIGH (1)**. Basılınca buton giriş ucunu **GND'ye bağlar → LOW (0)**. Pull-down tasarımda direnç GND'ye bağlıdır; buton basılınca giriş VCC'ye bağlanır. Sonuç tam tersidir.
 
-**Mühendislik sırrı:** Dijital giriş yalnızca 0 ve 1 demek değildir; bu seviyelerin gerçek gerilim eşikleri vardır.
+## 📐 Karşılaştırma ve teknik bilgiler
 
-### 🧪 Deney zamanı!
+| Buton | Pull-up (Mucitek D7) | Pull-down (örnek devre) |
+|---|---|---|
+| Basılmadı | `HIGH` = **1** | `LOW` = **0** |
+| Basıldı | `LOW` = **0** | `HIGH` = **1** |
 
-Butona bir kez basınca sayaç bazen neden iki kez artıyor? Yazılımla debounce dene.
+> **Önemli:** Bu tablo normalde açık (NO) buton ve gösterilen direnç bağlantıları içindir. Mucitek'in fiziksel bağlantısını değiştirmeden kodu `INPUT_PULLDOWN` yapmak eşdeğer değildir; AVR tabanlı Uno'da dahili `INPUT_PULLDOWN` da bulunmaz.
 
-> ⚠️ **Güvenlik:** Bağlantı değiştirirken enerjiyi kes. LED için akım sınırlama direnci kullan; motorları uygun sürücü ve beslemeyle çalıştır. Gerçek gaz kaçağıyla deney yapma.
+## 🤯 Biliyor muydun?
 
----
+🤯 **Floating** giriş, girişi 1'e veya 0'a sabitleyen bağlantı yokken rastgele değişen okumadır. **Debounce** ise buton kontakları basılınca birkaç milisaniyelik sekmeyi filtrelemektir. Mucitek'teki anahtar örnek kodunda **D4**, LED örneklerinde **D13** kullanılır.
 
-## 📂 Bu bölümün uygulama kodları ve önceki ders notları
+### 🔧 Gerçek devre şeması: 1 ve 0 nereden geliyor?
 
-# 🔘 05 - Buton ve Dijital Giriş
+![Pull-up ve pull-down butonun bağlantı şeması](gorseller/pull-up-pull-down.svg)
 
-Bu kategori buton okuma ve dijital giris uygulamalari icindir.
+Şemadaki mavi kutu **mikrodenetleyicinin giriş pinini** gösterir. Sol devrede direnç girişi + beslemeye, sağ devrede GND'ye çeker. Mucitek kartındaki D7 **soldaki pull-up** mantığıyla çalışır.
 
-ROBOMER anakartinda buton D7, anahtar D4 pinine baglidir.
+```cpp
+pinMode(7, INPUT_PULLUP);
+if (digitalRead(7) == LOW) {
+  // Basılı: LED'i yak
+}
+```
 
-## 🌟 Bu bölümde neler olacak?
+**Yanlış bilinen:** Buton **basılınca mutlaka 1 gönderir** diye bir kural yoktur. Sinyalin yönünü **devre bağlantısı** belirler.
 
-- Butona basilip basilmadigini okuma
-- Buton ile LED yakma
-- Buton ile buzzer veya motor kontrolu
-- Pull-up ve pull-down mantigini anlama
+## 🎯 Mini mühendislik görevi
 
-Yeni buton kodlari bu klasore eklenecek.
+D7 butonuna basmadan `digitalRead(7)` sonucunu tahmin et, sonra basınca tahminini test et. Basılıyken LED yanıyorsa kodun neden `LOW` kontrolü yaptığını anlat.
 
-## 📁 Eklenen örnekler
+## 📁 Bu bölümdeki uygulamalar
 
-- `ders_5_buton_led_kontrol`: Butona basinca LED yakar.
-- `ders_5_anahtar_led_kontrol`: Anahtar acikken LED yakar.
-## ⭐ Mucit notu
+- 🧪 **ders 5 anahtar led kontrol** — [ders açıklaması](ders_5_anahtar_led_kontrol/README.md) · [Arduino kodu](ders_5_anahtar_led_kontrol/ders_5_anahtar_led_kontrol.ino)
+- 🧪 **ders 5 buton led kontrol** — [ders açıklaması](ders_5_buton_led_kontrol/README.md) · [Arduino kodu](ders_5_buton_led_kontrol/ders_5_buton_led_kontrol.ino)
 
-Bu bölümdeki örnekleri sırayla dene. Küçük adımlar birleşince büyük robot projelerine dönüşür.
+> ⚠️ **Güvenlik:** Devre bağlantılarını değiştirmeden önce gücü kes. Harici motorları doğrudan Arduino pininden sürme. Deneylerde uygun sürücü, direnç ve besleme kullan.
 
-
+[⬅️ Tüm 2026–2027 Arduino dersleri](../README.md)
