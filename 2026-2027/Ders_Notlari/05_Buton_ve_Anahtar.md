@@ -1,3 +1,26 @@
+## 📷 Gerçek buton ve mühendislik bağlantı şeması
+
+![Gerçek mekanik basmalı buton](https://commons.wikimedia.org/wiki/Special:FilePath/Push_Button-top.jpg)
+
+*📷 Gerçek buton: [Edwiyanto, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Push_Button-top.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
+![Pull-up ve pull-down elektriksel bağlantı şeması](../Arduino_Kodlari/05_Buton_ve_Dijital_Giris/gorseller/pull-up-pull-down.svg)
+
+## 🧠 Mucitek butonu neden basınca 0 gönderir?
+
+Mucitek'in D7 buton örneğinde `pinMode(7, INPUT_PULLUP)` bulunur. **Pull-up direnci**, butona basılmadığında girişi beslemeye doğru çekip **HIGH (1)** tutar; buton basıldığında giriş **GND'ye bağlanıp LOW (0)** olur.
+
+| Butonun hâli | Pull-up (Mucitek D7) | Pull-down (ayrı devre) |
+|---|---|---|
+| Basılmıyor | 1 / HIGH | 0 / LOW |
+| Basılıyor | 0 / LOW | 1 / HIGH |
+
+**Pull-down neden ters?** Çünkü bu defa direnç girişi GND'ye çeker, basılan buton girişi beslemeye bağlar. **Devrenin gerçek bağlantısını değiştirmeden yalnızca kodu INPUT_PULLDOWN yapmak aynı sonucu üretmez; klasik Uno/Nano AVR'de dahili INPUT_PULLDOWN bulunmaz.**
+
+⚠️ **Anahtar bağlantısı notu:** Sınıf ders notlarımızda anahtar **D2**, depodaki eski örnek kodda **D4** olarak geçer. Bu iki donanım bağlantısını aynıymış gibi kabul etme; Mucitek kart sürümündeki etiketi/şemayı kontrol et.
+
+---
+
 # 🔘 Buton ve anahtar
 
 [⬅️ LED uygulamaları](04_LED_Uygulamalari.md) · [📚 Ders notları](README.md)
