@@ -1,3 +1,13 @@
+![Arduino Nano kartının gerçek fotoğrafı](https://commons.wikimedia.org/wiki/Special:FilePath/Arduino%20Nano%20V3.0.JPG)
+
+*📷 Temsili Arduino Nano mikrodenetleyici: [Mauricio V., Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino_Nano_V3.0.JPG) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Mucitek kartının birebir fotoğrafı değildir.*
+
+## 🔬 Mühendislik sırrı: Kod nereye gider?
+
+Arduino IDE'de derlenen program, mikrodenetleyicinin anlayacağı **makine komutlarına** dönüşerek karta yüklenir. **setup()** başlangıç hazırlığı, **loop()** tekrar eden çalışma içindir. `pinMode`, `digitalWrite`, `analogRead` gibi işlevler mikrodenetleyicinin fiziksel pinlerini kontrol etmeyi sağlar.
+
+---
+
 # 💻 Satır kodlamaya başlangıç
 
 [⬅️ Algoritma](02_Algoritmik_Dusunme.md) · [📚 Ders notları](README.md) · [LED uygulamaları ➡️](04_LED_Uygulamalari.md)
