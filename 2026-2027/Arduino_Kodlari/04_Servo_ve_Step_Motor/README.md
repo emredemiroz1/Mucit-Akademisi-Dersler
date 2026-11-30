@@ -1,56 +1,48 @@
-![🦾 Servo ve step motorların sırrı - Mucit Akademisi konu görseli](gorseller/konu-kapagi.svg)
+# 🦾 Servo ve step motor: Açıyı nasıl bilirler?
 
-> 📘 **Mucit Akademisi | 2026–2027 Robotik Kodlama Ders Kitabı**
+> **2026–2027 | Arduino dersleri** · Gerçek parça fotoğrafları + mühendislik mantığı + küçük deneyler
 
-## 🔍 🦾 Servo ve step motorların sırrı
+## 📷 Gerçek parçayı tanı
 
-Standart konum servosu, içinde motor, dişli, kontrol devresi ve çoğunlukla **potansiyometre** barındırır. Kontrol devresi hedef açı ile ölçülen açıyı karşılaştırır. Step motor ise bobinleri sırayla enerjilendirerek küçük açısal adımlar atar.
+![SG90 tipi mikro servo motor ve aparatları](https://commons.wikimedia.org/wiki/Special:FilePath/Micro%20Servo%20Motor%20TowerPro%20SG90%20e%20Acess%C3%B3rios.png)
 
-### 🧒 Meraklı Mucit: Nasıl çalışıyor?
+*📷 SG90 tipi mikro servo motor ve aparatları. Kaynak: [Luiz Augusto Souza de Mesquita](https://commons.wikimedia.org/wiki/File:Micro_Servo_Motor_TowerPro_SG90_e_Acess%C3%B3rios.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Görsel değiştirilmeden Wikimedia Commons üzerinden gösteriliyor.*
 
-Servo sinyal kablosu motoru beslemez; servo için uygun **ayrı güç kaynağı** gerekebilir. Step motoru da sürücüsüz doğrudan mikrodenetleyici pinine bağlama.
+![Adım motoru örneği](https://commons.wikimedia.org/wiki/Special:FilePath/Motor%20de%20passo.jpg)
 
-### 🛠️ Genç Mühendis: Karşılaştıralım
+*📷 Adım motoru örneği. Kaynak: [PilgrimGuy](https://commons.wikimedia.org/wiki/File:Motor_de_passo.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Görsel değiştirilmeden Wikimedia Commons üzerinden gösteriliyor.*
 
-| Özellik | Açıklama |
-|---|---|
-| Standart servo | Hedef açıyı tutmaya çalışır |
-| Sürekli dönen servo | Açı yerine yön ve hız kontrol edilir |
-| Step motor | Belirli adımlarla hareket eder |
+## 🧒 Meraklı Mucit: Bu parça ne işe yarar?
 
-### 🤯 Biliyor muydun?
+Her motor aynı görevi yapmaz. Servo **hedef konuma**, step motor ise **sayılan adımlara** göre hareket ettirilebilir. Bu yüzden robot kolu ile 3D yazıcının motor seçimi farklı olabilir.
 
-**Mühendislik sırrı:** Geri besleme, robot kolunun hedef açıdan sapmasını azaltmaya yardım eder; step motorlarda geri besleme her zaman bulunmaz.
+## 🔬 Genç mühendis: İçinde ne oluyor?
 
-### 🧪 Deney zamanı!
+Standart konum servosu içinde DC motor, dişli, kontrol kartı ve çoğunlukla bir **potansiyometre** vardır. Potansiyometre mevcut açıyı geri bildirir. Step motor ise bobinlerini sırayla enerjilendirerek döner; **sürücü** gerekir.
 
-Servo için 30°, 90° ve 150° komutlarını dene. Step motorla aynı hareketi yapmak için neye ihtiyaç duyarsın?
+## 📐 Karşılaştırma ve teknik bilgiler
 
-> ⚠️ **Güvenlik:** Bağlantı değiştirirken enerjiyi kes. LED için akım sınırlama direnci kullan; motorları uygun sürücü ve beslemeyle çalıştır. Gerçek gaz kaçağıyla deney yapma.
+| Tür | Kontrol | Güçlü yanı |
+|---|---|---|
+| Standart servo | Hedef açı + geri besleme | Konum tutma |
+| Sürekli dönen servo | Hız ve yön | Küçük tekerlek sürme |
+| Step motor | Adım sayısı ve sırası | Hassas adımlı hareket |
 
----
+Üçü de farklı tiplerdir: standart servo ile sürekli dönüş servosunu karıştırma.
 
-## 📂 Bu bölümün uygulama kodları ve önceki ders notları
+## 🤯 Biliyor muydun?
 
-# 🦾 04 - Servo ve Step Motor
+🎯 **Geri besleme** devrenin 'hedefte miyim?' diye tekrar tekrar kontrol etmesidir. Servo sinyal kablosu motorun gücünü taşımaz. Servo/step motor için uygun harici güç kaynağı ve ortak GND kullan.
 
-Bu kategori servo motor ve step motor uygulamalari icindir.
+## 🎯 Mini mühendislik görevi
 
-## 🌟 Bu bölümde neler olacak?
+Standart servoya 0°, 90°, 180° komutlarını sırayla gönder (servo modelinin gerçek hareket aralığını aşma). Step motor 200 adım/tur ise 50 adım kaç derecedir?
 
-- Servo motoru belirli acilara dondurme
-- Servo ile basit hareketler yapma
-- Step motorun adim adim hareket etmesi
-- Motor acisi, hiz ve sure denemeleri
+## 📁 Bu bölümdeki uygulamalar
 
-Yeni servo ve step motor kodlari bu klasore eklenecek.
+- 🧪 **ders 4 servo acilari** — [ders açıklaması](ders_4_servo_acilari/README.md) · [Arduino kodu](ders_4_servo_acilari/ders_4_servo_acilari.ino)
+- 🧪 **ders 4 step motor ornek** — [ders açıklaması](ders_4_step_motor_ornek/README.md) · [Arduino kodu](ders_4_step_motor_ornek/ders_4_step_motor_ornek.ino)
 
-## 📁 Eklenen örnekler
+> ⚠️ **Güvenlik:** Devre bağlantılarını değiştirmeden önce gücü kes. Harici motorları doğrudan Arduino pininden sürme. Deneylerde uygun sürücü, direnç ve besleme kullan.
 
-- `ders_4_servo_acilari`: Servo motoru 0, 90 ve 180 dereceye goturur.
-- `ders_4_step_motor_ornek`: Step motoru ileri ve geri dondurur.
-## ⭐ Mucit notu
-
-Bu bölümdeki örnekleri sırayla dene. Küçük adımlar birleşince büyük robot projelerine dönüşür.
-
-
+[⬅️ Tüm 2026–2027 Arduino dersleri](../README.md)
