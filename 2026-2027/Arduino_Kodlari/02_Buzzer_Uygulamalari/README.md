@@ -1,4 +1,14 @@
-![🎵 Buzzer: Elektrik nasıl ses olur? - Mucit Akademisi konu görseli](gorseller/konu-kapagi.svg)
+## 📸 Gerçek parçayı tanı
+
+![Buzzer dersinin konu çizimi](gorseller/konu-kapagi.svg)
+
+*Buzzer'ın çalışma prensibini anlatan gerçek fotoğraf ve kesit görseli henüz doğrulanmış açık lisanslı bir kaynakla değiştirilmedi.*
+
+## 🔬 Parçanın içindeki bilim
+
+**Aktif buzzer** uygun DC besleme verilince kendi osilatörüyle ses çıkarabilir. **Pasif buzzer** dışarıdan değişen elektrik sinyali ister; bu sayede farklı frekanslarda notalar üretilebilir. Piezoelektrik elemanlar elektrik sinyalini mekanik titreşime dönüştürür. **Mini deney:** Pasif buzzerda 262 Hz ve 523 Hz sinyallerini karşılaştır; hangisi daha ince sesli?
+
+---
 
 > 📘 **Mucit Akademisi | 2026–2027 Robotik Kodlama Ders Kitabı**
 
