@@ -1,20 +1,50 @@
-# ⚙️ Ders 3 - Tek Motor Kontrol
+# 🔧 ders 3 tek motor kontrol
 
-Bu ornekte sag motoru ileri yonde calistiriyoruz.
+![Gerçek parça fotoğrafı: Brushed_dc_motor_assembly.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Brushed_dc_motor_assembly.jpg)
 
-## 🔌 Pinler
+*📷 Kaynak: [Ilia Krivoruk](https://commons.wikimedia.org/wiki/File:Brushed_dc_motor_assembly.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Fotoğraf değiştirilmemiştir.*
 
-- Sag motor giris 1: D5
-- Sag motor giris 2: D6
+## 🎯 Bu kodun amacı
 
-Motor ters yone donerse D5 ve D6 pinlerinin HIGH/LOW durumlarini degistirebilirsiniz.
+Sağ motor D5–D6 üzerinden iki saniye çalışır, bir saniye durur.
 
-## 🚀 Mini görev
+## 🧠 Kod satırlarında neler oluyor?
 
-Kodu bir kez çalıştır. Sonra küçük bir değişiklik yap ve robotun ya da devrenin nasıl tepki verdiğini gözlemle.
+Motor sürücü iki kontrol sinyalinden yön ve durma komutu oluşturur. `HIGH/LOW` ve `LOW/LOW` durumları motor sürücüsünün davranışına bağlıdır.
 
-## ⭐ Mucit notu
+## 🔬 Mühendislik sırrı
 
-Hata almak sorun değil. Her hata, devrenin ve kodun nasıl çalıştığını anlamak için yeni bir ipucudur.
+DC motorun bobinindeki akım manyetik alan oluşturur. Fırçalı motorda besleme uçlarını ters bağlamak genellikle dönüş yönünü ters çevirir. Bir motoru **H-köprüsü sürücü** üzerinden çalıştırmak gerekir.
 
+## 💻 Çalışan Arduino kodu
 
+```cpp
+// Ders 3 - Tek Motor Kontrol
+// Sag motoru 2 saniye calistirir, 1 saniye durdurur.
+
+int sagMotor1 = 5;
+int sagMotor2 = 6;
+
+void setup() {
+  pinMode(sagMotor1, OUTPUT);
+  pinMode(sagMotor2, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(sagMotor1, HIGH);
+  digitalWrite(sagMotor2, LOW);
+  delay(2000);
+
+  digitalWrite(sagMotor1, LOW);
+  digitalWrite(sagMotor2, LOW);
+  delay(1000);
+}
+```
+
+## 🎯 Küçük bir görev
+
+`delay(2000)` neden iki saniye eder? Motor uçlarının kutuplarını değiştirmenin fiziksel etkisini açıkla.
+
+> ⚠️ Motorları doğrudan Arduino pinlerine bağlama. Bağlantı değişikliklerinden önce güç bağlantısını ayır.
+
+[⬅️ Gerçek fotoğraflı konu dersine dön](../README.md) · [Arduino kodunu aç](ders_3_tek_motor_kontrol.ino)
