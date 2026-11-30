@@ -1,69 +1,47 @@
-## 📸 Gerçek parçayı tanı
+# 🎵 Buzzer: Sesin içindeki elektronik
 
-![Gerçek buzzer iç yapısı: piezo disk ve osilatör](https://commons.wikimedia.org/wiki/Special:FilePath/Buzzer_interior.JPG)
+> **2026–2027 | Arduino dersleri** · Gerçek parça fotoğrafları + mühendislik mantığı + küçük deneyler
 
-*Gerçek buzzer iç yapısı: piezoelektrik disk ve osilatör. [RIT RAJARSHI, Wikimedia Commons — lisans ve kaynak bilgisi](https://commons.wikimedia.org/wiki/File:Buzzer_interior.JPG).*
+## 📷 Gerçek parçayı tanı
 
-## 🔬 Parçanın içindeki bilim
+![Aktif buzzer'ın içindeki piezo disk ve osilatör](https://commons.wikimedia.org/wiki/Special:FilePath/Buzzer_interior.JPG)
 
-**Aktif buzzer** uygun DC besleme verilince kendi osilatörüyle ses çıkarabilir. **Pasif buzzer** dışarıdan değişen elektrik sinyali ister; bu sayede farklı frekanslarda notalar üretilebilir. Piezoelektrik elemanlar elektrik sinyalini mekanik titreşime dönüştürür. **Mini deney:** Pasif buzzerda 262 Hz ve 523 Hz sinyallerini karşılaştır; hangisi daha ince sesli?
+*📷 Aktif buzzer'ın içindeki piezo disk ve osilatör. Kaynak: [RIT RAJARSHI](https://commons.wikimedia.org/wiki/File:Buzzer_interior.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Görsel değiştirilmeden Wikimedia Commons üzerinden gösteriliyor.*
 
----
+![Piezoelektrik ses üretici](https://commons.wikimedia.org/wiki/Special:FilePath/2007-07-24%20Piezoelectric%20buzzer.jpg)
 
-> 📘 **Mucit Akademisi | 2026–2027 Robotik Kodlama Ders Kitabı**
+*📷 Piezoelektrik ses üretici. Kaynak: [Gophi](https://commons.wikimedia.org/wiki/File:2007-07-24_Piezoelectric_buzzer.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Görsel değiştirilmeden Wikimedia Commons üzerinden gösteriliyor.*
 
-## 🔍 🎵 Buzzer: Elektrik nasıl ses olur?
+## 🧒 Meraklı Mucit: Bu parça ne işe yarar?
 
-Buzzer, elektrik enerjisini **titreşime**, titreşimi de duyduğumuz **ses dalgalarına** dönüştürür. Piezo buzzerlarda özel bir malzeme elektrik uygulanınca çok küçük biçimde şekil değiştirir.
+Buzzer, elektrik sinyalini mekanik **titreşime**, titreşimi de duyduğumuz **ses dalgasına** çevirir. Piezoelektrik malzeme, uygulanan değişen gerilimle çok az esneyip titreşebilir.
 
-### 🧒 Meraklı Mucit: Nasıl çalışıyor?
+## 🔬 Genç mühendis: İçinde ne oluyor?
 
-**Aktif buzzer** uygun DC besleme verilince kendi sesini üretir. **Pasif buzzer** ise dışarıdan değişen bir sinyal ister; bu yüzden farklı notalar çalabilir. Modülün türünü etiketinden ve veri sayfasından doğrula.
+**Aktif buzzer** içinde bir ses üreteci bulunur; uygun DC besleme verildiğinde sabit bir uyarı sesi çıkarabilir. **Pasif buzzer** ise dışarıdan kare dalga gibi değişen sinyal ister; farklı frekanslarla farklı notalar çalabilir. Parçanın üzerindeki işaretler ve veri sayfası önemlidir.
 
-### 🛠️ Genç Mühendis: Karşılaştıralım
+## 📐 Karşılaştırma ve teknik bilgiler
 
-| Özellik | Açıklama |
-|---|---|
-| Aktif | Genellikle tek bir uyarı sesi | 
-| Pasif | Frekansı değiştirerek farklı notalar | 
+| Özellik | Aktif buzzer | Pasif buzzer |
+|---|---|---|
+| İç osilatör | Genellikle var | Yok |
+| Sadece uygun DC ile ses | Çoğunlukla evet | Genellikle hayır |
+| Farklı müzik notaları | Sınırlı | Evet, frekansı değiştirerek |
+| Arduino `tone()` | Modeline göre uygun olmayabilir | Yaygın kullanım |
 
-Frekans arttıkça ses incelir. Ses yüksekliği (şiddet) ile frekans (incelik) aynı şey değildir.
+## 🤯 Biliyor muydun?
 
-### 🤯 Biliyor muydun?
+🎼 **Frekans** titreşimlerin saniyedeki sayısıdır. 262 Hz yaklaşık Do4, 523 Hz yaklaşık Do5'tir. **İncelik (perde)** frekansla, **ses yüksekliği** titreşimin genliği ve fiziksel yapıyla ilgilidir. Mucitek üzerinde buzzer **D3** pinindedir; kartın buzzer tipini kontrol et.
 
-**Mühendislik sırrı:** `tone()` belirli frekansta kare dalga üretebilir; PWM ile ses üretmek, yalnızca voltajı düşürmek değildir.
+## 🎯 Mini mühendislik görevi
 
-### 🧪 Deney zamanı!
+Pasif buzzerda 262, 330 ve 392 Hz ile Do–Mi–Sol dene. `tone()` ile `delay()` arasındaki farkı gözle. Neden 523 Hz sesi 262 Hz'den daha ince?
 
-Aynı pasif buzzerda 262 Hz ve 523 Hz dene. İkinci ses neden daha ince?
+## 📁 Bu bölümdeki uygulamalar
 
-> ⚠️ **Güvenlik:** Bağlantı değiştirirken enerjiyi kes. LED için akım sınırlama direnci kullan; motorları uygun sürücü ve beslemeyle çalıştır. Gerçek gaz kaçağıyla deney yapma.
+- 🧪 **ders 2 buzzer melodi** — [ders açıklaması](ders_2_buzzer_melodi/README.md) · [Arduino kodu](ders_2_buzzer_melodi/ders_2_buzzer_melodi.ino)
+- 🧪 **ders 2 buzzer yakma** — [ders açıklaması](ders_2_buzzer_yakma/README.md) · [Arduino kodu](ders_2_buzzer_yakma/ders_2_buzzer_yakma.ino)
 
----
+> ⚠️ **Güvenlik:** Devre bağlantılarını değiştirmeden önce gücü kes. Harici motorları doğrudan Arduino pininden sürme. Deneylerde uygun sürücü, direnç ve besleme kullan.
 
-## 📂 Bu bölümün uygulama kodları ve önceki ders notları
-
-# 🔊 02 - Buzzer Uygulamaları
-
-Bu kategori buzzer ile ses cikarma, uyari sesi ve nota calismalari icindir.
-
-ROBOMER anakartinda buzzer sadece 3 numarali pindedir. Bu klasordeki kodlar D3 pinine gore hazirlanmistir.
-
-## Kitaptaki konu akisi
-
-- Buzzer'in hangi pine bagli oldugunu ogrenme
-- Buzzer'i acip kapatma
-- Nota ve melodi denemeleri
-- Klavyeden piyano gibi etkinlikler
-
-Yeni buzzer kodlari bu klasore eklenecek.
-
-## 📁 Eklenen örnekler
-
-- `ders_2_buzzer_yakma`: D3 pinindeki buzzer'i acip kapatir.
-- `ders_2_buzzer_melodi`: Buzzer ile basit notalar calar.
-## ⭐ Mucit notu
-
-Bu bölümdeki örnekleri sırayla dene. Küçük adımlar birleşince büyük robot projelerine dönüşür.
-
-
+[⬅️ Tüm 2026–2027 Arduino dersleri](../README.md)
