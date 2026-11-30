@@ -1,52 +1,44 @@
-![📊 Analog ve dijital: Dünyayı sayılara çevirmek - Mucit Akademisi konu görseli](gorseller/konu-kapagi.svg)
+# 📊 Potansiyometre, ADC ve PWM
 
-> 📘 **Mucit Akademisi | 2026–2027 Robotik Kodlama Ders Kitabı**
+> **2026–2027 | Arduino dersleri** · Gerçek parça fotoğrafları + mühendislik mantığı + küçük deneyler
 
-## 🔍 📊 Analog ve dijital: Dünyayı sayılara çevirmek
+## 📷 Gerçek parçayı tanı
 
-Potansiyometre, hareketli orta ucu sayesinde **değişken gerilim bölücü** gibi çalışır. Arduino'nun ADC birimi analog gerilimi sayısal değere dönüştürür.
+![Gerçek potansiyometre](https://commons.wikimedia.org/wiki/Special:FilePath/Potentiometer.jpg)
 
-### 🧒 Meraklı Mucit: Nasıl çalışıyor?
+*📷 Gerçek potansiyometre. Kaynak: [Iainf](https://commons.wikimedia.org/wiki/File:Potentiometer.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Görsel değiştirilmeden Wikimedia Commons üzerinden gösteriliyor.*
 
-Klasik Arduino Uno'da 10 bit ADC sonucu genellikle **0–1023** aralığındadır. Bu, 1024 farklı sayısal seviye demektir; ölçüm hassasiyeti ile doğruluk aynı şey değildir.
+## 🧒 Meraklı Mucit: Bu parça ne işe yarar?
 
-### 🛠️ Genç Mühendis: Karşılaştıralım
+Dünyadaki birçok değer **sürekli** değişir: ışık, sıcaklık ve ses gibi. Potansiyometre, döndürülünce orta ucunun gerilimini değiştiren **ayarlanabilir gerilim bölücüdür**.
 
-PWM ise ADC'nin ters işlemi değildir: dijital çıkışı hızlı açıp kapatarak ortalama etkiyi ayarlar.
+## 🔬 Genç mühendis: İçinde ne oluyor?
 
-### 🤯 Biliyor muydun?
+ADC (**analog-dijital dönüştürücü**) girişteki gerilimi sayıya çevirir. Klasik Arduino Uno'nun 10 bit ADC'si uygun referans aralığını yaklaşık **0–1023** sayılarıyla temsil eder. `analogRead()` bu dönüşümle ilişkilidir.
 
-**Mühendislik sırrı:** 10 bit ADC, bir saniyede 1024 ölçüm yapmak demek değildir; **çözünürlüğü** ifade eder.
+## 📐 Karşılaştırma ve teknik bilgiler
 
-### 🧪 Deney zamanı!
+| Kavram | Ne yapar? |
+|---|---|
+| ADC / `analogRead()` | Gerilimi sayıya çevirir |
+| PWM / `analogWrite()` | Dijital çıkışı hızlı açıp kapatarak ortalama etki oluşturur |
+| 10 bit | 2¹⁰ = 1024 seviye |
 
-Potansiyometreyi çevirirken seri monitördeki değeri izle; ortada neden yaklaşık yarı değeri görürsün?
+**Bit sayısı örnekleme hızı değildir.** ADC ile PWM aynı işlem değildir.
 
-> ⚠️ **Güvenlik:** Bağlantı değiştirirken enerjiyi kes. LED için akım sınırlama direnci kullan; motorları uygun sürücü ve beslemeyle çalıştır. Gerçek gaz kaçağıyla deney yapma.
+## 🤯 Biliyor muydun?
 
----
+⚡ PWM çoğu Arduino pininde gerçek analog gerilim üretmez; darbelerin **doluluk oranını** değiştirir. LED parlaklığını veya motorun ortalama güç etkisini böyle kontrol edebiliriz.
 
-## 📂 Bu bölümün uygulama kodları ve önceki ders notları
+## 🎯 Mini mühendislik görevi
 
-# 📊 06 - Analog İşlemler
+Potansiyometreyi en sola, ortaya ve en sağa çevir. `analogRead()` değerlerini karşılaştır. Ortada neden yaklaşık yarı değeri görürsün?
 
-Bu kategori analog deger okuma ve potansiyometre uygulamalari icindir.
+## 📁 Bu bölümdeki uygulamalar
 
-## 🌟 Bu bölümde neler olacak?
+- 🧪 **ders 6 pot led parlaklik** — [ders açıklaması](ders_6_pot_led_parlaklik/README.md) · [Arduino kodu](ders_6_pot_led_parlaklik/ders_6_pot_led_parlaklik.ino)
+- 🧪 **ders 6 potansiyometre okuma** — [ders açıklaması](ders_6_potansiyometre_okuma/README.md) · [Arduino kodu](ders_6_potansiyometre_okuma/ders_6_potansiyometre_okuma.ino)
 
-- Analog ve dijital kavramlari
-- A0 pininden deger okuma
-- Potansiyometre ile LED kontrolu
-- Okunan degeri degiskende saklama
+> ⚠️ **Güvenlik:** Devre bağlantılarını değiştirmeden önce gücü kes. Harici motorları doğrudan Arduino pininden sürme. Deneylerde uygun sürücü, direnç ve besleme kullan.
 
-Yeni analog islem kodlari bu klasore eklenecek.
-
-## 📁 Eklenen örnekler
-
-- `ders_6_potansiyometre_okuma`: A0 degerini seri ekranda gosterir.
-- `ders_6_pot_led_parlaklik`: Potansiyometre ile LED parlakligini ayarlar.
-## ⭐ Mucit notu
-
-Bu bölümdeki örnekleri sırayla dene. Küçük adımlar birleşince büyük robot projelerine dönüşür.
-
-
+[⬅️ Tüm 2026–2027 Arduino dersleri](../README.md)
