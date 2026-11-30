@@ -1,25 +1,51 @@
-# 💡 Ders 1 - LED Yakma
+# 🧪 ders 1 led yakma
 
-Bu ornekte Arduino'nun 13 numarali pinine bagli LED'i yakiyoruz.
+![Gerçek parça fotoğrafı](https://commons.wikimedia.org/wiki/Special:FilePath/LED_leads.png)
 
-## 🎯 Ne öğreneceğiz?
+*Fotoğraf/çizim: [QuodScripsiScripsi](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Değiştirilmemiş Commons görseli.*
 
-- `pinMode()` ile pini cikis yapmayi
-- `digitalWrite()` ile LED yakmayi
-- `setup()` bolumunun ne ise yaradigini
+## 🎯 Deney ne yapıyor?
 
-## 🔌 Devre
+D13 LED setup içinde bir kez yakılır ve sürekli açık kalır.
 
-- LED'in uzun bacagi: 13 numarali pin
-- LED'in kisa bacagi: GND
-- LED ile pin arasina direnc takmayi unutmayin.
+## 🧠 Kodun mantığı
 
-## 🚀 Mini görev
+`setup()` sadece başlangıçta çalışır; `loop()` sürekli tekrar eder. `OUTPUT` pini çıkış yapar.
 
-Kodu bir kez çalıştır. Sonra küçük bir değişiklik yap ve robotun ya da devrenin nasıl tepki verdiğini gözlemle.
+## 🔬 Elektroniğin içindeki bilim
 
-## ⭐ Mucit notu
+LED'in **anot (+)** ve **katot (−)** uçları bulunur. Yarı iletken içinde elektronlar ve oyuklar birleştiğinde ışık yayılır. Kırmızı ile mavi LED farklı yarı iletken yapılar kullanabilir; bu nedenle ileri yön gerilimleri farklıdır. LED'e uygun akım sınırlama direnci gerekir.
 
-Hata almak sorun değil. Her hata, devrenin ve kodun nasıl çalıştığını anlamak için yeni bir ipucudur.
+## 🔌 Kullanılan pinler
 
+Mucitek hazır LED'leri D11, D12 ve D13 üzerindedir. Bu uygulamadaki pinler aşağıdaki koda göre seçilir.
 
+## 💻 Gerçek Arduino kodu
+
+```cpp
+// BU KOD MUCİT AKADEMİSİ İÇİN EMRE DEMİRÖZ HOCA TARAFINDAN HAZIRLANMIŞTIR.
+// Ders 1 - LED Yakma
+// Amac: 13 numarali pine bagli LED'i yakmak.
+// LED'in uzun bacagi 13 numarali pine, kisa bacagi GND pinine baglanir.
+
+int led13 = 13; // LED 13 numarali pine bagli.
+
+void setup() {
+  // pinMode komutu, pinin ne is yapacagini soyler.
+  // OUTPUT: Bu pin disariya elektrik verecek demektir.
+  pinMode(led13, OUTPUT);
+
+  // HIGH komutu LED'i yakar.
+  digitalWrite(led13, HIGH);
+}
+
+void loop() {
+  // LED surekli yanacagi icin burada bir sey yapmiyoruz.
+}
+```
+
+## 🤯 Mini mühendislik görevi
+
+HIGH yerine LOW dene. LED neden söner?
+
+[⬅️ Fotoğraflı ve ayrıntılı bilim dersine dön](../README.md) · [Arduino dosyasını aç](ders_1_led_yakma.ino)
