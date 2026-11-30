@@ -1,3 +1,39 @@
+![⚙️ DC motor: Manyetik kuvvetten harekete - Mucit Akademisi konu görseli](gorseller/konu-kapagi.svg)
+
+> 📘 **Mucit Akademisi | 2026–2027 Robotik Kodlama Ders Kitabı**
+
+## 🔍 ⚙️ DC motor: Manyetik kuvvetten harekete
+
+Fırçalı DC motorun içinde **bobin, mıknatıs ve komütatör** bulunur. Bobinden akım geçtiğinde manyetik kuvvet oluşur; rotor dönmeye başlar. Komütatör, dönüşün sürmesini sağlayacak biçimde bobindeki akımı değiştirir.
+
+### 🧒 Meraklı Mucit: Nasıl çalışıyor?
+
+Motorun iki ucundaki **besleme kutuplarını ters çevirmek**, manyetik kuvvetin yönünü değiştirerek dönüş yönünü tersine çevirebilir. Ancak bu, bütün motor türleri için geçerli değildir. Motoru doğrudan Arduino pininden besleme; motor sürücü kullan.
+
+### 🛠️ Genç Mühendis: Karşılaştıralım
+
+| Özellik | Açıklama |
+|---|---|
+| DC motor | Sürekli döner; hız ve yön kontrolü |
+| Servo motor | Geri beslemeyle belirli konuma gider (standart konum servosu) |
+| Step motor | Elektrik darbeleriyle adım adım ilerler |
+
+PWM, motorun ortalama besleme etkisini değiştirerek hız kontrolünde kullanılır.
+
+### 🤯 Biliyor muydun?
+
+**Mühendislik sırrı:** Motor çalışırken aynı zamanda gerilim de üretebilir (ters EMK). Yük arttığında motorun çektiği akım artabilir.
+
+### 🧪 Deney zamanı!
+
+Motor sürücüsündeki yön girişlerini değiştir ve tekerleğin yönünü gözlemle. Neden sadece tek bir kabloyu değiştirmek yeterli olmayabilir?
+
+> ⚠️ **Güvenlik:** Bağlantı değiştirirken enerjiyi kes. LED için akım sınırlama direnci kullan; motorları uygun sürücü ve beslemeyle çalıştır. Gerçek gaz kaçağıyla deney yapma.
+
+---
+
+## 📂 Bu bölümün uygulama kodları ve önceki ders notları
+
 # ⚙️ 03 - DC Motor Uygulamaları
 
 Bu kategori DC motorlari calistirma, yon verme ve hiz ayarlama kodlari icindir.
