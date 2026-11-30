@@ -1,6 +1,30 @@
-![ESP32 Projeleri. NodeMCU-32S ile ışıktan robot kola.](gorseller/kapak.svg)
-
 # 🚀 ESP32 Projeleri
+
+![Gerçek ESP32 geliştirme kartı; NodeMCU-32S ile aynı aileden temsili ESP32 kartı](https://commons.wikimedia.org/wiki/Special:FilePath/ESP32%20Dev%20Board.jpg)
+
+*📷 Gerçek ESP32 geliştirme kartı — [Edwiyanto, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ESP32_Dev_Board.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Fotoğraftaki kartın NodeMCU-32S ile birebir aynı model olduğu doğrulanmamıştır.*
+
+## 📷 Bu derslerde hangi gerçek parçaları kullanıyoruz?
+
+| 💡 LED | 🎵 Pasif buzzer | 🦾 Servo motor |
+|---|---|---|
+| ![LED anot-katot](https://commons.wikimedia.org/wiki/Special:FilePath/LED_leads.png) | ![Buzzer iç yapısı](https://commons.wikimedia.org/wiki/Special:FilePath/Buzzer_interior.JPG) | ![SG90 servo motor](https://commons.wikimedia.org/wiki/Special:FilePath/Micro%20Servo%20Motor%20TowerPro%20SG90%20e%20Acess%C3%B3rios.png) |
+| [LED bağlantısı ve yarı iletken yapısı](02_Harici_LED/README.md) | [Aktif–pasif buzzer ve frekans](03_Pasif_Buzzer/README.md) | [Servo geri beslemesi ve PWM](05_SG90_Servo_Testi/README.md) |
+
+*Görsel kaynakları: [LED — QuodScripsiScripsi, CC0](https://commons.wikimedia.org/wiki/File:LED_leads.png), [Buzzer — RIT RAJARSHI, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Buzzer_interior.JPG), [Servo — Luiz Augusto Souza de Mesquita, CC0](https://commons.wikimedia.org/wiki/File:Micro_Servo_Motor_TowerPro_SG90_e_Acess%C3%B3rios.png).*
+
+## 📚 Her uygulamanın ayrı resimli ders kitabı
+
+| Ders | Açıklama ve parça fotoğrafı | Kod |
+|---|---|---|
+| 01 | [Kart LED Blink — kart üzerindeki ışık](01_Kart_LED_Blink/README.md) | [INO](01_Kart_LED_Blink/01_Kart_LED_Blink.ino) |
+| 02 | [Harici LED — anot, katot, direnç](02_Harici_LED/README.md) | [INO](02_Harici_LED/02_Harici_LED.ino) |
+| 03 | [Pasif buzzer — ses ve frekans](03_Pasif_Buzzer/README.md) | [INO](03_Pasif_Buzzer/03_Pasif_Buzzer.ino) |
+| 04 | [Wi‑Fi — radyo haberleşmesi ve IP](04_WiFi_Internet_Baglantisi/README.md) | [INO](04_WiFi_Internet_Baglantisi/04_WiFi_Internet_Baglantisi.ino) |
+| 05 | [SG90 — servo motor ve açı kontrolü](05_SG90_Servo_Testi/README.md) | [INO](05_SG90_Servo_Testi/05_SG90_Servo_Testi.ino) |
+| 06 | [Robot kol — 4 servo ve telefon kontrolü](06_WiFi_Robot_Kol/README.md) | [INO](06_WiFi_Robot_Kol/06_WiFi_Robot_Kol.ino) |
+
+---
 
 **Arıf, önce kartın ışığını yak. Sonra elektronik bir melodi çal, Wi-Fi’ye bağlan ve telefonundan kendi robot kolunu hareket ettir!**
 

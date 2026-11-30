@@ -1,59 +1,66 @@
-# 🚀 2026-2027 Arduino Kodları
+# 🚀 Mucitek ile 2026–2027 Robotik Kodlama
 
-Bu klasorde kodlar konularina gore ayrilmistir. Boylece aradiginiz uygulamayi daha kolay bulabilirsiniz.
+**Eski adıyla RoboMer**, yeni adıyla **Mucitek** geliştirme kartımızda kod yazarak gerçek mühendislik konularını öğreniyoruz. Her bölümde parça fotoğrafları, iç yapının bilimi, kullanılan gerçek Arduino komutları ve kendi deneyin var.
 
-## 🔌 ROBOMER pin bilgisi
+![Gerçek elektronik parçalar: LED anot ve katot](https://commons.wikimedia.org/wiki/Special:FilePath/LED_leads.png)
 
-- LED'ler: D11, D12, D13
-- Buzzer: D3
-- Sag motor: D5, D6
-- Sol motor: D9, D10
-- Buton: D7
-- Anahtar: D4
+*📷 Gerçek LED bağlantıları: [QuodScripsiScripsi, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
-## 🧩 Kategori listesi
+## 🧩 14 resimli konu, 27 Arduino uygulaması
 
-- `01_LED_Uygulamalari`: LED yakma, sirayla yakma, trafik lambasi, parlaklik.
-- `02_Buzzer_Uygulamalari`: Buzzer caldirma, nota ve melodi calismalari.
-- `03_DC_Motor_Uygulamalari`: Motor calistirma, yon ve hiz kontrolu.
-- `04_Servo_ve_Step_Motor`: Servo ve step motor hareketleri.
-- `05_Buton_ve_Dijital_Giris`: Buton okuma ve dijital girisler.
-- `06_Analog_Islemler`: Potansiyometre ve analog sensor okuma.
-- `07_mBlock_Oyun_Uygulamalari`: mBlock ile oyun ve canli mod etkinlikleri.
-- `08_Robot_Hareketleri`: Ileri, geri, saga don, sola don gibi temel hareketler.
-- `09_Cizgi_Sensoru_Uygulamalari`: Cizgi algilama ve cizgi izleyen robot.
-- `10_Mesafe_Sensoru_Uygulamalari`: Engel algilama ve mesafe sensoru.
-- `11_Labirent_Robot`: Duvar takip ve labirent cozme.
-- `12_Mini_Sumo_Robot`: Mini sumo robot taktikleri.
-- `13_Bluetooth_Kontrollu_Robot`: Telefon veya Bluetooth ile robot kontrolu.
-- [14 MQ-2 Gaz Sensörü Uygulamaları](14_MQ2_Gaz_Sensoru_Uygulamalari/README.md): LED testi, analog sensör okuma ve gaz uyarısı.
-- [ESP32 Projeleri](ESP32_Projeleri/README.md): NodeMCU-32S ile LED, buzzer, Wi-Fi, SG90 servo ve telefon kontrollü robot kol.
+| Ders / fotoğraflı README | Uygulama sayısı |
+|---|---:|
+| [💡 LED ve ışık: anot, katot, PWM](01_LED_Uygulamalari/README.md) | 5 |
+| [🎵 Buzzer: aktif, pasif, frekans](02_Buzzer_Uygulamalari/README.md) | 2 |
+| [⚙️ DC motor: elektromanyetizma](03_DC_Motor_Uygulamalari/README.md) | 2 |
+| [🦾 Servo ve step motor: açı, geri besleme](04_Servo_ve_Step_Motor/README.md) | 2 |
+| [🔘 Buton: pull-up ve pull-down](05_Buton_ve_Dijital_Giris/README.md) | 2 |
+| [📊 Potansiyometre, ADC ve PWM](06_Analog_Islemler/README.md) | 2 |
+| [🎮 mBlock ve seri komutlar](07_mBlock_Oyun_Uygulamalari/README.md) | 1 |
+| [🤖 Tekerleklerle hareket ve dönüş](08_Robot_Hareketleri/README.md) | 1 |
+| [🛣️ Kızılötesi çizgi algılama](09_Cizgi_Sensoru_Uygulamalari/README.md) | 2 |
+| [📏 Analog mesafe sensörü ve engel](10_Mesafe_Sensoru_Uygulamalari/README.md) | 1 |
+| [🧭 Sağ duvar takibi ve algoritma](11_Labirent_Robot/README.md) | 1 |
+| [🏁 Mini sumo ve sınır algılama](12_Mini_Sumo_Robot/README.md) | 1 |
+| [📱 Bluetooth ile uzaktan robot kontrolü](13_Bluetooth_Kontrollu_Robot/README.md) | 1 |
+| [🔬 MQ-2 metal oksit gaz sensörü](14_MQ2_Gaz_Sensoru_Uygulamalari/README.md) | 4 |
+| [🚀 ESP32 ile 6 ek proje](ESP32_Projeleri/README.md) | 6 |
 
-## ✅ Şu anda hazır olan örnekler
+**Toplam 33 kod uygulaması!** Her uygulama klasöründe bir `.ino` ve çocuklara yönelik ayrı bir **README.md** bulunur.
 
-- LED uygulamalari: 5 ornek
-- Buzzer uygulamalari: 2 ornek
-- DC motor uygulamalari: 2 ornek
-- Servo ve step motor: 2 ornek
-- Buton ve dijital giris: 2 ornek
-- Analog islemler: 2 ornek
-- mBlock / seri kontrol: 1 ornek
-- Robot hareketleri: 1 ornek
-- Cizgi sensoru: 2 ornek
-- Mesafe sensoru: 1 ornek
-- Labirent robot: 1 ornek
-- Mini sumo robot: 1 ornek
-- Bluetooth kontrollu robot: 1 ornek
-- MQ-2 gaz sensörü: 4 örnek
+## 🔌 Mucitek (eski RoboMer) pin rehberi
 
-## 🧭 Nasıl kullanılır?
+| Kartın elemanı | Koddaki pin | Bilmem gereken |
+|---|---|---|
+| 💡 Hazır LED'ler | **D11, D12, D13** | Kodlarımızda HIGH ile yanar |
+| 🎵 Buzzer | **D3** | Kullanılan buzzerın aktif/pasif türünü denetle |
+| ⚙️ Sağ motor sürücüsü | **D5, D6** | PWM ve yön kontrolü |
+| ⚙️ Sol motor sürücüsü | **D9, D10** | PWM ve yön kontrolü |
+| 🔘 Basmalı buton | **D7** | **INPUT_PULLUP**: basılı 0, bırakılmış 1 |
+| 🎚️ Anahtar | **D4 eski örnek kod** / **D2 sınıf notu** | Donanım revizyonuna göre kontrol et |
 
-1. Konu kategorisini secin.
-2. Uygulama klasorunu acin.
-3. `.ino` dosyasini Arduino IDE ile calistirin.
+> **Önemli:** Anahtarın D2 veya D4 olmasına ilişkin mevcut materyaller farklı pin gösteriyor. Bu, kesinleştirilmeden aynı pinmiş gibi anlatılmıyor. Kartın üzerindeki bağlantıyı kontrol edin.
 
-## ⭐ Mucit notu
+## 🔘 Mucitek'in pull-up butonu neden basınca 0 gönderir?
 
-Her klasör yeni bir beceri kazandırır. Kolay görünen kodları bile değiştirip denersen gerçek mucitlik orada başlar.
+![Pull-up ile pull-down butonun gerçek elektrik bağlantı prensipleri](05_Buton_ve_Dijital_Giris/gorseller/pull-up-pull-down.svg)
+
+| Durum | Pull-up (Mucitek D7) | Pull-down (farklı devre) |
+|---|---|---|
+| Basılmıyor | **HIGH = 1** | **LOW = 0** |
+| Basılıyor | **LOW = 0** | **HIGH = 1** |
+
+Pull-up direnci giriş ucunu **VCC'ye**, pull-down direnci **GND'ye** çeker. Butona bastığımızda giriş diğer raya bağlanır. Bu nedenle **0/1'in anlamı yazdığımız koddan önce devre bağlantısına bağlıdır**. [Butonun fotoğrafı ve ayrıntılı dersini aç](05_Buton_ve_Dijital_Giris/README.md).
+
+## 🎯 3 adımda öğren
+
+1. İlgini çeken **fotoğraflı dersin README'sini** oku.
+2. Altındaki uygulama bağlantısına gir; kodu okumadan önce ne yapacağını tahmin et.
+3. Deneyle, bir değeri değiştir, sonucu gözlemle ve **nedenini açıklamaya çalış**.
+
+> ⚠️ **Güvenlik:** Kablolamayı enerji kapalıyken değiştir. LED'e uygun akım sınırlama direnci kullan; motorları Arduino pinlerine doğrudan bağlama; ESP32'nin 3,3 V giriş sınırlarını aşma. Gaz sensörünü gerçek gaz alarmı yerine kullanma.
+
+[⬅️ 2026–2027 dönemi ana sayfasına dön](../README.md) · [📚 Öğrenci ders notları](../Ders_Notlari/README.md)
 
 
+📸 [Gerçek fotoğrafların yazar, kaynak ve Creative Commons lisans bilgileri](../GORSEL_KAYNAKLARI.md)

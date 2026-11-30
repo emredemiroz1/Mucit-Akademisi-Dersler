@@ -1,19 +1,47 @@
-# 🎚️ Ders 6 - Potansiyometre Okuma
+# 🔧 ders 6 potansiyometre okuma
 
-Bu ornekte A0 pininden analog deger okuyoruz ve seri ekranda gosteriyoruz.
+![Gerçek parça fotoğrafı: Potentiometer.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Potentiometer.jpg)
 
-## 🎯 Ne öğreneceğiz?
+*📷 Kaynak: [Iainf](https://commons.wikimedia.org/wiki/File:Potentiometer.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Fotoğraf değiştirilmemiştir.*
 
-- `analogRead()` komutunu
-- Seri ekrana veri yazmayi
-- 0 ile 1023 arasindaki analog degerleri
+## 🎯 Bu kodun amacı
 
-## 🚀 Mini görev
+A0 girişindeki potansiyometre değerini 9600 baud seri monitöre yaklaşık 300 ms aralıklarla yazar.
 
-Kodu bir kez çalıştır. Sonra küçük bir değişiklik yap ve robotun ya da devrenin nasıl tepki verdiğini gözlemle.
+## 🧠 Kod satırlarında neler oluyor?
 
-## ⭐ Mucit notu
+`Serial.begin(9600)` bağlantı hızını, `analogRead(A0)` ADC sayısını, `Serial.println` ekrana yazmayı ayarlar. Uno'da 10-bit ADC 0–1023 aralığındadır.
 
-Hata almak sorun değil. Her hata, devrenin ve kodun nasıl çalıştığını anlamak için yeni bir ipucudur.
+## 🔬 Mühendislik sırrı
 
+Potansiyometre üç uçlu bir **gerilim bölücüdür**. ADC gerilimi dijital sayıya çevirir; PWM ise dijital darbelerin açık kalma süresini değiştirir.
 
+## 💻 Çalışan Arduino kodu
+
+```cpp
+// Ders 6 - Potansiyometre Okuma
+// A0 pininden gelen degeri seri ekrana yazar.
+
+int potansiyometre = A0;
+
+void setup() {
+  Serial.begin(9600);
+}
+
+void loop() {
+  int deger = analogRead(potansiyometre);
+
+  Serial.print("Potansiyometre degeri: ");
+  Serial.println(deger);
+
+  delay(300);
+}
+```
+
+## 🎯 Küçük bir görev
+
+Potansiyometreyi yavaş çevir; değer neden birdenbire 0'dan 1023'e sıçramıyor?
+
+> ⚠️ Motorları doğrudan Arduino pinlerine bağlama. Bağlantı değişikliklerinden önce güç bağlantısını ayır.
+
+[⬅️ Gerçek fotoğraflı konu dersine dön](../README.md) · [Arduino kodunu aç](ders_6_potansiyometre_okuma.ino)

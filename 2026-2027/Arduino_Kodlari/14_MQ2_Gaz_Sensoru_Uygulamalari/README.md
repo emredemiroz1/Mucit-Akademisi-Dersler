@@ -1,85 +1,47 @@
-# 🔎 Ders 14 · MQ-2 Gaz Sensörü
+# 🔬 MQ-2: Gazı nasıl fark eder?
 
-💡 **LED’i dene** → 📊 **Sensörü oku** → 🔔 **Gaz uyarısını çalıştır** → 📚 **Kütüphaneyi kullan**
+> 📘 **2026–2027 robotik kodlama** · Parçayı tanı → çalışma mantığını öğren → uygulamayı dene
 
-Her adımın kendi Arduino dosyası var. Kodları sırayla Arduino IDE’de açıp karta yükle.
+## 📷 Gerçek fotoğraf ve mühendislik çizimi
 
-[⬅️ Arduino kodları listesine dön](../README.md)
+![Gerçek MQ-2 sensör modülü](mq2-modulu.jpg)
 
-## 📷 MQ-2 modülünü tanı
+*📷 Bu gerçek MQ-2 fotoğrafı zaten ders deposunda bulunuyor; harici stok görsel yerine mevcut fotoğraf kullanıldı.*
 
-<img src="./mq2-modulu.jpg" width="520" alt="MQ-2 modülünün üstten fotoğrafı. Sağda metal ağlı başlık, solda 5V, DO, AO ve GND pinleri var.">
+## 🧒 Meraklı Mucit: Ne işe yarar?
 
-*Fotoğraf Soldered Electronics’in 333102 modelini gösteriyor. [Özgün fotoğraf](https://github.com/SolderedElectronics/Butane--LPG---Smoke-sensor-MQ2-breakout-hardware-design/blob/main/OUTPUTS/V1.1.1/333102.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)*
+MQ-2, ortamdan etkilenebilen **metal oksit esaslı bir gaz sensörüdür**. Kartın üzerindeki yuvarlak metal kafes, algılayıcıyı korur. Sensörün içinde ısıtıcı ve algılama malzemesi bulunur.
 
-- **Yuvarlak metal başlık.** İçindeki algılayıcı duman ve bazı yanıcı gazlara tepki verir. Algılayıcının elektrik direnci değişince modülün `AO` ucundaki gerilim de değişir. [MQ-2 üretici bilgisi](https://www.winsen-sensor.com/product/mq-2.html)
-- **Küçük ayar vidası.** Fotoğrafta `ADJUST` yazısının yanında. `DO` dijital çıkışının hangi ölçümde durum değiştireceğini ayarlar. [Modülün pin bilgileri](https://docs.soldered.com/mq/hardware/)
+## 🔬 Genç mühendis: İçinde ne oluyor?
 
-| Modülün ucu | Ne işe yarar? | Arduino Nano bağlantısı |
-| --- | --- | --- |
-| **AO** | Sensörün ölçümünü değişen bir gerilim olarak verir. | **A0** |
-| **DO** | Ayarlanan eşiğe göre 0 veya 1 sinyali verir. | Bu derste boş bırak. |
-| **VCC** veya **5V** | Modüle güç verir. | **5V** |
-| **GND** | Devrenin ortak toprak bağlantısıdır. | **GND** |
+Gaz ortamı değiştikçe algılayıcı malzemenin elektriksel **direnci değişebilir**. Devre bunu bir gerilim olarak okuyup ADC ile sayıya dönüştürebilir. Ancak tek bir MQ-2 değerinden hangi gazın kesin olarak bulunduğunu söyleyemeyiz.
 
-> [!TIP]
-> Modüldeki **AO** analog çıkıştır. Arduino’daki **A0** analog giriştir. Pin sırası modele göre değişebilir. Kabloyu takmadan önce kendi modülündeki yazıları kontrol et.
+## 📐 Bilim ve elektronik tablosu
 
-> [!NOTE]
-> **`int` ve `const int` ne demek?** İkisi de tam sayı saklar. `int gazDegeri` her turda sensörün yeni ölçümünü alır. `const int ledPini = 11;` ise program çalışırken 11 olarak kalır. D12’yi denemek için kodda 11’i 12 yapıp yeniden yükleyebilirsin.
+| Kavram | Açıklama |
+|---|---|
+| Isıtıcı | Algılama elemanını çalışma sıcaklığına yaklaştırır |
+| Analog çıkış | Devredeki direnç/gerilim değişimini yansıtır |
+| Kalibrasyon | Ölçümü anlamlandırmak için gerekir |
+| Eşik | Kodda alarmı başlatan örnek sınır |
 
-## 💡 1. LED’i yak ve söndür
+**Hobi tipi MQ-2, sertifikalı gaz kaçağı alarmı yerine kullanılamaz.**
 
-[📂 LED test kodunu aç](ders_14_01_led_testi/ders_14_01_led_testi.ino)
+## 🤯 Biliyor muydun?
 
-- `setup()` bir kez çalışır. Seçtiğin LED pinini çıkış olarak ayarlar.
-- `loop()` sürekli tekrar eder. `digitalWrite()` ile LED’i yakar ve söndürür. `delay(beklemeSuresi)` her seferinde 500 milisaniye, yani yarım saniye bekletir.
+🔥 Sensörün ısınması zaman alır; ilk dakikalardaki dalgalanma kalibrasyon değildir. Çocuklarla gerçek gaz kaçağı veya yanıcı gaz deneyi **yapmayın**.
 
-> [!TIP]
-> D11’deki LED’i gözlemle. Sonra `ledPini` değerini önce 12, ardından 13 yap. Her değişiklikten sonra yeniden yükle. Bu kez hangi LED yanıp sönüyor?
+## 🎯 Mini deney / mühendislik görevi
 
-## 📊 2. Sensörün ne okuduğunu gör
+İyi havalandırılan güvenli ortamda sensörün ısınma süresince sayısal okumalarını kaydet. Bir sensörün 'yüksek değer' üretmesi neden otomatik olarak 'kesin gaz türü' anlamına gelmez?
 
-[📂 MQ-2 sensör test kodunu aç](ders_14_02_mq2_sensor_testi/ders_14_02_mq2_sensor_testi.ino)
+## 📁 Bu bölümdeki uygulama kodları
 
-1. Sensörün kablolarını fotoğrafın altındaki tabloya göre bağla ve kodu yükle.
-2. Arduino IDE’de **Seri Monitör**’ü aç ve **9600 baud** seç.
-3. Ekranda gördüğün ilk üç değeri not et. Değerler aynı mı?
+- 🔧 [ders 14 01 led testi](ders_14_01_led_testi/ders_14_01_led_testi.ino) — [örnek açıklaması](ders_14_01_led_testi/README.md)
+- 🔧 [ders 14 02 mq2 sensor testi](ders_14_02_mq2_sensor_testi/ders_14_02_mq2_sensor_testi.ino) — [örnek açıklaması](ders_14_02_mq2_sensor_testi/README.md)
+- 🔧 [ders 14 03 mq2 gaz uyarisi](ders_14_03_mq2_gaz_uyarisi/ders_14_03_mq2_gaz_uyarisi.ino) — [örnek açıklaması](ders_14_03_mq2_gaz_uyarisi/README.md)
+- 🔧 [ders 14 04 mq2 kutuphane](ders_14_04_mq2_kutuphane/ders_14_04_mq2_kutuphane.ino) — [örnek açıklaması](ders_14_04_mq2_kutuphane/README.md)
 
-`analogRead(sensorPini)` A0’daki sensörün ham ölçümünü okur. Kod bu sayıyı `gazDegeri` değişkenine yazar ve `Serial.println()` ile ekranda gösterir. Yarım saniye sonra yeniden ölçer.
+> ⚠️ **Güvenlik:** Bağlantıları değiştirmeden önce gücü kes. Motor ve sensörleri üretici gerilim sınırlarına göre bağla.
 
-## 🔔 3. LED’leri ve buzzer’ı birlikte çalıştır
-
-[📂 Gaz uyarısı kodunu aç](ders_14_03_mq2_gaz_uyarisi/ders_14_03_mq2_gaz_uyarisi.ino)
-
-Arduino her ölçümden sonra `if / else` bloklarıyla ne yapacağına karar verir. Önce alarm eşiğine bakar. Alarm seviyesinin altındaysa LED eşiklerini kontrol eder. Alarmda D11, D12 ve D13’teki LED’ler ile D3’teki aktif buzzer aynı anda açılıp kapanır.
-
-| Örnek sensör değeri | Kartın tepkisi |
-| --- | --- |
-| 350’den küçük | 💡 D11 yanar. |
-| 350–499 | 💡💡 D11 ve D12 yanar. |
-| 500–649 | 💡💡💡 Üç LED sürekli yanar. |
-| 650 ve üzeri | 🚨 Üç LED ve buzzer birlikte yarım saniye açılır, yarım saniye kapanır. |
-
-> [!IMPORTANT]
-> 350, 500 ve 650 örnek eşiklerdir. Kendi ölçümlerine göre `ikinciLedEsigi`, `ucuncuLedEsigi` ve `alarmEsigi` sayılarını düzenle. Eşikleri küçükten büyüğe sırala. Alarmı denemek için üçünü de Seri Monitör’de gördüğün değerin altına indirip kodu yeniden yükleyebilirsin.
-
-### 🧠 Mini görev
-
-Sensör tam **500** okursa kaç LED yanar? Alarm sırasında LED’lerin ve buzzer’ın bir saniye açık, bir saniye kapalı kalması için hangi sayıyı değiştirirsin?
-
-## 📚 4. Kütüphaneyle voltajı oku
-
-[📂 Kütüphaneli MQ-2 kodunu aç](ders_14_04_mq2_kutuphane/ders_14_04_mq2_kutuphane.ino)
-
-Kütüphane, programımıza hazır komutlar ekler. Örneğimizde **MQUnifiedsensor** kütüphanesi MQ-2’nin A0’daki çıkış gerilimini volt cinsinden hesaplıyor.
-
-1. Arduino IDE’nin solundaki **Kütüphane Yöneticisi**’ni aç. **MQUnifiedsensor** yaz, Miguel Califa ve ekibinin kütüphanesini yükle. [Arduino IDE kurulum anlatımı](https://docs.arduino.cc/software/ide-v2/tutorials/ide-v2-installing-a-library/)
-2. Aynı **AO → A0**, **VCC → 5V** ve **GND → GND** bağlantılarıyla yeni kodu Arduino Nano’ya yükle.
-3. **Seri Monitör**’ü **9600 baud** ile aç. Aynı satırda ham değeri ve gerilimi göreceksin.
-
-- `analogRead(sensorPini)` A0’dan bir tam sayı okur. Bu sayıyı `int hamDeger` değişkeninde saklarız.
-- `mq2.getVoltage()` birkaç ölçümün ortalamasını alıp volt cinsinden verir. `float gerilim` bu ondalıklı değeri saklar. [MQUnifiedsensor kaynak kodu](https://github.com/miguel5612/MQSensorsLib/blob/master/src/MQUnifiedsensor.cpp)
-
-> [!TIP]
-> **Mini görev.** Seri Monitör’den üç satır seç. Ham sayı yükseldiğinde volt değeri nasıl değişiyor? Ölçümün yaklaşık 512 civarında sabit kaldığını düşün. Ekranda yaklaşık kaç volt görmeyi beklersin?
+[⬅️ Arduino kodları ana listesine dön](../README.md)

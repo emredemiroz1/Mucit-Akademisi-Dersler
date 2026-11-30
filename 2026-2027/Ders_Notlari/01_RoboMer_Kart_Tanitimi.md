@@ -1,6 +1,16 @@
-![RoboMer keşif rehberi; temsili robot çizimi](../../gorseller/robomer-rehber.svg)
+![Gerçek Arduino Nano geliştirme kartı, Mucitek anakartının kendisi değildir](https://commons.wikimedia.org/wiki/Special:FilePath/Arduino%20Nano%20V3.0.JPG)
 
-# 🤖 RoboMer kartını tanıyalım
+*📷 Mikrodenetleyiciye **örnek** Arduino Nano (Mucitek'in kendisinin fotoğrafı değildir). Kaynak: [Mauricio V., Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino_Nano_V3.0.JPG) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
+
+## 🔬 Mucitek anakartı neden bir bilgisayara benzer?
+
+**Mucitek (önceki adıyla RoboMer/MERBoard)** kartının beyni mikrodenetleyicidir. Pinleri **giriş** olarak buton ve sensörlerden sinyal alabilir; **çıkış** olarak LED, buzzer ve motor sürücüye komut verebilir. **Motorun gücü mikrodenetleyici pininden değil, uygun motor sürücüsünden gelmelidir.**
+
+**Gerçek Mucitek pinlerini öğren:** [14 konuluk fotoğraflı kod rehberi](../Arduino_Kodlari/README.md).
+
+---
+
+# 🤖 Mucitek (eski RoboMer) kartını tanıyalım
 
 [📚 Ders notları](README.md) · [Sonraki ders: Algoritma ➡️](02_Algoritmik_Dusunme.md)
 

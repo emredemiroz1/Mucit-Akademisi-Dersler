@@ -1,3 +1,27 @@
+## 📷 Gerçek LED ve iç yapı fotoğrafları
+
+![LED anot katot bacakları](https://commons.wikimedia.org/wiki/Special:FilePath/LED_leads.png)
+
+*📷 LED anot-katot gerçek parça fotoğrafı: [QuodScripsiScripsi, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
+
+![LED yarı iletken çip ve iç bağlantı diyagramı](https://commons.wikimedia.org/wiki/Special:FilePath/Basic_led.svg)
+
+*📐 LED'in iç yapısının çizimi: [KDS4444, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Basic_led.svg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
+## 🔬 LED'in içindeki bilim
+
+LED, **P ve N tipi yarı iletken birleşiminden** oluşur. Elektronlar ve oyuklar yeniden birleştiğinde açığa çıkan enerjinin bir kısmı ışık olarak yayılır. Kırmızı, yeşil ve mavi LED'lerde kullanılan yarı iletken malzeme ve yapılar farklı olduğundan ışığın **rengi** ile LED'in **ileri yön gerilim düşümü** değişebilir.
+
+| Renk | Tipik ileri gerilim |
+|---|---|
+| 🔴 Kırmızı | 1,8–2,2 V |
+| 🟢 Yeşil | 2,0–3,3 V |
+| 🔵 Mavi | 2,8–3,5 V |
+
+Bunlar **tipik aralıklardır**, bütün modellerde sabit değildir. LED akımı seri direnç veya sürücüyle sınırlandırılır. **Anot (+)** çoğu yeni LED'de uzun, **katot (−)** kısa bacaktır. [D11-D13 LED uygulamalarının her birine göz at](../Arduino_Kodlari/01_LED_Uygulamalari/README.md).
+
+---
+
 # 💡 LED uygulamaları
 
 [⬅️ Satır kodlama](03_Satir_Kodlamaya_Baslangic.md) · [📚 Ders notları](README.md) · [Buton ve anahtar ➡️](05_Buton_ve_Anahtar.md)

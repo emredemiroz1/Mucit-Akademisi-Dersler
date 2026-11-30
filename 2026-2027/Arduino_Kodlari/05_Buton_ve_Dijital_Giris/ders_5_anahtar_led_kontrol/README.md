@@ -1,20 +1,68 @@
-# 🔛 Ders 5 - Anahtar ile LED Kontrol
+# 🔧 ders 5 anahtar led kontrol
 
-Bu ornekte anahtar acikken LED yanar, anahtar kapaliyken LED soner.
+![Gerçek parça fotoğrafı: Push_Button-top.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Push_Button-top.jpg)
 
-## 🔌 Pinler
+*📷 Kaynak: [Edwiyanto](https://commons.wikimedia.org/wiki/File:Push_Button-top.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Fotoğraf değiştirilmemiştir.*
 
-- Anahtar: D4
-- LED: D13
+## 🎯 Bu kodun amacı
 
-ROBOMER anakartinda anahtar D4 pinine, LED'ler 11, 12 ve 13 numarali pinlere baglidir.
+Mucitek üzerinde D4 anahtar okunduğunda D13 LED'ini kontrol eder.
 
-## 🚀 Mini görev
+## 🧠 Kod satırlarında neler oluyor?
 
-Kodu bir kez çalıştır. Sonra küçük bir değişiklik yap ve robotun ya da devrenin nasıl tepki verdiğini gözlemle.
+`pinMode(4, INPUT_PULLUP)` sayesinde boşta HIGH (1), anahtar girişini GND'ye bağladığında LOW (0) okunur. Bu nedenle kod `anahtarDurumu == LOW` koşulunu kullanır.
 
-## ⭐ Mucit notu
+## 🔬 Mühendislik sırrı
 
-Hata almak sorun değil. Her hata, devrenin ve kodun nasıl çalıştığını anlamak için yeni bir ipucudur.
+Butonun elektriksel hâlini belirleyen şey, anahtarın hangi noktaya bağlandığı ve **pull direnci**dir. Bu sayede dijital giriş boşta rastgele değişmez.
 
+### 🧮 Pull-up ve pull-down karşılaştırması
 
+![Pull-up ve pull-down gerçek bağlantı şeması](../gorseller/pull-up-pull-down.svg)
+
+| Buton | Pull-up (Mucitek) | Pull-down |
+|---|---|---|
+| Bırakıldı | HIGH = 1 | LOW = 0 |
+| Basıldı | LOW = 0 | HIGH = 1 |
+
+> **Neden?** Pull-up direnci girişi beslemeye, pull-down direnci GND'ye çeker. Buton basınca giriş diğer raya bağlanır. Uno uyumlu AVR kartlarda dahili `INPUT_PULLUP` vardır; dahili `INPUT_PULLDOWN` bulunmaz.
+
+## 💻 Çalışan Arduino kodu
+
+```cpp
+// BU KOD MUCİT AKADEMİSİ İÇİN EMRE DEMİRÖZ HOCA TARAFINDAN HAZIRLANMIŞTIR.
+// Ders 5 - Anahtar ile LED Kontrol
+// Amac: D4 pinindeki anahtar ile D13 LED'ini kontrol etmek.
+// ROBOMER kartta anahtar D4 pinine baglidir.
+
+int anahtar4 = 4; // Anahtar 4 numarali pine bagli.
+int led13 = 13;  // LED 13 numarali pine bagli.
+
+void setup() {
+  // Anahtar pinini giris olarak ayarliyoruz.
+  pinMode(anahtar4, INPUT_PULLUP);
+
+  // LED pinini cikis olarak ayarliyoruz.
+  pinMode(led13, OUTPUT);
+}
+
+void loop() {
+  // Anahtarin durumunu okuyoruz.
+  int anahtarDurumu = digitalRead(anahtar4);
+
+  // Anahtar acik ise LED yanar.
+  if (anahtarDurumu == LOW) {
+    digitalWrite(led13, HIGH);
+  } else {
+    digitalWrite(led13, LOW);
+  }
+}
+```
+
+## 🎯 Küçük bir görev
+
+Anahtar LOW durumundayken LED neden yanıyor? D4 okumalarını seri monitöre yazdırmayı dene.
+
+> ⚠️ Motorları doğrudan Arduino pinlerine bağlama. Bağlantı değişikliklerinden önce güç bağlantısını ayır.
+
+[⬅️ Gerçek fotoğraflı konu dersine dön](../README.md) · [Arduino kodunu aç](ders_5_anahtar_led_kontrol.ino)

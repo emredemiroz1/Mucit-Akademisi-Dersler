@@ -1,4 +1,6 @@
-![2026–2027 keşif yolculuğu](../gorseller/donem-2026.svg)
+![Gerçek LED bağlantıları — 2026–2027 robotik derslerinde tanıyacağımız parçalardan biri](https://commons.wikimedia.org/wiki/Special:FilePath/LED_leads.png)
+
+*📷 [QuodScripsiScripsi, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
 # 🚀 2026–2027 · Keşif Haritan
 
@@ -20,7 +22,7 @@ Bu klasör, yeni dönemde birlikte yazacağımız Arduino ve robotik kodları i�
 
 | Ders | Konu |
 |---|---|
-| 🤖 [RoboMer kartını tanıyalım](Ders_Notlari/01_RoboMer_Kart_Tanitimi.md) | Pinler, girişler ve çıkışlar |
+| 🤖 [Mucitek (eski RoboMer) kartını tanıyalım](Ders_Notlari/01_RoboMer_Kart_Tanitimi.md) | Pinler, girişler ve çıkışlar |
 | 🧠 [Algoritmik düşünme](Ders_Notlari/02_Algoritmik_Dusunme.md) | İşlem sırası, koşul ve tekrar |
 | 💻 [Satır kodlamaya başlangıç](Ders_Notlari/03_Satir_Kodlamaya_Baslangic.md) | setup, loop ve temel komutlar |
 | 💡 [LED uygulamaları](Ders_Notlari/04_LED_Uygulamalari.md) | Işık kontrolü ve yürüyen ışık |
@@ -31,6 +33,8 @@ Bu klasör, yeni dönemde birlikte yazacağımız Arduino ve robotik kodları i�
 
 > [!IMPORTANT]
 > Ödevlerini yapay zekâya yazdırma. Yazdığın kodu ve çalışma mantığını kendin açıklayabilmelisin.
+
+**🎉 14 ana mühendislik dersi, 27 Mucitek Arduino uygulaması ve 6 ESP32 uygulaması = 33 resimli kod rehberi!** [Tüm kodları ve örnekleri aç](Arduino_Kodlari/README.md).
 
 ## 🧩 Kategoriler
 
@@ -51,6 +55,8 @@ Kodlar kitaptaki uygulama sırasına ve derste ilerleyeceğimiz konulara göre a
 13. 📱 [13 Bluetooth Kontrollu Robot](Arduino_Kodlari/13_Bluetooth_Kontrollu_Robot/README.md)
 14. 🔎 [14 MQ-2 Gaz Sensörü Uygulamaları](Arduino_Kodlari/14_MQ2_Gaz_Sensoru_Uygulamalari/README.md)
 
+[🚀 ESP32 projelerinin gerçek kart, LED, buzzer ve servo fotoğraflı rehberi](Arduino_Kodlari/ESP32_Projeleri/README.md)
+
 ## 🧭 Öğrenciler için yol haritası
 
 - Önce `Arduino_Kodlari` klasörünü aç.
@@ -63,3 +69,6 @@ Kodlar kitaptaki uygulama sırasına ve derste ilerleyeceğimiz konulara göre a
 
 Her kod küçük bir deneydir. Bir satırı değiştir, sonucu gözlemle ve “Neden böyle oldu?” sorusunu sormayı unutma.
 
+
+
+📸 [Gerçek fotoğrafların yazar, kaynak ve Creative Commons lisans bilgileri](GORSEL_KAYNAKLARI.md)
