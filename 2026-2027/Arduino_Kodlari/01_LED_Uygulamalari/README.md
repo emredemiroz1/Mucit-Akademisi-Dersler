@@ -34,7 +34,7 @@ Bu değerler **besleme gerilimi** değil, LED'in üzerinde oluşan **ileri yön 
 
 ## 🤯 Biliyor muydun?
 
-🔌 **Anot (+)** çoğu yeni LED'de uzun bacaktır, **katot (−)** kısa bacaktır; düz kesilmiş plastik kenar da çoğunlukla katodu gösterir. Harici LED'e seri direnç gerekir: örneğin 5 V kaynak, 2 V LED ve 10 mA hedef için R ≈ (5−2)/0,01 = **300 Ω**; **330 Ω** yaygın seçimdir. Mucitek'in kart üzerindeki hazır LED'lerinde akım sınırlama devresi bulunduğundan bağlantıyı kart şemasına göre yap.
+🔌 **Anot (+)** çoğu yeni LED'de uzun bacaktır, **katot (−)** kısa bacaktır; düz kesilmiş plastik kenar da çoğunlukla katodu gösterir. Harici LED'e seri direnç gerekir: örneğin 5 V kaynak, 2 V LED ve 10 mA hedef için R ≈ (5−2)/0,01 = **300 Ω**; **330 Ω** yaygın seçimdir. MuciTech'in kart üzerindeki hazır LED'lerinde akım sınırlama devresi bulunduğundan bağlantıyı kart şemasına göre yap.
 
 ## 🎯 Mini mühendislik görevi
 
