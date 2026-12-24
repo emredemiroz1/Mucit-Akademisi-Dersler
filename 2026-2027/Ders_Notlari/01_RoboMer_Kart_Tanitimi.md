@@ -6,7 +6,7 @@
 
 **MuciTech (önceki adıyla RoboMer/MERBoard)** kartının beyni mikrodenetleyicidir. Pinleri **giriş** olarak buton ve sensörlerden sinyal alabilir; **çıkış** olarak LED, buzzer ve motor sürücüye komut verebilir. **Motorun gücü mikrodenetleyici pininden değil, uygun motor sürücüsünden gelmelidir.**
 
-**Gerçek MuciTech pinlerini öğren:** [20 konuluk kod rehberi](../Arduino_Kodlari/README.md).
+**Gerçek MuciTech pinlerini öğren:** [21 konuluk kod rehberi](../Arduino_Kodlari/README.md).
 
 ---
 
