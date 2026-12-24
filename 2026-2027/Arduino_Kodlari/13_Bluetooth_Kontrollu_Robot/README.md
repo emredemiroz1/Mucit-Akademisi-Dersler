@@ -43,7 +43,7 @@ Telefonla bir komut gönderip Arduino'nun Seri Monitör'ünde hangi karakterin g
 ## 📁 Bu bölümdeki uygulama kodları
 
 - 🔧 [ders 13 bluetooth robot kontrol](ders_13_bluetooth_robot_kontrol/ders_13_bluetooth_robot_kontrol.ino) — [örnek açıklaması](ders_13_bluetooth_robot_kontrol/README.md)
-- 🏠 [Ev ödevi: Gemi Kumandası](Odev/README.md) — kartını bilgisayardan harflerle kumanda et
+- 🏠 [Ev ödevi: Gemi Kumandası](Odev/README.md) — kartını bilgisayardan harflerle kumanda et · [🧩 mBlock hâli](mBlock/README.md)
 
 > ⚠️ **Güvenlik:** Bağlantıları değiştirmeden önce gücü kes. Motor ve sensörleri üretici gerilim sınırlarına göre bağla.
 
