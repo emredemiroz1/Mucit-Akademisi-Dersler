@@ -2,7 +2,7 @@
 
 Butondan başlayıp kasımızla oynanan bir oyuna varıyoruz. Ortaokul seviyesi, Arduino IDE, ek kütüphane gerekmez.
 
-## Karttaki parçalar (Mucitek / Arduino Nano)
+## Karttaki parçalar (MuciTech / Arduino Nano)
 
 | Pin | Parça | Ne işe yarar? |
 |---|---|---|
@@ -11,8 +11,6 @@ Butondan başlayıp kasımızla oynanan bir oyuna varıyoruz. Ortaokul seviyesi,
 | D3 | Buzzer | Ses çıkarır |
 | D11, D12, D13 | LED | Işık verir |
 | A7 | EMG girişi | Kas sinyalini okur |
-
-> Sınıfımızda anahtar D2'dedir. Bazı kart sürümlerinde D4 olabilir. Örnek 1 doğru pini gösterir. D4 çıkarsa kodlardaki `ANAHTAR = 2` satırını `4` yapın.
 
 [⬅️ Tüm 2026–2027 Arduino dersleri](../README.md)
 
