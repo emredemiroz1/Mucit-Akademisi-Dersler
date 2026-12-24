@@ -1,6 +1,6 @@
 // Ders 7 - Klavyeden LED Kontrol
 // Seri ekrandan gelen harfe gore LED yakar.
-// ROBOMER kartta LED'ler 11, 12 ve 13 numarali pinlerdedir.
+// MuciTech kartta LED'ler 11, 12 ve 13 numarali pinlerdedir.
 
 int led11 = 11;
 int led12 = 12;
