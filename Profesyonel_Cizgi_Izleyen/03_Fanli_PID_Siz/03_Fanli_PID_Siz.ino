@@ -1,6 +1,6 @@
 // BU KOD MUCİT AKADEMİSİ İÇİN EMRE DEMİRÖZ HOCA TARAFINDAN HAZIRLANMIŞTIR.
 // Profesyonel Cizgi Izleyen - Fanli PID'siz Taslak
-// ROBOMER kart pinleri:
+// MuciTech kart pinleri:
 // Sag motor: D5-D6, Sol motor: D9-D10
 // Cizgi sensorleri: A0-A7
 // Fan cikisi: D2
