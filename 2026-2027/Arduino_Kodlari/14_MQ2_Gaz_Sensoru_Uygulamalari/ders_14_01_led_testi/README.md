@@ -6,13 +6,13 @@
 
 ## 🎯 Bu kod ne yapıyor?
 
-Mucitek kartında **D11 LED** yarım saniye yanar, yarım saniye söner. `const int` sabit sayıyı saklar; `delay(500)` yarım saniyedir.
+MuciTech kartında **D11 LED** yarım saniye yanar, yarım saniye söner. `const int` sabit sayıyı saklar; `delay(500)` yarım saniyedir.
 
 ## 🔬 MQ-2'nin içindeki bilim
 
 MQ-2'nin algılama katmanı **metal oksit yarı iletken** içerir. İç ısıtıcıyla uygun sıcaklığa geldiğinde ortam gazlarının etkisiyle algılama direnci değişebilir. Kart bunu elektriksel işarete dönüştürür. **Tek başına hangi gaz olduğunu kesin belirleyemez.**
 
-## 🔌 Mucitek bağlantısı
+## 🔌 MuciTech bağlantısı
 
 - Sensörün analog çıkışı: **A0** (LED testinde gerekli değil)
 - Hazır LED'ler: **D11, D12, D13**
