@@ -6,7 +6,7 @@
 
 *📷 Gerçek LED bağlantıları: [QuodScripsiScripsi, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
-## 🧩 19 konu, 45 Arduino uygulaması
+## 🧩 20 konu, 47 Arduino uygulaması
 
 | Ders / fotoğraflı README | Uygulama sayısı |
 |---|---:|
@@ -22,16 +22,17 @@
 | [📏 Analog mesafe sensörü ve engel](10_Mesafe_Sensoru_Uygulamalari/README.md) | 1 |
 | [🧭 Sağ duvar takibi ve algoritma](11_Labirent_Robot/README.md) | 1 |
 | [🏁 Mini sumo ve sınır algılama](12_Mini_Sumo_Robot/README.md) | 1 |
-| [📱 Bluetooth ile uzaktan robot kontrolü](13_Bluetooth_Kontrollu_Robot/README.md) | 1 |
+| [📱 Bluetooth ile uzaktan robot kontrolü](13_Bluetooth_Kontrollu_Robot/README.md) · [🏠 ev ödevi](13_Bluetooth_Kontrollu_Robot/Odev/README.md) | 1 |
 | [🔬 MQ-2 metal oksit gaz sensörü](14_MQ2_Gaz_Sensoru_Uygulamalari/README.md) | 4 |
 | [🕹️ Arduino ile oyun: buton, anahtar ve kas sinyali (EMG)](15_Arduino_Oyun_ve_EMG/README.md) · [🏠 ev ödevleri](15_Arduino_Oyun_ve_EMG/Odev/README.md) | 15 |
 | [🧊 Processing ile 3B oyun: 6 ders örneği, 1 oyun, 4 ev ödevi](16_Processing_3B_Oyun/README.md) | Bilgisayarda |
 | [💧 Su ölçme: akış sensörü, 3 ev ödevi](17_Su_Olcme/README.md) | 1 |
 | [💡 Işık ve refleks: fototransistör, 2 ev ödevi](18_Isik_ve_Refleks/README.md) | 1 |
 | [🎛️ Potansiyometre ve uyarı: eşik, bekleme, VE / VEYA, 4 ev ödevi](19_Potansiyometre_ve_Uyari/README.md) | 1 |
+| [📐 Eğim ve sarsıntı: MPU-6050, 5 ev ödevi](20_Egim_ve_Sarsinti/README.md) | 2 |
 | [🚀 ESP32 ile 6 ek proje](ESP32_Projeleri/README.md) | 6 |
 
-**Toplam 51 kod uygulaması!** Her uygulama klasöründe bir `.ino` ve çocuklara yönelik ayrı bir **README.md** bulunur. 15, 17, 18 ve 19. konularda uygulamalar için ortak rehber vardır, yarım bırakılmış ev ödevleri sayıya katılmadı. 16. konunun Processing dosyaları (`.pde`) bilgisayarda çalıştığı için bu sayıya katılmadı.
+**Toplam 53 kod uygulaması!** Her uygulama klasöründe bir `.ino` ve çocuklara yönelik ayrı bir **README.md** bulunur. 15, 17, 18, 19 ve 20. konularda uygulamalar için ortak rehber vardır, yarım bırakılmış ev ödevleri sayıya katılmadı. 16. konunun Processing dosyaları (`.pde`) bilgisayarda çalıştığı için bu sayıya katılmadı.
 
 ## 🔌 MuciTech (eski RoboMer) pin rehberi
 
