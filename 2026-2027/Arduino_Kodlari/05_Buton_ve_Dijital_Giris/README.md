@@ -1,4 +1,4 @@
-# 🔘 Mucitek butonu: Pull-up ve pull-down
+# 🔘 MuciTech butonu: Pull-up ve pull-down
 
 > **2026–2027 | Arduino dersleri** · Gerçek parça fotoğrafları + mühendislik mantığı + küçük deneyler
 
@@ -14,26 +14,26 @@ Buton küçük bir **anahtardır**: basınca iki bağlantıyı birleştirir, bı
 
 ## 🔬 Genç mühendis: İçinde ne oluyor?
 
-**Mucitek'te D7 butonu `INPUT_PULLUP` ile okunuyor:** basılmamışken giriş dirençle **VCC'ye çekilir → HIGH (1)**. Basılınca buton giriş ucunu **GND'ye bağlar → LOW (0)**. Pull-down tasarımda direnç GND'ye bağlıdır; buton basılınca giriş VCC'ye bağlanır. Sonuç tam tersidir.
+**MuciTech'te D7 butonu `INPUT_PULLUP` ile okunuyor:** basılmamışken giriş dirençle **VCC'ye çekilir → HIGH (1)**. Basılınca buton giriş ucunu **GND'ye bağlar → LOW (0)**. Pull-down tasarımda direnç GND'ye bağlıdır; buton basılınca giriş VCC'ye bağlanır. Sonuç tam tersidir.
 
 ## 📐 Karşılaştırma ve teknik bilgiler
 
-| Buton | Pull-up (Mucitek D7) | Pull-down (örnek devre) |
+| Buton | Pull-up (MuciTech D7) | Pull-down (örnek devre) |
 |---|---|---|
 | Basılmadı | `HIGH` = **1** | `LOW` = **0** |
 | Basıldı | `LOW` = **0** | `HIGH` = **1** |
 
-> **Önemli:** Bu tablo normalde açık (NO) buton ve gösterilen direnç bağlantıları içindir. Mucitek'in fiziksel bağlantısını değiştirmeden kodu `INPUT_PULLDOWN` yapmak eşdeğer değildir; AVR tabanlı Uno'da dahili `INPUT_PULLDOWN` da bulunmaz.
+> **Önemli:** Bu tablo normalde açık (NO) buton ve gösterilen direnç bağlantıları içindir. MuciTech'in fiziksel bağlantısını değiştirmeden kodu `INPUT_PULLDOWN` yapmak eşdeğer değildir; AVR tabanlı Uno'da dahili `INPUT_PULLDOWN` da bulunmaz.
 
 ## 🤯 Biliyor muydun?
 
-🤯 **Floating** giriş, girişi 1'e veya 0'a sabitleyen bağlantı yokken rastgele değişen okumadır. **Debounce** ise buton kontakları basılınca birkaç milisaniyelik sekmeyi filtrelemektir. Mucitek'teki anahtar örnek kodunda **D2**, LED örneklerinde **D13** kullanılır.
+🤯 **Floating** giriş, girişi 1'e veya 0'a sabitleyen bağlantı yokken rastgele değişen okumadır. **Debounce** ise buton kontakları basılınca birkaç milisaniyelik sekmeyi filtrelemektir. MuciTech'teki anahtar örnek kodunda **D2**, LED örneklerinde **D13** kullanılır.
 
 ### 🔧 Gerçek devre şeması: 1 ve 0 nereden geliyor?
 
 ![Pull-up ve pull-down butonun bağlantı şeması](gorseller/pull-up-pull-down.svg)
 
-Şemadaki mavi kutu **mikrodenetleyicinin giriş pinini** gösterir. Sol devrede direnç girişi + beslemeye, sağ devrede GND'ye çeker. Mucitek kartındaki D7 **soldaki pull-up** mantığıyla çalışır.
+Şemadaki mavi kutu **mikrodenetleyicinin giriş pinini** gösterir. Sol devrede direnç girişi + beslemeye, sağ devrede GND'ye çeker. MuciTech kartındaki D7 **soldaki pull-up** mantığıyla çalışır.
 
 ```cpp
 pinMode(7, INPUT_PULLUP);
