@@ -28,7 +28,7 @@ Bobinden akım geçince manyetik alan oluşur. Bu alan mıknatısların alanıyl
 
 ## 🤯 Biliyor muydun?
 
-⚠️ Bir DC motorun iki ucu elektriksel olarak hep sabit '+/-' sayılmaz: iki uçtaki polariteyi ters çevirmek dönüş yönünü değiştirir. **Arduino pininden motoru doğrudan besleme.** Mucitek'te sağ motor D5–D6, sol motor D9–D10 kontrol hatlarıyla sürülür (koddaki motor sürücüsü üzerinden).
+⚠️ Bir DC motorun iki ucu elektriksel olarak hep sabit '+/-' sayılmaz: iki uçtaki polariteyi ters çevirmek dönüş yönünü değiştirir. **Arduino pininden motoru doğrudan besleme.** MuciTech'te sağ motor D5–D6, sol motor D9–D10 kontrol hatlarıyla sürülür (koddaki motor sürücüsü üzerinden).
 
 ## 🎯 Mini mühendislik görevi
 
