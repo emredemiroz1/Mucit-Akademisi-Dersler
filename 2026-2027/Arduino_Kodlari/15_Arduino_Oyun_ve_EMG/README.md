@@ -24,6 +24,10 @@ Butondan başlayıp kasımızla oynanan bir oyuna varıyoruz. Ortaokul seviyesi,
 | 04_Buton_Sayaci | Her basış 1 puan | Puan, bir basışı bir kez saymak |
 | 05_Refleks_Oyunu | Işık yanınca hemen bas | `random`, `millis` |
 | 06_Isigi_Yakala | D12 yanarken bas | Puan, can, seviye |
+| 07_Kac_Kez_Yandi | Işığı say, o kadar bas | `for` döngüsü, hafıza |
+| 08_Bes_Saniye | Tam 5. saniyede bas | Süre ölçmek, hata hesabı |
+| 09_Hizli_Parmak | İki kişilik: kim daha çok basacak? | Fonksiyon yazmak |
+| 10_Engelden_Zipla | Seri Monitör'de engelden zıpla | Çarpışma kontrolü |
 
 Her dosyanın başında kısa bir açıklama ve bir **GÖREV** var.
 
