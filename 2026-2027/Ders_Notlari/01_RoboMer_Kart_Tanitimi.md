@@ -46,8 +46,8 @@ Bir robotu düşün: Butondan veya sensörden bilgi alır, programındaki kurall
 | 🔊 Buzzer | D3 | Ses üretir — çıkış |
 | 🔘 Buton | D7 | Basılma bilgisini verir — giriş |
 | ↔️ Derslerde kullandığımız anahtar | D2 | Konum bilgisi verir — giriş |
-| ⚙️ Sağ motorun kontrol girişleri | D5, D6 | Motor sürücüsünü kontrol eder |
-| ⚙️ Sol motorun kontrol girişleri | D9, D10 | Motor sürücüsünü kontrol eder |
+| ⚙️ Sol motorun kontrol girişleri | D5, D6 | Motor sürücüsünü kontrol eder |
+| ⚙️ Sağ motorun kontrol girişleri | D9, D10 | Motor sürücüsünü kontrol eder |
 | 📊 Analog sensör girişleri | A0–A7 | Analog değer okumada kullanılır |
 
 > [!NOTE]

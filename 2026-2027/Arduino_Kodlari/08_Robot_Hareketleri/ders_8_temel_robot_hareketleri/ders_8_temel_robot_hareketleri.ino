@@ -1,10 +1,10 @@
 // Ders 8 - Temel Robot Hareketleri
 // Robot ileri, geri, saga, sola hareket eder ve durur.
 
-int sagMotor1 = 5;
-int sagMotor2 = 6;
-int solMotor1 = 9;
-int solMotor2 = 10;
+int sagMotor1 = 9;
+int sagMotor2 = 10;
+int solMotor1 = 5;
+int solMotor2 = 6;
 int hiz = 180;
 
 void setup() {

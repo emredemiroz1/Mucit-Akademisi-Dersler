@@ -6,7 +6,7 @@
 
 ## 🎯 Bu uygulamanın amacı
 
-MuciTech sağ motor D5–D6 ve sol motor D9–D10 kontrol hatlarını kullanarak ileri, geri, sağ, sol ve durma hareketlerini sırayla yapar.
+MuciTech sol motor D5–D6 ve sağ motor D9–D10 kontrol hatlarını kullanarak ileri, geri, sağ, sol ve durma hareketlerini sırayla yapar.
 
 ## 🧠 Kodu okuyalım
 
@@ -22,10 +22,10 @@ DC motorların bobinleri manyetik kuvvetle döner. Sağ ve sol tekerlek hızlar�
 // Ders 8 - Temel Robot Hareketleri
 // Robot ileri, geri, saga, sola hareket eder ve durur.
 
-int sagMotor1 = 5;
-int sagMotor2 = 6;
-int solMotor1 = 9;
-int solMotor2 = 10;
+int sagMotor1 = 9;
+int sagMotor2 = 10;
+int solMotor1 = 5;
+int solMotor2 = 6;
 int hiz = 180;
 
 void setup() {

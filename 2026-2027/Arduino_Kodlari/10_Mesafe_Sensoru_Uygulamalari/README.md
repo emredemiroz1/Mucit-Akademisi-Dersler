@@ -36,8 +36,8 @@ Ultrasonik sensör **TRIG** ile ses gönderir, **ECHO** süresinden mesafeyi hes
 ## ⚙️ Bu kodun pinleri
 
 - **A0:** Analog mesafe sensörü
-- **D5–D6:** Sağ motor sürücü kontrolü
-- **D9–D10:** Sol motor sürücü kontrolü
+- **D5–D6:** Sol motor sürücü kontrolü
+- **D9–D10:** Sağ motor sürücü kontrolü
 - **170:** Motor için kullanılan PWM değeri
 
 ## 🎯 Mini görev

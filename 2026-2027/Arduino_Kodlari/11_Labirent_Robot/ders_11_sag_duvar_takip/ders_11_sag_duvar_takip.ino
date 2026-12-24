@@ -8,10 +8,10 @@ int onEsik = 300;
 int yakinEsik = 450;
 int uzakEsik = 190;
 
-int sagMotor1 = 5;
-int sagMotor2 = 6;
-int solMotor1 = 9;
-int solMotor2 = 10;
+int sagMotor1 = 9;
+int sagMotor2 = 10;
+int solMotor1 = 5;
+int solMotor2 = 6;
 int hiz = 160;
 
 void setup() {

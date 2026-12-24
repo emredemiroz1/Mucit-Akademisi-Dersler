@@ -6,7 +6,7 @@
 
 ## 🎯 Bu kodun amacı
 
-Sağ motor D5–D6 sürücü hatlarıyla önce PWM 100, sonra PWM 220 hızında çalışır ve durur.
+Sol motor D5–D6 sürücü hatlarıyla önce PWM 100, sonra PWM 220 hızında çalışır ve durur.
 
 ## 🧠 Kod satırlarında neler oluyor?
 
@@ -20,27 +20,27 @@ DC motorun bobinindeki akım manyetik alan oluşturur. Fırçalı motorda beslem
 
 ```cpp
 // Ders 3 - Motor Hiz Kontrol
-// Sag motor once yavas, sonra hizli calisir.
+// Sol motor once yavas, sonra hizli calisir.
 
-int sagMotor1 = 5;
-int sagMotor2 = 6;
+int solMotor1 = 5;
+int solMotor2 = 6;
 
 void setup() {
-  pinMode(sagMotor1, OUTPUT);
-  pinMode(sagMotor2, OUTPUT);
+  pinMode(solMotor1, OUTPUT);
+  pinMode(solMotor2, OUTPUT);
 }
 
 void loop() {
-  analogWrite(sagMotor1, 100);
-  digitalWrite(sagMotor2, LOW);
+  analogWrite(solMotor1, 100);
+  digitalWrite(solMotor2, LOW);
   delay(2000);
 
-  analogWrite(sagMotor1, 220);
-  digitalWrite(sagMotor2, LOW);
+  analogWrite(solMotor1, 220);
+  digitalWrite(solMotor2, LOW);
   delay(2000);
 
-  digitalWrite(sagMotor1, LOW);
-  digitalWrite(sagMotor2, LOW);
+  digitalWrite(solMotor1, LOW);
+  digitalWrite(solMotor2, LOW);
   delay(1000);
 }
 ```

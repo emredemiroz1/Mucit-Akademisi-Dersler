@@ -30,7 +30,7 @@ Robotun sol ve sağ tekerlekleri ayrı ayrı dönebiliyorsa **diferansiyel sür�
 
 ## 🤯 Biliyor muydun?
 
-⚙️ MuciTech üzerinde sağ motor **D5–D6**, sol motor **D9–D10** hatlarıyla sürücü üzerinden kontrol edilir. İki motoru direkt Arduino pinlerine bağlama; motor sürücü gereklidir.
+⚙️ MuciTech üzerinde sol motor **D5–D6**, sağ motor **D9–D10** hatlarıyla sürücü üzerinden kontrol edilir. İki motoru direkt Arduino pinlerine bağlama; motor sürücü gereklidir.
 
 ## 🎯 Mini deney / mühendislik görevi
 

@@ -43,8 +43,8 @@
 |---|---|---|
 | 💡 Hazır LED'ler | **D11, D12, D13** | Kodlarımızda HIGH ile yanar |
 | 🎵 Buzzer | **D3** | Kullanılan buzzerın aktif/pasif türünü denetle |
-| ⚙️ Sağ motor sürücüsü | **D5, D6** | PWM ve yön kontrolü |
-| ⚙️ Sol motor sürücüsü | **D9, D10** | PWM ve yön kontrolü |
+| ⚙️ Sol motor sürücüsü | **D5, D6** | PWM ve yön kontrolü |
+| ⚙️ Sağ motor sürücüsü | **D9, D10** | PWM ve yön kontrolü |
 | 🔘 Basmalı buton | **D7** | **INPUT_PULLUP**: basılı 0, bırakılmış 1 |
 | 🎚️ Anahtar | **D2** | **INPUT_PULLUP** ile okunur, bıraktığın konumda kalır |
 
