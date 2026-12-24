@@ -1,6 +1,12 @@
 # 🎮 Arduino ile Oyun Yapıyoruz: Butondan Kas Sinyaline
 
-Butondan başlayıp kasımızla oynanan bir oyuna varıyoruz. Ortaokul seviyesi, Arduino IDE, ek kütüphane gerekmez.
+Butondan başlayıp kasımızla oynanan bir oyuna varıyoruz. Ortaokul seviyesi, Arduino IDE.
+
+| Nereye bakacağım? | |
+|---|---|
+| 🏠 [**Ev ödevleri**](Odev/README.md) | Evde kendi kartınla yap. Kodun bir kısmı hazır |
+| 📖 [**Ders örnekleri**](Ders) | Derste yaptığımız oyunlar, tam kod |
+| 💪 [**Kasla oyun (EMG)**](EMG/README.md) | Sadece derste, öğretmenle |
 
 ## Karttaki parçalar (MuciTech / Arduino Nano)
 
@@ -43,11 +49,13 @@ elektrik  deriden      sinyali        sayıya       gürültüyü sil gerçekten
 |---|---|
 | [E1_Sinyali_Gor](EMG/E1_Sinyali_Gor/E1_Sinyali_Gor.ino) | Hazırlık: kas sinyalini Seri Çizici'de çizer |
 | [E2_Kas_Gucu](EMG/E2_Kas_Gucu/E2_Kas_Gucu.ino) | Hazırlık: titremeyi tek bir sayıya çevirir |
-| 🎮 [**E3_Kas_Yarisi_Oyunu**](EMG/E3_Kas_Yarisi_Oyunu/E3_Kas_Yarisi_Oyunu.ino) | **OYUN BU:** kaplumbağayı kasınla yürüt, tavşanı geç! |
+| 🐢 [**E3_Kas_Yarisi_Oyunu**](EMG/E3_Kas_Yarisi_Oyunu/E3_Kas_Yarisi_Oyunu.ino) | **Oyun:** kaplumbağayı kasınla yürüt, tavşanı geç! |
+| 🐦 [**E4_Flappy_Kus**](EMG/E4_Flappy_Kus/E4_Flappy_Kus.ino) | **Oyun, OLED ekranlı:** sıkınca kuş yükselir |
+| 🌸 [**E5_Cicek_Sula**](EMG/E5_Cicek_Sula/E5_Cicek_Sula.ino) | **Oyun, OLED ekranlı:** sıkınca su dökülür, çiçek büyür |
 
-Oyunun nasıl oynandığı: [EMG klasörünün rehberi](EMG/README.md)
+Oyunların nasıl oynandığı: [EMG klasörünün rehberi](EMG/README.md)
 
-E2 ve E3 başlangıçta **D7 butonuyla** çalışır (`EMG_VAR = false`). Sensöre geçmek için bu satırı `true` yapın.
+E2, E3, E4 ve E5 başlangıçta **D7 butonuyla** çalışır (`EMG_VAR = false`). Sensöre geçmek için bu satırı `true` yapın.
 
 **Kural A ve Kural B:** Kural A, güç 70'i her geçtiğinde sayar, bu yüzden kısacık kasılmalar da sayılır. Kural B önce sıkmayı, sonra gevşemeyi bekler. Yarış sonunda ikisi yan yana yazılır.
 
@@ -65,4 +73,5 @@ E3 oyun ve anlatım içindir. Deney ölçümünde ayrı ölçüm kodu kullanıl�
 1. Araçlar > Kart > **Arduino Nano**
 2. Araçlar > İşlemci > **ATmega328P** (hata verirse **Old Bootloader**)
 3. Araçlar > Port > kartın portu, sonra **Yükle**
-4. Seri Monitör hızı: `Ders` için **9600**, `EMG` için **115200**
+4. Seri Monitör hızı: `Ders` ve `Odev` için **9600**, `EMG` için **115200**
+5. Ek kütüphane yalnızca E4 ve E5 için gerekir: **Adafruit SSD1306**
