@@ -4,7 +4,7 @@ Bu klasor yeni donemde denenecek profesyonel cizgi izleyen robot modelleri icin 
 
 Amac; fanli, fansiz, PID'li ve PID'siz farkli robot modellerini ayni duzen icinde denemek ve gelistirmektir.
 
-## ROBOMER pin bilgisi
+## MuciTech pin bilgisi
 
 - Sag motor: D5, D6
 - Sol motor: D9, D10
