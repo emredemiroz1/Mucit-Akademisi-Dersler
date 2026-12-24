@@ -2,7 +2,7 @@
 
 ![Gerçek elektronik parça veya robot: Bluetooth_module.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Bluetooth_module.jpg)
 
-*📷 [Vikas shetty14](https://commons.wikimedia.org/wiki/File:Bluetooth_module.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı Mucitek'tir; fotoğraf benzer mühendislik parçasını gösterir.*
+*📷 [Vikas shetty14](https://commons.wikimedia.org/wiki/File:Bluetooth_module.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı MuciTech'tir; fotoğraf benzer mühendislik parçasını gösterir.*
 
 ## 🎯 Bu uygulamanın amacı
 
