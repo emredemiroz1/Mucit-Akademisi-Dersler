@@ -6,6 +6,8 @@ Telefon geminin motoruna "git" demez, sadece bir **harf** yollar. Harfin ne deme
 |---|---|---|---|
 | [**1. Gemi Kumandası**](Odev1_Gemi_Kumandasi/Odev1_Gemi_Kumandasi.ino) | F, S, L, R harflerine anlam ver | Sadece kart | [Bluetooth robot kodu](../ders_13_bluetooth_robot_kontrol/ders_13_bluetooth_robot_kontrol.ino) |
 
+> 🧩 **mBlock kullanıyorsan:** aynı ödevin [bloklu hâli burada](../mBlock/README.md).
+
 > ⚠️ Kartını ve kablolarını sudan uzak tut. Bu kodu gemiye veya robota yükleme, orada aynı pinlere motor bağlı olabilir.
 
 ## 🛠️ Nasıl yapacağım?
