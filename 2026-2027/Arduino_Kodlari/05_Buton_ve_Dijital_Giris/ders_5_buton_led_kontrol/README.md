@@ -6,7 +6,7 @@
 
 ## 🎯 Bu kodun amacı
 
-Mucitek D7 butonuna basılınca D13 LED'i yanar; bırakılınca söner.
+MuciTech D7 butonuna basılınca D13 LED'i yanar; bırakılınca söner.
 
 ## 🧠 Kod satırlarında neler oluyor?
 
@@ -20,7 +20,7 @@ Butonun elektriksel hâlini belirleyen şey, anahtarın hangi noktaya bağlandı
 
 ![Pull-up ve pull-down gerçek bağlantı şeması](../gorseller/pull-up-pull-down.svg)
 
-| Buton | Pull-up (Mucitek) | Pull-down |
+| Buton | Pull-up (MuciTech) | Pull-down |
 |---|---|---|
 | Bırakıldı | HIGH = 1 | LOW = 0 |
 | Basıldı | LOW = 0 | HIGH = 1 |
