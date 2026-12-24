@@ -2,7 +2,7 @@
 
 ![Gerçek elektronik parça veya robot: Pledge Algorithm.png](https://commons.wikimedia.org/wiki/Special:FilePath/Pledge%20Algorithm.png)
 
-*📷 [Randomperson321](https://commons.wikimedia.org/wiki/File:Pledge_Algorithm.png) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı Mucitek'tir; fotoğraf benzer mühendislik parçasını gösterir.*
+*📷 [Randomperson321](https://commons.wikimedia.org/wiki/File:Pledge_Algorithm.png) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı MuciTech'tir; fotoğraf benzer mühendislik parçasını gösterir.*
 
 ## 🎯 Bu uygulamanın amacı
 
