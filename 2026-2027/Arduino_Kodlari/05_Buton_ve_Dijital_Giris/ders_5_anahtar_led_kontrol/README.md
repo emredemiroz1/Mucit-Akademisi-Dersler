@@ -6,11 +6,11 @@
 
 ## 🎯 Bu kodun amacı
 
-Mucitek üzerinde D4 anahtar okunduğunda D13 LED'ini kontrol eder.
+MuciTech üzerinde D2 anahtar okunduğunda D13 LED'ini kontrol eder.
 
 ## 🧠 Kod satırlarında neler oluyor?
 
-`pinMode(4, INPUT_PULLUP)` sayesinde boşta HIGH (1), anahtar girişini GND'ye bağladığında LOW (0) okunur. Bu nedenle kod `anahtarDurumu == LOW` koşulunu kullanır.
+`pinMode(2, INPUT_PULLUP)` sayesinde boşta HIGH (1), anahtar girişini GND'ye bağladığında LOW (0) okunur. Bu nedenle kod `anahtarDurumu == LOW` koşulunu kullanır.
 
 ## 🔬 Mühendislik sırrı
 
@@ -20,7 +20,7 @@ Butonun elektriksel hâlini belirleyen şey, anahtarın hangi noktaya bağlandı
 
 ![Pull-up ve pull-down gerçek bağlantı şeması](../gorseller/pull-up-pull-down.svg)
 
-| Buton | Pull-up (Mucitek) | Pull-down |
+| Buton | Pull-up (MuciTech) | Pull-down |
 |---|---|---|
 | Bırakıldı | HIGH = 1 | LOW = 0 |
 | Basıldı | LOW = 0 | HIGH = 1 |
@@ -32,15 +32,15 @@ Butonun elektriksel hâlini belirleyen şey, anahtarın hangi noktaya bağlandı
 ```cpp
 // BU KOD MUCİT AKADEMİSİ İÇİN EMRE DEMİRÖZ HOCA TARAFINDAN HAZIRLANMIŞTIR.
 // Ders 5 - Anahtar ile LED Kontrol
-// Amac: D4 pinindeki anahtar ile D13 LED'ini kontrol etmek.
-// ROBOMER kartta anahtar D4 pinine baglidir.
+// Amac: D2 pinindeki anahtar ile D13 LED'ini kontrol etmek.
+// MuciTech kartta anahtar D2 pinine baglidir.
 
-int anahtar4 = 4; // Anahtar 4 numarali pine bagli.
+int anahtar2 = 2; // Anahtar 2 numarali pine bagli.
 int led13 = 13;  // LED 13 numarali pine bagli.
 
 void setup() {
   // Anahtar pinini giris olarak ayarliyoruz.
-  pinMode(anahtar4, INPUT_PULLUP);
+  pinMode(anahtar2, INPUT_PULLUP);
 
   // LED pinini cikis olarak ayarliyoruz.
   pinMode(led13, OUTPUT);
@@ -48,7 +48,7 @@ void setup() {
 
 void loop() {
   // Anahtarin durumunu okuyoruz.
-  int anahtarDurumu = digitalRead(anahtar4);
+  int anahtarDurumu = digitalRead(anahtar2);
 
   // Anahtar acik ise LED yanar.
   if (anahtarDurumu == LOW) {
@@ -61,7 +61,7 @@ void loop() {
 
 ## 🎯 Küçük bir görev
 
-Anahtar LOW durumundayken LED neden yanıyor? D4 okumalarını seri monitöre yazdırmayı dene.
+Anahtar LOW durumundayken LED neden yanıyor? D2 okumalarını seri monitöre yazdırmayı dene.
 
 > ⚠️ Motorları doğrudan Arduino pinlerine bağlama. Bağlantı değişikliklerinden önce güç bağlantısını ayır.
 
