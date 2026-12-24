@@ -37,9 +37,9 @@
 | ⚙️ Sağ motor sürücüsü | **D5, D6** | PWM ve yön kontrolü |
 | ⚙️ Sol motor sürücüsü | **D9, D10** | PWM ve yön kontrolü |
 | 🔘 Basmalı buton | **D7** | **INPUT_PULLUP**: basılı 0, bırakılmış 1 |
-| 🎚️ Anahtar | **D4 eski örnek kod** / **D2 sınıf notu** | Donanım revizyonuna göre kontrol et |
+| 🎚️ Anahtar | **D2** | **INPUT_PULLUP** ile okunur, bıraktığın konumda kalır |
 
-> **Önemli:** Anahtarın D2 veya D4 olmasına ilişkin mevcut materyaller farklı pin gösteriyor. Bu, kesinleştirilmeden aynı pinmiş gibi anlatılmıyor. Kartın üzerindeki bağlantıyı kontrol edin.
+> **Önemli:** Kartımızda anahtar **D2**, buton **D7** pinindedir. Ders notları ve kod örnekleri bu pinleri kullanır.
 
 ## 🔘 Mucitek'in pull-up butonu neden basınca 0 gönderir?
 
