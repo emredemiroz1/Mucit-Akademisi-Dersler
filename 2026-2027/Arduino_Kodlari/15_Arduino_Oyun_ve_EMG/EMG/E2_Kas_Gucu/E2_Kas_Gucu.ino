@@ -1,5 +1,5 @@
 /*
-  EMG 2 - KAS GÜCÜ: Titremeyi tek bir sayıya çevirelim.
+  EMG 2 - KAS GÜCÜ: Titremeyi tek bir sayıya çevirelim. (Oyundan önce son adım)
 
   FİKİR: 80 ms boyunca sinyali oku. En büyük ve en küçük değeri bul.
          KAS GÜCÜ = en büyük - en küçük
@@ -22,6 +22,10 @@ const int BUTON   = 7;
 const int LED     = 13;
 
 int ESIK = 50;               // bundan büyükse "kas sıkıldı" diyoruz
+
+int eski[10];                // son 10 okuma (10 ms), temizOku() kullanır
+int sira = 0;
+unsigned long sonOkuma = 0;
 
 void setup() {
   pinMode(BUTON, INPUT_PULLUP);
@@ -50,11 +54,23 @@ int kasGucuOlc() {
 
   int enBuyuk = 0;
   int enKucuk = 1023;
-  unsigned long baslangic = millis();
-  while (millis() - baslangic < 80) {
-    int deger = analogRead(EMG_PIN);
+  for (int i = 0; i < 80; i++) {        // 80 okuma = 80 ms
+    int deger = temizOku();
+    if (i < 10) continue;               // ilk 10 okuma temizleyiciyi hazırlar
     if (deger > enBuyuk) enBuyuk = deger;
     if (deger < enKucuk) enKucuk = deger;
   }
   return enBuyuk - enKucuk;
+}
+
+// Prizlerden gelen 50 Hz gürültüyü siler (E1'deki yöntem):
+// dalga 10 ms sonra ters döner, ikisinin ortalamasında kaybolur.
+int temizOku() {
+  while (micros() - sonOkuma < 1000) {}   // saniyede 1000 okuma
+  sonOkuma = micros();
+  int ham = analogRead(EMG_PIN);
+  int temiz = (ham + eski[sira]) / 2;
+  eski[sira] = ham;
+  sira = (sira + 1) % 10;
+  return temiz;
 }
