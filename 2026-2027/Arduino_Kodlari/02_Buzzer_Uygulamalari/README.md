@@ -31,7 +31,7 @@ Buzzer, elektrik sinyalini mekanik **titreşime**, titreşimi de duyduğumuz **s
 
 ## 🤯 Biliyor muydun?
 
-🎼 **Frekans** titreşimlerin saniyedeki sayısıdır. 262 Hz yaklaşık Do4, 523 Hz yaklaşık Do5'tir. **İncelik (perde)** frekansla, **ses yüksekliği** titreşimin genliği ve fiziksel yapıyla ilgilidir. Mucitek üzerinde buzzer **D3** pinindedir; kartın buzzer tipini kontrol et.
+🎼 **Frekans** titreşimlerin saniyedeki sayısıdır. 262 Hz yaklaşık Do4, 523 Hz yaklaşık Do5'tir. **İncelik (perde)** frekansla, **ses yüksekliği** titreşimin genliği ve fiziksel yapıyla ilgilidir. MuciTech üzerinde buzzer **D3** pinindedir; kartın buzzer tipini kontrol et.
 
 ## 🎯 Mini mühendislik görevi
 
