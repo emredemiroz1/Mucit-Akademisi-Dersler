@@ -6,7 +6,7 @@
 
 | 🚀 Yeni döneme katıl | 📖 Önce konuyu öğren | 🤖 Kartını keşfet |
 |:---:|:---:|:---:|
-| [2026–2027 yol haritası](2026-2027/README.md) | [Öğrenci ders notları](2026-2027/Ders_Notlari/README.md) | [RoboMer ile tanış](2026-2027/Ders_Notlari/01_RoboMer_Kart_Tanitimi.md) |
+| [2026–2027 yol haritası](2026-2027/README.md) | [Öğrenci ders notları](2026-2027/Ders_Notlari/README.md) | [MuciTech ile tanış](2026-2027/Ders_Notlari/01_RoboMer_Kart_Tanitimi.md) |
 
 > [!TIP]
 > **İlk kez mi geldin?** Sadece başlıklara ve bağlantılara tıklaman yeterli. GitHub hesabı açmadan bu dersleri okuyabilirsin. “README” gördüğünde onu bulunduğun bölümün giriş sayfası gibi düşün.
