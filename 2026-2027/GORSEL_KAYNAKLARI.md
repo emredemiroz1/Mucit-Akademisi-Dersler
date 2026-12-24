@@ -1,13 +1,13 @@
 # 📸 Görsel kaynakları ve lisanslar — 2026–2027
 
-Bu sayfa, Mucitek öğrencilerinin okuduğu ders kitabı README dosyalarında kullanılan **gerçek elektronik parça fotoğrafları ve açık lisanslı mühendislik çizimleri** için kaynak rehberidir.
+Bu sayfa, MuciTech öğrencilerinin okuduğu ders kitabı README dosyalarında kullanılan **gerçek elektronik parça fotoğrafları ve açık lisanslı mühendislik çizimleri** için kaynak rehberidir.
 
 ## Görselleri nasıl kullanıyoruz?
 
 - Wikimedia Commons üzerindeki gerçek fotoğraflar çoğunlukla **README içinde Markdown bağlantısıyla gösterilir**; fotoğrafın kendisi depoya ikili dosya olarak kopyalanmamıştır.
 - Her görselin bulunduğu sayfada **kaynak, yazar ve lisans bağlantısı** açıkça belirtilir. Aşağıdaki tablo kaynakları toplu incelemek içindir.
 - **CC0/kamu malı** görseller serbest kullanıma uygundur. **CC BY** ve **CC BY-SA** görsellerde kredi, lisans bağlantısı, değişiklik bildirimi ve varsa aynı lisansla paylaşım gibi yükümlülüklere dikkat edilmelidir. Wikimedia'da bulunması, bütün görsellerin telifsiz olduğu anlamına gelmez.
-- Fotoğraflar **değiştirilmeden** yerleştirilmiştir. Bir fotoğraf temsili ise, öğrencinin onu Mucitek'in birebir donanımı sanmaması için not düşülmüştür.
+- Fotoğraflar **değiştirilmeden** yerleştirilmiştir. Bir fotoğraf temsili ise, öğrencinin onu MuciTech'in birebir donanımı sanmaması için not düşülmüştür.
 - Butonun gerçek **pull-up/pull-down devre şeması** bu depoda özel hazırlanmış bir SVG'dir: [şemayı aç](Arduino_Kodlari/05_Buton_ve_Dijital_Giris/gorseller/pull-up-pull-down.svg).
 
 ## Wikimedia Commons görsel kaynakları

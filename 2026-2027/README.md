@@ -22,7 +22,7 @@ Bu klasör, yeni dönemde birlikte yazacağımız Arduino ve robotik kodları i�
 
 | Ders | Konu |
 |---|---|
-| 🤖 [Mucitek (eski RoboMer) kartını tanıyalım](Ders_Notlari/01_RoboMer_Kart_Tanitimi.md) | Pinler, girişler ve çıkışlar |
+| 🤖 [MuciTech (eski RoboMer) kartını tanıyalım](Ders_Notlari/01_RoboMer_Kart_Tanitimi.md) | Pinler, girişler ve çıkışlar |
 | 🧠 [Algoritmik düşünme](Ders_Notlari/02_Algoritmik_Dusunme.md) | İşlem sırası, koşul ve tekrar |
 | 💻 [Satır kodlamaya başlangıç](Ders_Notlari/03_Satir_Kodlamaya_Baslangic.md) | setup, loop ve temel komutlar |
 | 💡 [LED uygulamaları](Ders_Notlari/04_LED_Uygulamalari.md) | Işık kontrolü ve yürüyen ışık |
@@ -34,7 +34,7 @@ Bu klasör, yeni dönemde birlikte yazacağımız Arduino ve robotik kodları i�
 > [!IMPORTANT]
 > Ödevlerini yapay zekâya yazdırma. Yazdığın kodu ve çalışma mantığını kendin açıklayabilmelisin.
 
-**🎉 14 ana mühendislik dersi, 27 Mucitek Arduino uygulaması ve 6 ESP32 uygulaması = 33 resimli kod rehberi!** [Tüm kodları ve örnekleri aç](Arduino_Kodlari/README.md).
+**🎉 15 ana mühendislik dersi, 36 MuciTech Arduino uygulaması ve 6 ESP32 uygulaması = 42 kod uygulaması!** [Tüm kodları ve örnekleri aç](Arduino_Kodlari/README.md).
 
 ## 🧩 Kategoriler
 
@@ -54,6 +54,7 @@ Kodlar kitaptaki uygulama sırasına ve derste ilerleyeceğimiz konulara göre a
 12. 🏁 [12 Mini Sumo Robot](Arduino_Kodlari/12_Mini_Sumo_Robot/README.md)
 13. 📱 [13 Bluetooth Kontrollu Robot](Arduino_Kodlari/13_Bluetooth_Kontrollu_Robot/README.md)
 14. 🔎 [14 MQ-2 Gaz Sensörü Uygulamaları](Arduino_Kodlari/14_MQ2_Gaz_Sensoru_Uygulamalari/README.md)
+15. 🕹️ [15 Arduino Oyun ve EMG](Arduino_Kodlari/15_Arduino_Oyun_ve_EMG/README.md)
 
 [🚀 ESP32 projelerinin gerçek kart, LED, buzzer ve servo fotoğraflı rehberi](Arduino_Kodlari/ESP32_Projeleri/README.md)
 
