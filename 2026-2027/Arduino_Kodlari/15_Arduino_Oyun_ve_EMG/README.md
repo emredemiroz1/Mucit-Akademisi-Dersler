@@ -31,21 +31,23 @@ Her dosyanın başında kısa bir açıklama ve bir **GÖREV** var.
 
 ```
 KAS  ->  ELEKTROT  ->  MaM SENSE  ->  A7 PİNİ  ->  KAS GÜCÜ  ->  KARAR  ->  OYUN
-elektrik  deriden      sinyali        sayıya       en büyük      gerçekten  kaplumbağa
-üretir    alır         büyütür        çevirir      - en küçük    sıktı mı?  ilerler
+elektrik  deriden      sinyali        sayıya       gürültüyü sil gerçekten  kaplumbağa
+üretir    alır         büyütür        çevirir      titremeyi ölç sıktı mı?  ilerler
 ```
 
 | Örnek | Ne yapar? |
 |---|---|
-| E1_Sinyali_Gor | Kas sinyalini Seri Çizici'de çizer |
-| E2_Kas_Gucu | Titremeyi tek bir sayıya çevirir |
-| E3_Kas_Yarisi_Oyunu | Kaplumbağayı kasınla yürüt, tavşanı geç! |
+| [E1_Sinyali_Gor](EMG/E1_Sinyali_Gor/E1_Sinyali_Gor.ino) | Hazırlık: kas sinyalini Seri Çizici'de çizer |
+| [E2_Kas_Gucu](EMG/E2_Kas_Gucu/E2_Kas_Gucu.ino) | Hazırlık: titremeyi tek bir sayıya çevirir |
+| 🎮 [**E3_Kas_Yarisi_Oyunu**](EMG/E3_Kas_Yarisi_Oyunu/E3_Kas_Yarisi_Oyunu.ino) | **OYUN BU:** kaplumbağayı kasınla yürüt, tavşanı geç! |
+
+Oyunun nasıl oynandığı: [EMG klasörünün rehberi](EMG/README.md)
 
 E2 ve E3 başlangıçta **D7 butonuyla** çalışır (`EMG_VAR = false`). Sensöre geçmek için bu satırı `true` yapın.
 
 **Kural A ve Kural B:** Kural A, güç 70'i her geçtiğinde sayar, bu yüzden kısacık kasılmalar da sayılır. Kural B önce sıkmayı, sonra gevşemeyi bekler. Yarış sonunda ikisi yan yana yazılır.
 
-E3 oyun ve anlatım içindir. Deney ölçümünde 1000 Hz örnekleme ve filtre kullanan ayrı ölçüm kodu kullanılır.
+E3 oyun ve anlatım içindir. Deney ölçümünde ayrı ölçüm kodu kullanılır.
 
 ## Güvenlik
 
