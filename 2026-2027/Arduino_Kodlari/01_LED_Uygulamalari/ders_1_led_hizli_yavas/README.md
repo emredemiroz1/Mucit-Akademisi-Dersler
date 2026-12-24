@@ -18,7 +18,7 @@ LED'in **anot (+)** ve **katot (−)** uçları bulunur. Yarı iletken içinde e
 
 ## 🔌 Kullanılan pinler
 
-Mucitek hazır LED'leri D11, D12 ve D13 üzerindedir. Bu uygulamadaki pinler aşağıdaki koda göre seçilir.
+MuciTech hazır LED'leri D11, D12 ve D13 üzerindedir. Bu uygulamadaki pinler aşağıdaki koda göre seçilir.
 
 ## 💻 Gerçek Arduino kodu
 
