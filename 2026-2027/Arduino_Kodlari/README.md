@@ -6,7 +6,7 @@
 
 *📷 Gerçek LED bağlantıları: [QuodScripsiScripsi, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
-## 🧩 15 konu, 40 Arduino uygulaması
+## 🧩 16 konu, 40 Arduino uygulaması
 
 | Ders / fotoğraflı README | Uygulama sayısı |
 |---|---:|
@@ -25,9 +25,10 @@
 | [📱 Bluetooth ile uzaktan robot kontrolü](13_Bluetooth_Kontrollu_Robot/README.md) | 1 |
 | [🔬 MQ-2 metal oksit gaz sensörü](14_MQ2_Gaz_Sensoru_Uygulamalari/README.md) | 4 |
 | [🕹️ Arduino ile oyun: buton, anahtar ve kas sinyali (EMG)](15_Arduino_Oyun_ve_EMG/README.md) | 13 |
+| [🧊 Processing ile 3B oyun: 6 ders örneği, 1 oyun, 4 ev ödevi](16_Processing_3B_Oyun/README.md) | Bilgisayarda |
 | [🚀 ESP32 ile 6 ek proje](ESP32_Projeleri/README.md) | 6 |
 
-**Toplam 46 kod uygulaması!** Her uygulama klasöründe bir `.ino` ve çocuklara yönelik ayrı bir **README.md** bulunur. 15. konunun 13 uygulaması için tek ortak rehber vardır.
+**Toplam 46 kod uygulaması!** Her uygulama klasöründe bir `.ino` ve çocuklara yönelik ayrı bir **README.md** bulunur. 15. konunun 13 uygulaması için tek ortak rehber vardır. 16. konunun Processing dosyaları (`.pde`) bilgisayarda çalıştığı için bu sayıya katılmadı.
 
 ## 🔌 MuciTech (eski RoboMer) pin rehberi
 
