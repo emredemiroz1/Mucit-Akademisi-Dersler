@@ -12,7 +12,7 @@ MQ-2 modülünün **AO ucunu A0'a** bağlar ve her 500 ms'de 9600 baud seri moni
 
 MQ-2'nin algılama katmanı **metal oksit yarı iletken** içerir. İç ısıtıcıyla uygun sıcaklığa geldiğinde ortam gazlarının etkisiyle algılama direnci değişebilir. Kart bunu elektriksel işarete dönüştürür. **Tek başına hangi gaz olduğunu kesin belirleyemez.**
 
-## 🔌 Mucitek bağlantısı
+## 🔌 MuciTech bağlantısı
 
 - Sensörün analog çıkışı: **A0** (LED testinde gerekli değil)
 - Hazır LED'ler: **D11, D12, D13**
