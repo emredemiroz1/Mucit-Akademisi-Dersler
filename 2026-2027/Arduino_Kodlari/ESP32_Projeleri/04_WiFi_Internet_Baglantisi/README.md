@@ -2,7 +2,7 @@
 
 ![Gerçek elektronik parça: ESP32 Dev Board.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/ESP32%20Dev%20Board.jpg)
 
-*📷 Kaynak: [Edwiyanto](https://commons.wikimedia.org/wiki/File:ESP32_Dev_Board.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikimedia Commons üzerinden gösterilen değiştirilmemiş fotoğraf; fotoğraftaki kart Mucitek değildir.*
+*📷 Kaynak: [Edwiyanto](https://commons.wikimedia.org/wiki/File:ESP32_Dev_Board.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikimedia Commons üzerinden gösterilen değiştirilmemiş fotoğraf; fotoğraftaki kart MuciTech değildir.*
 
 ## 🎯 Ne yapacağız?
 
