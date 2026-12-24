@@ -2,17 +2,19 @@
 
 [⬅️ 15. dersin ana sayfası](../README.md)
 
-## 🎮 Oyun nerede?
+## 🎮 Oyunlar nerede?
 
-Oyun [**E3_Kas_Yarisi_Oyunu**](E3_Kas_Yarisi_Oyunu/E3_Kas_Yarisi_Oyunu.ino) dosyasında. Diğer ikisi oyuna hazırlık.
+E1 ve E2 hazırlık, **E3, E4 ve E5 oyun**.
 
 | Sıra | Dosya | Ne işe yarar? |
 |---|---|---|
 | 1 | [E1_Sinyali_Gor](E1_Sinyali_Gor/E1_Sinyali_Gor.ino) | Kas sinyalini çizer, gürültünün nasıl silindiğini gösterir |
 | 2 | [E2_Kas_Gucu](E2_Kas_Gucu/E2_Kas_Gucu.ino) | Titremeyi tek bir sayıya çevirir: kas gücü |
-| 3 | 🎮 [**E3_Kas_Yarisi_Oyunu**](E3_Kas_Yarisi_Oyunu/E3_Kas_Yarisi_Oyunu.ino) | **Oyun:** kaplumbağayı kasınla yürüt, tavşanı geç! |
+| 3 | 🐢 [**E3_Kas_Yarisi_Oyunu**](E3_Kas_Yarisi_Oyunu/E3_Kas_Yarisi_Oyunu.ino) | **Oyun:** kaplumbağayı kasınla yürüt. Ekran gerekmez |
+| 4 | 🐦 [**E4_Flappy_Kus**](E4_Flappy_Kus/E4_Flappy_Kus.ino) | **Oyun:** sık yüksel, gevşet alçal. OLED ekran gerekir |
+| 5 | 🌸 [**E5_Cicek_Sula**](E5_Cicek_Sula/E5_Cicek_Sula.ino) | **Oyun:** sıkınca su dökülür, çiçek büyür. OLED ekran gerekir |
 
-## 🐢 Nasıl oynanır?
+## 🐢 Kaplumbağa yarışı (E3)
 
 1. E3 dosyasını Arduino Nano'ya yükle.
 2. Seri Monitör'ü aç, hızı **115200** yap.
@@ -25,7 +27,27 @@ K |----K......| 4     K = kaplumbağa (sen)
 T |--T........| 2     T = tavşan (bilgisayar)
 ```
 
-**Sensör yoksa da oynanır.** Dosya `EMG_VAR = false` ile gelir ve kasın yerine **D7 butonu** geçer: basmak sıkmak, bırakmak gevşetmek demektir. MaM Sense ile oynamak için bu satırı `true` yap.
+## 🐦 Flappy kuş ve 🌸 çiçek sulama (E4, E5)
+
+![Solda flappy kuş, sağda çiçek sulama](Ekran_Goruntusu.png)
+
+**0,96 inç 128x64 I2C OLED ekran** bağla:
+
+| Ekran | Kart |
+|---|---|
+| GND | GND |
+| VCC | 5V |
+| SDA | A4 |
+| SCL | A5 |
+
+Arduino IDE'de **Araçlar > Kütüphaneleri Yönet**'ten **Adafruit SSD1306** kur, sorarsa "Tümünü kur" de. Ekran bulunamazsa D13 LED'i hızlı hızlı yanıp söner: kabloları kontrol et.
+
+- **Kuş:** Sıkınca yükselir, gevşeyince alçalır. 3 canın var.
+- **Çiçek:** Sıkınca kova boşalır ve çiçek uzar. Kova bitince dolması için gevşemen gerekir, böylece kasın da dinlenir. 60 saniyede kaç çiçek?
+
+## 🔘 Sensör yoksa
+
+**Üç oyun da sensörsüz oynanır.** Dosyalar `EMG_VAR = false` ile gelir ve kasın yerine **D7 butonu** geçer: basmak sıkmak, bırakmak gevşetmek demektir. MaM Sense ile oynamak için bu satırı `true` yap.
 
 ## 🧹 Gürültüyü nasıl siliyoruz?
 
