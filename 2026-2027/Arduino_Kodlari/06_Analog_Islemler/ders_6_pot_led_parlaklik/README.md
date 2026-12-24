@@ -21,7 +21,7 @@ Potansiyometre üç uçlu bir **gerilim bölücüdür**. ADC gerilimi dijital sa
 ```cpp
 // Ders 6 - Potansiyometre ile LED Parlaklik
 // A0 degeri 0-1023 arasindan 0-255 arasina cevrilir.
-// ROBOMER kartta LED'ler 11, 12 ve 13 numarali pinlerdedir.
+// MuciTech kartta LED'ler 11, 12 ve 13 numarali pinlerdedir.
 
 int potansiyometre = A0;
 int led11 = 11;
