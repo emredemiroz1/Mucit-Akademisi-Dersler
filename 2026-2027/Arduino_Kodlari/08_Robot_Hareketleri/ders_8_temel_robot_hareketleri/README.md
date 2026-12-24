@@ -2,11 +2,11 @@
 
 ![Gerçek elektronik parça veya robot: Line_follower.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Line_follower.jpg)
 
-*📷 [Marcmccomb](https://commons.wikimedia.org/wiki/File:Line_follower.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı Mucitek'tir; fotoğraf benzer mühendislik parçasını gösterir.*
+*📷 [Marcmccomb](https://commons.wikimedia.org/wiki/File:Line_follower.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı MuciTech'tir; fotoğraf benzer mühendislik parçasını gösterir.*
 
 ## 🎯 Bu uygulamanın amacı
 
-Mucitek sağ motor D5–D6 ve sol motor D9–D10 kontrol hatlarını kullanarak ileri, geri, sağ, sol ve durma hareketlerini sırayla yapar.
+MuciTech sağ motor D5–D6 ve sol motor D9–D10 kontrol hatlarını kullanarak ileri, geri, sağ, sol ve durma hareketlerini sırayla yapar.
 
 ## 🧠 Kodu okuyalım
 
