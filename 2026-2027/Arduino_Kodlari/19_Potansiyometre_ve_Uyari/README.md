@@ -6,6 +6,8 @@ Potansiyometre, çevirdikçe karta farklı sayı yollayan bir düğmedir. Sayı 
 
 Sadece öğretmeninin sana verdiği ödevi yap.
 
+> 🧩 **mBlock kullanıyorsan:** ödevlerin [bloklu hâli burada](mBlock/README.md). Aşağıdakiler Arduino IDE içindir.
+
 | Ödev | Ne yapacaksın? | Gereken | Önce bak |
 |---|---|---|---|
 | [**1. Sayı Avcısı**](Odev/Odev1_Sayi_Avcisi/Odev1_Sayi_Avcisi.ino) | Düğmeyi bakmadan doğru sayıya getir | Kart + 1 potansiyometre | [Kadran Oku](Ders/01_Kadran_Oku/01_Kadran_Oku.ino) |
