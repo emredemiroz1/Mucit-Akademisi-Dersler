@@ -44,6 +44,8 @@ Harf yollamak için: programı yükle, **Arduinoc** sekmesine geç, alttaki **He
 
 ---
 
+📚 Dersteki robot kumandası örnekleri: [mBlock ders örnekleri](Dersler.md)
+
 Takılırsan [yardım bölümüne](../../mBlock_Odevleri.md#yardim) bak.
 
 > **Ödevini yapay zekâya yazdırma.** Takılırsan denediğin hâliyle getir. Dosyana soyadını, okulunu veya telefonunu yazma.
