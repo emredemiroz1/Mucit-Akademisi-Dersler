@@ -6,11 +6,11 @@
 
 ![Pull-up ve pull-down elektriksel bağlantı şeması](../Arduino_Kodlari/05_Buton_ve_Dijital_Giris/gorseller/pull-up-pull-down.svg)
 
-## 🧠 Mucitek butonu neden basınca 0 gönderir?
+## 🧠 MuciTech butonu neden basınca 0 gönderir?
 
-Mucitek'in D7 buton örneğinde `pinMode(7, INPUT_PULLUP)` bulunur. **Pull-up direnci**, butona basılmadığında girişi beslemeye doğru çekip **HIGH (1)** tutar; buton basıldığında giriş **GND'ye bağlanıp LOW (0)** olur.
+MuciTech'in D7 buton örneğinde `pinMode(7, INPUT_PULLUP)` bulunur. **Pull-up direnci**, butona basılmadığında girişi beslemeye doğru çekip **HIGH (1)** tutar; buton basıldığında giriş **GND'ye bağlanıp LOW (0)** olur.
 
-| Butonun hâli | Pull-up (Mucitek D7) | Pull-down (ayrı devre) |
+| Butonun hâli | Pull-up (MuciTech D7) | Pull-down (ayrı devre) |
 |---|---|---|
 | Basılmıyor | 1 / HIGH | 0 / LOW |
 | Basılıyor | 0 / LOW | 1 / HIGH |

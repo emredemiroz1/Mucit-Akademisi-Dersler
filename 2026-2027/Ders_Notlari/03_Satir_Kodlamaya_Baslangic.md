@@ -1,6 +1,6 @@
 ![Arduino Nano kartının gerçek fotoğrafı](https://commons.wikimedia.org/wiki/Special:FilePath/Arduino%20Nano%20V3.0.JPG)
 
-*📷 Temsili Arduino Nano mikrodenetleyici: [Mauricio V., Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino_Nano_V3.0.JPG) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Mucitek kartının birebir fotoğrafı değildir.*
+*📷 Temsili Arduino Nano mikrodenetleyici: [Mauricio V., Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino_Nano_V3.0.JPG) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/). MuciTech kartının birebir fotoğrafı değildir.*
 
 ## 🔬 Mühendislik sırrı: Kod nereye gider?
 
