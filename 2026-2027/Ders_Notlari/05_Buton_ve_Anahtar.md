@@ -17,7 +17,7 @@ Mucitek'in D7 buton örneğinde `pinMode(7, INPUT_PULLUP)` bulunur. **Pull-up di
 
 **Pull-down neden ters?** Çünkü bu defa direnç girişi GND'ye çeker, basılan buton girişi beslemeye bağlar. **Devrenin gerçek bağlantısını değiştirmeden yalnızca kodu INPUT_PULLDOWN yapmak aynı sonucu üretmez; klasik Uno/Nano AVR'de dahili INPUT_PULLDOWN bulunmaz.**
 
-⚠️ **Anahtar bağlantısı notu:** Sınıf ders notlarımızda anahtar **D2**, depodaki eski örnek kodda **D4** olarak geçer. Bu iki donanım bağlantısını aynıymış gibi kabul etme; Mucitek kart sürümündeki etiketi/şemayı kontrol et.
+📌 **Anahtar bağlantısı:** Kartımızda anahtar **D2** pinindedir. Ders notları ve kod örnekleri D2 kullanır.
 
 ---
 
@@ -41,7 +41,7 @@ Buton ile anahtar arasındaki farkı, dijital giriş okumayı ve aynı anda bird
 | Anahtar | D2 | İki çalışma modu arasında seçim yapmak |
 
 > [!NOTE]
-> Repodaki eski anahtar kodu D4 kullanır. Buradaki ders notlarında sınıfımızdaki **D2** bağlantısı esas alınır.
+> Ders notlarında ve kod örneklerinde anahtar **D2**, buton **D7** pinindedir.
 
 ## 📥 digitalRead ne yapar?
 

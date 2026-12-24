@@ -51,7 +51,7 @@ Bir robotu düşün: Butondan veya sensörden bilgi alır, programındaki kurall
 | 📊 Analog sensör girişleri | A0–A7 | Analog değer okumada kullanılır |
 
 > [!NOTE]
-> Kitaptaki pin listesinde D2 dijital sensör, D4 taktik anahtarı olarak belirtilmiştir. **Bizim derslerde kullandığımız anahtar D2'ye bağlıdır.** Repodaki eski anahtar örneği D4 kullanır. Her uygulamada kendi kartının bağlantısını kontrol et.
+> **Derslerde kullandığımız anahtar D2'ye bağlıdır.** Kod örneklerinde de D2 kullanılır.
 
 > [!TIP]
 > Kart üzerinde “D11” yazar. Arduino kodunda bu dijital pini genellikle **11** olarak yazarız. Analog pinler için **A0** gibi adlar kullanılır.
