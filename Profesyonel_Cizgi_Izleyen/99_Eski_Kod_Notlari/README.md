@@ -17,7 +17,7 @@ Bu klasor, 2025-2026 donemindeki cizgi izleyen kodlarindan alinan fikirleri topl
 - PID'li modelde orta nokta olarak `3500` kullanma.
 - Kesisim, keskin donus ve cizgi kaybetme durumlarini sonradan ayrica gelistirme.
 
-## Yeni ROBOMER standardi
+## Yeni MuciTech standardi
 
 - Sag motor: D5, D6
 - Sol motor: D9, D10
