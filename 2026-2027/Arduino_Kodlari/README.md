@@ -6,7 +6,7 @@
 
 *📷 Gerçek LED bağlantıları: [QuodScripsiScripsi, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
-## 🧩 20 konu, 47 Arduino uygulaması
+## 🧩 21 konu, 48 Arduino uygulaması
 
 | Ders / fotoğraflı README | Uygulama sayısı |
 |---|---:|
@@ -30,9 +30,10 @@
 | [💡 Işık ve refleks: fototransistör, 2 ev ödevi](18_Isik_ve_Refleks/README.md) | 1 |
 | [🎛️ Potansiyometre ve uyarı: eşik, bekleme, VE / VEYA, 4 ev ödevi](19_Potansiyometre_ve_Uyari/README.md) | 1 |
 | [📐 Eğim ve sarsıntı: MPU-6050, 5 ev ödevi](20_Egim_ve_Sarsinti/README.md) | 2 |
+| [🌡️ Sıcaklık ve havalandırma: DHT11 / DHT22, 4 ev ödevi](21_Sicaklik_ve_Havalandirma/README.md) | 1 |
 | [🚀 ESP32 ile 6 ek proje](ESP32_Projeleri/README.md) | 6 |
 
-**Toplam 53 kod uygulaması!** Her uygulama klasöründe bir `.ino` ve çocuklara yönelik ayrı bir **README.md** bulunur. 15, 17, 18, 19 ve 20. konularda uygulamalar için ortak rehber vardır, yarım bırakılmış ev ödevleri sayıya katılmadı. 16. konunun Processing dosyaları (`.pde`) bilgisayarda çalıştığı için bu sayıya katılmadı.
+**Toplam 54 kod uygulaması!** Her uygulama klasöründe bir `.ino` ve çocuklara yönelik ayrı bir **README.md** bulunur. 15. konuda ve 17–21. konularda uygulamalar için ortak rehber vardır, yarım bırakılmış ev ödevleri sayıya katılmadı. 16. konunun Processing dosyaları (`.pde`) bilgisayarda çalıştığı için bu sayıya katılmadı.
 
 ## 🔌 MuciTech (eski RoboMer) pin rehberi
 
