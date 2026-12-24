@@ -2,7 +2,7 @@
 
 ![Gerçek elektronik parça: Micro Servo Motor TowerPro SG90 e Acessórios.png](https://commons.wikimedia.org/wiki/Special:FilePath/Micro%20Servo%20Motor%20TowerPro%20SG90%20e%20Acess%C3%B3rios.png)
 
-*📷 Kaynak: [Luiz Augusto Souza de Mesquita](https://commons.wikimedia.org/wiki/File:Micro_Servo_Motor_TowerPro_SG90_e_Acess%C3%B3rios.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Wikimedia Commons üzerinden gösterilen değiştirilmemiş fotoğraf; fotoğraftaki kart Mucitek değildir.*
+*📷 Kaynak: [Luiz Augusto Souza de Mesquita](https://commons.wikimedia.org/wiki/File:Micro_Servo_Motor_TowerPro_SG90_e_Acess%C3%B3rios.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Wikimedia Commons üzerinden gösterilen değiştirilmemiş fotoğraf; fotoğraftaki kart MuciTech değildir.*
 
 ## 🎯 Ne yapacağız?
 
