@@ -2,7 +2,7 @@
 
 ![Gerçek elektronik parça veya robot: Sharp GP2Y0A21YK IR proximity sensor.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Sharp%20GP2Y0A21YK%20IR%20proximity%20sensor.jpg)
 
-*📷 [oomlout](https://commons.wikimedia.org/wiki/File:Sharp_GP2Y0A21YK_IR_proximity_sensor.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı Mucitek'tir; fotoğraf benzer mühendislik parçasını gösterir.*
+*📷 [oomlout](https://commons.wikimedia.org/wiki/File:Sharp_GP2Y0A21YK_IR_proximity_sensor.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı MuciTech'tir; fotoğraf benzer mühendislik parçasını gösterir.*
 
 ## 🎯 Bu uygulamanın amacı
 
@@ -10,7 +10,7 @@
 
 ## 🧠 Kodu okuyalım
 
-Bu kod **HC-SR04'ün TRIG/ECHO süre ölçümünü kullanmaz**; analog çıkış veren bir sensör veya kart arayüzü gerektirir. `analogRead(A0)` ve `if` ile karar verir. Fotoğraf analog IR mesafe sensörü örneğidir; Mucitek'in tam modülü olmadığı doğrulanmıştır.
+Bu kod **HC-SR04'ün TRIG/ECHO süre ölçümünü kullanmaz**; analog çıkış veren bir sensör veya kart arayüzü gerektirir. `analogRead(A0)` ve `if` ile karar verir. Fotoğraf analog IR mesafe sensörü örneğidir; MuciTech'in tam modülü olmadığı doğrulanmıştır.
 
 > 📌 **Farklı sensörleri karıştırma:** HC-SR04 mesafeyi TRIG/ECHO uçları ve yankı süresinden hesaplar. Bu dersin `.ino` kodu ise **analog A0 değeri** okuyor. Bu yüzden HC-SR04'ün doğrudan bağlanması bu kodla çalışmaz.
 
