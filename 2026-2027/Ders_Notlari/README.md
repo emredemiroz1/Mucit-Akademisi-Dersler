@@ -11,7 +11,7 @@ Merhaba Mucit! 👋 Burada robotunun nasıl çalıştığını öğrenebilir, un
 > [!TIP]
 > 🧠 Önce oku → sonucu tahmin et → kendin dene → gözlemle → nedenini açıkla.
 
-**💡 Bu bölümdeki 5 notun tamamına gerçek parça fotoğrafları ve mühendislik açıklamaları eklendi.** [46 uygulamalı kod kütüphanesi](../Arduino_Kodlari/README.md).
+**💡 Bu bölümdeki 5 notun tamamına gerçek parça fotoğrafları ve mühendislik açıklamaları eklendi.** [48 uygulamalı kod kütüphanesi](../Arduino_Kodlari/README.md).
 
 ## 🗺️ Nereden başlamalıyım?
 
