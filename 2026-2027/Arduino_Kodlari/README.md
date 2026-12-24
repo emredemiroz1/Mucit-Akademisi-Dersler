@@ -6,6 +6,8 @@
 
 *📷 Gerçek LED bağlantıları: [QuodScripsiScripsi, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
+> 🧩 **Sadece mBlock biliyorsan** ev ödevlerin burada: [mBlock ile ev ödevleri](mBlock_Odevleri.md)
+
 ## 🧩 21 konu, 48 Arduino uygulaması
 
 | Ders / fotoğraflı README | Uygulama sayısı |
