@@ -6,6 +6,8 @@ Su akış sensörünün içinde küçük bir çark var. Su geçtikçe çark dön
 
 Sadece öğretmeninin sana verdiği ödevi yap.
 
+> 🧩 **mBlock kullanıyorsan:** ödevlerin [bloklu hâli burada](mBlock/README.md). Aşağıdakiler Arduino IDE içindir.
+
 | Ödev | Ne yapacaksın? | Gereken | Önce bak |
 |---|---|---|---|
 | [**1. Üfleme Ölçer**](Odev/Odev1_Ufleme_Olcer/Odev1_Ufleme_Olcer.ino) | Sensöre üfle, darbeleri say, rekor kır | Kart + akış sensörü | [Darbe Say](Ders/01_Darbe_Say/01_Darbe_Say.ino) |
