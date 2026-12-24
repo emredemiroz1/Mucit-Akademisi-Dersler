@@ -1,7 +1,7 @@
 // BU KOD MUCİT AKADEMİSİ İÇİN EMRE DEMİRÖZ HOCA TARAFINDAN HAZIRLANMIŞTIR.
 // Ders 1 - LED Parlaklik
 // Amac: 11 numarali pine bagli LED'in parlakligini degistirmek.
-// ROBOMER kartta LED'ler 11, 12 ve 13 numarali pinlerdedir.
+// MuciTech kartta LED'ler 11, 12 ve 13 numarali pinlerdedir.
 
 int led11 = 11; // LED 11 numarali pine bagli.
 

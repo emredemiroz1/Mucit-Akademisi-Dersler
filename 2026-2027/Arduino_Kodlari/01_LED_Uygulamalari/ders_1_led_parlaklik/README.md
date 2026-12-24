@@ -18,7 +18,7 @@ LED'in **anot (+)** ve **katot (−)** uçları bulunur. Yarı iletken içinde e
 
 ## 🔌 Kullanılan pinler
 
-Mucitek hazır LED'leri D11, D12 ve D13 üzerindedir. Bu uygulamadaki pinler aşağıdaki koda göre seçilir.
+MuciTech hazır LED'leri D11, D12 ve D13 üzerindedir. Bu uygulamadaki pinler aşağıdaki koda göre seçilir.
 
 ## 💻 Gerçek Arduino kodu
 
@@ -26,7 +26,7 @@ Mucitek hazır LED'leri D11, D12 ve D13 üzerindedir. Bu uygulamadaki pinler aş
 // BU KOD MUCİT AKADEMİSİ İÇİN EMRE DEMİRÖZ HOCA TARAFINDAN HAZIRLANMIŞTIR.
 // Ders 1 - LED Parlaklik
 // Amac: 11 numarali pine bagli LED'in parlakligini degistirmek.
-// ROBOMER kartta LED'ler 11, 12 ve 13 numarali pinlerdedir.
+// MuciTech kartta LED'ler 11, 12 ve 13 numarali pinlerdedir.
 
 int led11 = 11; // LED 11 numarali pine bagli.
 
