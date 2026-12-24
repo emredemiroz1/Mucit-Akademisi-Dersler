@@ -2,7 +2,7 @@
 
 ![Gerçek elektronik parça veya robot: Mblock_arduino.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Mblock_arduino.jpg)
 
-*📷 [Andrea Cirilli](https://commons.wikimedia.org/wiki/File:Mblock_arduino.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı Mucitek'tir; fotoğraf benzer mühendislik parçasını gösterir.*
+*📷 [Andrea Cirilli](https://commons.wikimedia.org/wiki/File:Mblock_arduino.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı MuciTech'tir; fotoğraf benzer mühendislik parçasını gösterir.*
 
 ## 🎯 Bu uygulamanın amacı
 
@@ -21,7 +21,7 @@ Klavye gibi **girdiler** bilgisayarda karara dönüşür; seri haberleşme komut
 ```cpp
 // Ders 7 - Klavyeden LED Kontrol
 // Seri ekrandan gelen harfe gore LED yakar.
-// ROBOMER kartta LED'ler 11, 12 ve 13 numarali pinlerdedir.
+// MuciTech kartta LED'ler 11, 12 ve 13 numarali pinlerdedir.
 
 int led11 = 11;
 int led12 = 12;
