@@ -18,7 +18,7 @@ Buzzer elektriksel sinyali titreşime, titreşimi sese çevirir. **Aktif** buzze
 
 ## 🔌 Kullanılan pinler
 
-Mucitek buzzer kontrol hattı D3'tür.
+MuciTech buzzer kontrol hattı D3'tür.
 
 ## 💻 Gerçek Arduino kodu
 
