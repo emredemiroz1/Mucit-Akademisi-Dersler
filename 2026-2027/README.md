@@ -34,7 +34,7 @@ Bu klasör, yeni dönemde birlikte yazacağımız Arduino ve robotik kodları i�
 > [!IMPORTANT]
 > Ödevlerini yapay zekâya yazdırma. Yazdığın kodu ve çalışma mantığını kendin açıklayabilmelisin.
 
-**🎉 15 ana mühendislik dersi, 36 MuciTech Arduino uygulaması ve 6 ESP32 uygulaması = 42 kod uygulaması!** [Tüm kodları ve örnekleri aç](Arduino_Kodlari/README.md).
+**🎉 15 ana mühendislik dersi, 40 MuciTech Arduino uygulaması ve 6 ESP32 uygulaması = 46 kod uygulaması!** [Tüm kodları ve örnekleri aç](Arduino_Kodlari/README.md).
 
 ## 🧩 Kategoriler
 
