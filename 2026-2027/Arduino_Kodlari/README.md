@@ -1,12 +1,12 @@
-# 🚀 Mucitek ile 2026–2027 Robotik Kodlama
+# 🚀 MuciTech ile 2026–2027 Robotik Kodlama
 
-**Eski adıyla RoboMer**, yeni adıyla **Mucitek** geliştirme kartımızda kod yazarak gerçek mühendislik konularını öğreniyoruz. Her bölümde parça fotoğrafları, iç yapının bilimi, kullanılan gerçek Arduino komutları ve kendi deneyin var.
+**Eski adıyla RoboMer**, yeni adıyla **MuciTech** geliştirme kartımızda kod yazarak gerçek mühendislik konularını öğreniyoruz. Her bölümde parça fotoğrafları, iç yapının bilimi, kullanılan gerçek Arduino komutları ve kendi deneyin var.
 
 ![Gerçek elektronik parçalar: LED anot ve katot](https://commons.wikimedia.org/wiki/Special:FilePath/LED_leads.png)
 
 *📷 Gerçek LED bağlantıları: [QuodScripsiScripsi, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
-## 🧩 14 resimli konu, 27 Arduino uygulaması
+## 🧩 15 konu, 36 Arduino uygulaması
 
 | Ders / fotoğraflı README | Uygulama sayısı |
 |---|---:|
@@ -24,11 +24,12 @@
 | [🏁 Mini sumo ve sınır algılama](12_Mini_Sumo_Robot/README.md) | 1 |
 | [📱 Bluetooth ile uzaktan robot kontrolü](13_Bluetooth_Kontrollu_Robot/README.md) | 1 |
 | [🔬 MQ-2 metal oksit gaz sensörü](14_MQ2_Gaz_Sensoru_Uygulamalari/README.md) | 4 |
+| [🕹️ Arduino ile oyun: buton, anahtar ve kas sinyali (EMG)](15_Arduino_Oyun_ve_EMG/README.md) | 9 |
 | [🚀 ESP32 ile 6 ek proje](ESP32_Projeleri/README.md) | 6 |
 
-**Toplam 33 kod uygulaması!** Her uygulama klasöründe bir `.ino` ve çocuklara yönelik ayrı bir **README.md** bulunur.
+**Toplam 42 kod uygulaması!** Her uygulama klasöründe bir `.ino` ve çocuklara yönelik ayrı bir **README.md** bulunur. 15. konunun 9 uygulaması için tek ortak rehber vardır.
 
-## 🔌 Mucitek (eski RoboMer) pin rehberi
+## 🔌 MuciTech (eski RoboMer) pin rehberi
 
 | Kartın elemanı | Koddaki pin | Bilmem gereken |
 |---|---|---|
@@ -41,11 +42,11 @@
 
 > **Önemli:** Kartımızda anahtar **D2**, buton **D7** pinindedir. Ders notları ve kod örnekleri bu pinleri kullanır.
 
-## 🔘 Mucitek'in pull-up butonu neden basınca 0 gönderir?
+## 🔘 MuciTech'in pull-up butonu neden basınca 0 gönderir?
 
 ![Pull-up ile pull-down butonun gerçek elektrik bağlantı prensipleri](05_Buton_ve_Dijital_Giris/gorseller/pull-up-pull-down.svg)
 
-| Durum | Pull-up (Mucitek D7) | Pull-down (farklı devre) |
+| Durum | Pull-up (MuciTech D7) | Pull-down (farklı devre) |
 |---|---|---|
 | Basılmıyor | **HIGH = 1** | **LOW = 0** |
 | Basılıyor | **LOW = 0** | **HIGH = 1** |
