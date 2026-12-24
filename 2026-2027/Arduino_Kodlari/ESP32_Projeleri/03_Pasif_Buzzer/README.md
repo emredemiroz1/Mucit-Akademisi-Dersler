@@ -2,7 +2,7 @@
 
 ![Gerçek elektronik parça: Buzzer_interior.JPG](https://commons.wikimedia.org/wiki/Special:FilePath/Buzzer_interior.JPG)
 
-*📷 Kaynak: [RIT RAJARSHI](https://commons.wikimedia.org/wiki/File:Buzzer_interior.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikimedia Commons üzerinden gösterilen değiştirilmemiş fotoğraf; fotoğraftaki kart Mucitek değildir.*
+*📷 Kaynak: [RIT RAJARSHI](https://commons.wikimedia.org/wiki/File:Buzzer_interior.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wikimedia Commons üzerinden gösterilen değiştirilmemiş fotoğraf; fotoğraftaki kart MuciTech değildir.*
 
 ## 🎯 Ne yapacağız?
 
