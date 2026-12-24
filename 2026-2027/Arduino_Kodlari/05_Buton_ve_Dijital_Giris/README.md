@@ -27,7 +27,7 @@ Buton küçük bir **anahtardır**: basınca iki bağlantıyı birleştirir, bı
 
 ## 🤯 Biliyor muydun?
 
-🤯 **Floating** giriş, girişi 1'e veya 0'a sabitleyen bağlantı yokken rastgele değişen okumadır. **Debounce** ise buton kontakları basılınca birkaç milisaniyelik sekmeyi filtrelemektir. Mucitek'teki anahtar örnek kodunda **D4**, LED örneklerinde **D13** kullanılır.
+🤯 **Floating** giriş, girişi 1'e veya 0'a sabitleyen bağlantı yokken rastgele değişen okumadır. **Debounce** ise buton kontakları basılınca birkaç milisaniyelik sekmeyi filtrelemektir. Mucitek'teki anahtar örnek kodunda **D2**, LED örneklerinde **D13** kullanılır.
 
 ### 🔧 Gerçek devre şeması: 1 ve 0 nereden geliyor?
 
