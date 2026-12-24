@@ -2,7 +2,7 @@
 
 ![Gerçek elektronik parça veya robot: Minisumo.JPG](https://commons.wikimedia.org/wiki/Special:FilePath/Minisumo.JPG)
 
-*📷 [Xxxva666](https://commons.wikimedia.org/wiki/File:Minisumo.JPG) · [Kamu malı](https://creativecommons.org/publicdomain/mark/1.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı Mucitek'tir; fotoğraf benzer mühendislik parçasını gösterir.*
+*📷 [Xxxva666](https://commons.wikimedia.org/wiki/File:Minisumo.JPG) · [Kamu malı](https://creativecommons.org/publicdomain/mark/1.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı MuciTech'tir; fotoğraf benzer mühendislik parçasını gösterir.*
 
 ## 🎯 Bu uygulamanın amacı
 
