@@ -6,7 +6,7 @@
 
 *📷 Gerçek LED bağlantıları: [QuodScripsiScripsi, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
-## 🧩 16 konu, 42 Arduino uygulaması
+## 🧩 18 konu, 44 Arduino uygulaması
 
 | Ders / fotoğraflı README | Uygulama sayısı |
 |---|---:|
@@ -26,9 +26,11 @@
 | [🔬 MQ-2 metal oksit gaz sensörü](14_MQ2_Gaz_Sensoru_Uygulamalari/README.md) | 4 |
 | [🕹️ Arduino ile oyun: buton, anahtar ve kas sinyali (EMG)](15_Arduino_Oyun_ve_EMG/README.md) · [🏠 ev ödevleri](15_Arduino_Oyun_ve_EMG/Odev/README.md) | 15 |
 | [🧊 Processing ile 3B oyun: 6 ders örneği, 1 oyun, 4 ev ödevi](16_Processing_3B_Oyun/README.md) | Bilgisayarda |
+| [💧 Su ölçme: akış sensörü, 3 ev ödevi](17_Su_Olcme/README.md) | 1 |
+| [💡 Işık ve refleks: fototransistör, 2 ev ödevi](18_Isik_ve_Refleks/README.md) | 1 |
 | [🚀 ESP32 ile 6 ek proje](ESP32_Projeleri/README.md) | 6 |
 
-**Toplam 48 kod uygulaması!** Her uygulama klasöründe bir `.ino` ve çocuklara yönelik ayrı bir **README.md** bulunur. 15. konunun 15 uygulaması için ortak rehber vardır, yarım bırakılmış ev ödevleri sayıya katılmadı. 16. konunun Processing dosyaları (`.pde`) bilgisayarda çalıştığı için bu sayıya katılmadı.
+**Toplam 50 kod uygulaması!** Her uygulama klasöründe bir `.ino` ve çocuklara yönelik ayrı bir **README.md** bulunur. 15, 17 ve 18. konularda uygulamalar için ortak rehber vardır, yarım bırakılmış ev ödevleri sayıya katılmadı. 16. konunun Processing dosyaları (`.pde`) bilgisayarda çalıştığı için bu sayıya katılmadı.
 
 ## 🔌 MuciTech (eski RoboMer) pin rehberi
 
