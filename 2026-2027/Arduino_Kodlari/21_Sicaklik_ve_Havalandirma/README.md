@@ -6,6 +6,8 @@ Pencereyi açınca oda havalanır ama soğur da. DHT sensörü **sıcaklığı**
 
 Sadece öğretmeninin sana verdiği ödevi yap.
 
+> 🧩 **mBlock kullanıyorsan:** ödevlerin [bloklu hâli burada](mBlock/README.md). Aşağıdakiler Arduino IDE içindir.
+
 | Ödev | Ne yapacaksın? | Gereken | Önce bak |
 |---|---|---|---|
 | [**1. Oda Dedektifi**](Odev/Odev1_Oda_Dedektifi/Odev1_Oda_Dedektifi.ino) | Evde 3 ayrı yerin sıcaklığını ölç | Kart + DHT sensörü | [Sıcaklık Oku](Ders/01_Sicaklik_Oku/01_Sicaklik_Oku.ino) |
