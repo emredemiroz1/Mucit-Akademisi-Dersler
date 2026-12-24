@@ -2,7 +2,7 @@
 
 ![Gerçek elektronik parça: LED_leads.png](https://commons.wikimedia.org/wiki/Special:FilePath/LED_leads.png)
 
-*📷 Kaynak: [QuodScripsiScripsi](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Wikimedia Commons üzerinden gösterilen değiştirilmemiş fotoğraf; fotoğraftaki kart Mucitek değildir.*
+*📷 Kaynak: [QuodScripsiScripsi](https://commons.wikimedia.org/wiki/File:LED_leads.png) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Wikimedia Commons üzerinden gösterilen değiştirilmemiş fotoğraf; fotoğraftaki kart MuciTech değildir.*
 
 ## 🎯 Ne yapacağız?
 
