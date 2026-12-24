@@ -6,6 +6,8 @@ Fototransistör, ışığı gören küçük bir parçadır. Kart onunla ışığ
 
 Sadece öğretmeninin sana verdiği ödevi yap.
 
+> 🧩 **mBlock kullanıyorsan:** ödevlerin [bloklu hâli burada](mBlock/README.md). Aşağıdakiler Arduino IDE içindir.
+
 | Ödev | Ne yapacaksın? | Gereken | Önce bak |
 |---|---|---|---|
 | [**1. Işık Avcısı**](Odev/Odev1_Isik_Avcisi/Odev1_Isik_Avcisi.ino) | Işık kesilince yakala ve say | Kart + derste kurduğumuz ışık devresi | [Işık Oku](Ders/01_Isik_Oku/01_Isik_Oku.ino) |
