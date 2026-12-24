@@ -34,7 +34,7 @@ Bu klasör, yeni dönemde birlikte yazacağımız Arduino ve robotik kodları i�
 > [!IMPORTANT]
 > Ödevlerini yapay zekâya yazdırma. Yazdığın kodu ve çalışma mantığını kendin açıklayabilmelisin.
 
-**🎉 16 ana mühendislik dersi, 40 MuciTech Arduino uygulaması ve 6 ESP32 uygulaması = 46 kod uygulaması!** [Tüm kodları ve örnekleri aç](Arduino_Kodlari/README.md).
+**🎉 16 ana mühendislik dersi, 42 MuciTech Arduino uygulaması ve 6 ESP32 uygulaması = 48 kod uygulaması!** [Tüm kodları ve örnekleri aç](Arduino_Kodlari/README.md).
 
 ## 🧩 Kategoriler
 
@@ -54,7 +54,7 @@ Kodlar kitaptaki uygulama sırasına ve derste ilerleyeceğimiz konulara göre a
 12. 🏁 [12 Mini Sumo Robot](Arduino_Kodlari/12_Mini_Sumo_Robot/README.md)
 13. 📱 [13 Bluetooth Kontrollu Robot](Arduino_Kodlari/13_Bluetooth_Kontrollu_Robot/README.md)
 14. 🔎 [14 MQ-2 Gaz Sensörü Uygulamaları](Arduino_Kodlari/14_MQ2_Gaz_Sensoru_Uygulamalari/README.md)
-15. 🕹️ [15 Arduino Oyun ve EMG](Arduino_Kodlari/15_Arduino_Oyun_ve_EMG/README.md)
+15. 🕹️ [15 Arduino Oyun ve EMG](Arduino_Kodlari/15_Arduino_Oyun_ve_EMG/README.md) · [🏠 Ev ödevleri](Arduino_Kodlari/15_Arduino_Oyun_ve_EMG/Odev/README.md)
 16. 🧊 [16 Processing ile 3B Oyun](Arduino_Kodlari/16_Processing_3B_Oyun/README.md) · [📝 Ev ödevleri](Arduino_Kodlari/16_Processing_3B_Oyun/Odev/README.md)
 
 [🚀 ESP32 projelerinin gerçek kart, LED, buzzer ve servo fotoğraflı rehberi](Arduino_Kodlari/ESP32_Projeleri/README.md)
