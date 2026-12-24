@@ -8,6 +8,8 @@ Butondan başlayıp kasımızla oynanan bir oyuna varıyoruz. Ortaokul seviyesi,
 | 📖 [**Ders örnekleri**](Ders) | Derste yaptığımız oyunlar, tam kod |
 | 💪 [**Kasla oyun (EMG)**](EMG/README.md) | Sadece derste, öğretmenle |
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## Karttaki parçalar (MuciTech / Arduino Nano)
 
 | Pin | Parça | Ne işe yarar? |

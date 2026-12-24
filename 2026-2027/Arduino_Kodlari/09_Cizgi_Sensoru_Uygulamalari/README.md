@@ -38,6 +38,8 @@ Verici LED görünmeyen kızılötesi ışık gönderir; alıcı yüzeyden geri 
 
 Sensörü beyaz kâğıt, siyah bant ve parlak folyoya tut. Giriş değerlerini kaydet. Beyaz-siyah eşik değeri nasıl belirlenir?
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Bu bölümdeki uygulama kodları
 
 - 🔧 [ders 9 cizgi sensoru okuma](ders_9_cizgi_sensoru_okuma/ders_9_cizgi_sensoru_okuma.ino) — [örnek açıklaması](ders_9_cizgi_sensoru_okuma/README.md)

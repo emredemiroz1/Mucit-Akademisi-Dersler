@@ -36,7 +36,7 @@ Bu klasör, yeni dönemde birlikte yazacağımız Arduino ve robotik kodları i�
 
 **🎉 21 ana mühendislik dersi, 48 MuciTech Arduino uygulaması ve 6 ESP32 uygulaması = 54 kod uygulaması!** [Tüm kodları ve örnekleri aç](Arduino_Kodlari/README.md).
 
-🧩 **Sadece mBlock biliyorsan** ev ödevlerin burada: [mBlock ile ev ödevleri](Arduino_Kodlari/mBlock_Odevleri.md)
+🧩 **mBlock kullanıyorsan:** [derslerin bloklu hâli](Arduino_Kodlari/mBlock_Dersleri.md) · [ev ödevleri](Arduino_Kodlari/mBlock_Odevleri.md)
 
 ## 🧩 Kategoriler
 

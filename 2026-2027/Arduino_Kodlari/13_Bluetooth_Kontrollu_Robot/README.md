@@ -40,6 +40,8 @@ Gerçek eşleştirme ve baud hızı **koda göre değişebilir**; tablo örnek a
 
 Telefonla bir komut gönderip Arduino'nun Seri Monitör'ünde hangi karakterin geldiğini incele. Komut gelmezse robot nasıl güvenli durabilir?
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/Dersler.md).
+
 ## 📁 Bu bölümdeki uygulama kodları
 
 - 🔧 [ders 13 bluetooth robot kontrol](ders_13_bluetooth_robot_kontrol/ders_13_bluetooth_robot_kontrol.ino) — [örnek açıklaması](ders_13_bluetooth_robot_kontrol/README.md)

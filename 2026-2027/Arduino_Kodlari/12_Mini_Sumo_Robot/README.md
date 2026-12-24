@@ -36,6 +36,8 @@ Robotun mantığı basit bir oyun gibi düşünülebilir: Önce rakibi ara; raki
 
 Üç kutulu bir akış şeması tasarla: **ARA → SALDIR → SINIRDAN KAÇ**. Sensör bilgilerine göre hangi oka gidileceğini göster.
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Bu bölümdeki uygulama kodları
 
 - 🔧 [ders 12 mini sumo baslangic](ders_12_mini_sumo_baslangic/ders_12_mini_sumo_baslangic.ino) — [örnek açıklaması](ders_12_mini_sumo_baslangic/README.md)

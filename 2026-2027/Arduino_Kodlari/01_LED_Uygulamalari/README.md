@@ -40,6 +40,8 @@ Bu değerler **besleme gerilimi** değil, LED'in üzerinde oluşan **ileri yön 
 
 D11, D12, D13 LED'lerini sırayla yak. Sonra bekleme süresini 1000 ms'den 200 ms'ye düşür. Hangisi yanıp sönüyor gibi, hangisi sürekli yanıyor gibi görünüyor? PWM destekli **D11** ile parlaklığı değiştir.
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Bu bölümdeki uygulamalar
 
 - 🧪 **ders 1 led hizli yavas** — [ders açıklaması](ders_1_led_hizli_yavas/README.md) · [Arduino kodu](ders_1_led_hizli_yavas/ders_1_led_hizli_yavas.ino)

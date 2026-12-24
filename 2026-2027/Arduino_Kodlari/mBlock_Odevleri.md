@@ -2,6 +2,8 @@
 
 Arduino IDE bilmiyorsan sorun değil. Buradaki ödevler **bloklarla** yapılır. Her programın yarısı hazır, eksik yerleri sen tamamlarsın.
 
+📚 Ders örneklerinin bloklu hâli: [mBlock ile dersler](mBlock_Dersleri.md)
+
 ## 📋 Ödevler
 
 Sadece öğretmeninin sana verdiği ödevi yap.

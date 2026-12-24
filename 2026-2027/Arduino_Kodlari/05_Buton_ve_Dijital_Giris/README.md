@@ -48,6 +48,8 @@ if (digitalRead(7) == LOW) {
 
 D7 butonuna basmadan `digitalRead(7)` sonucunu tahmin et, sonra basınca tahminini test et. Basılıyken LED yanıyorsa kodun neden `LOW` kontrolü yaptığını anlat.
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Bu bölümdeki uygulamalar
 
 - 🧪 **ders 5 anahtar led kontrol** — [ders açıklaması](ders_5_anahtar_led_kontrol/README.md) · [Arduino kodu](ders_5_anahtar_led_kontrol/ders_5_anahtar_led_kontrol.ino)

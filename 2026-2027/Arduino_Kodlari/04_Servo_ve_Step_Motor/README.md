@@ -38,6 +38,8 @@ Standart konum servosu içinde DC motor, dişli, kontrol kartı ve çoğunlukla 
 
 Standart servoya 0°, 90°, 180° komutlarını sırayla gönder (servo modelinin gerçek hareket aralığını aşma). Step motor 200 adım/tur ise 50 adım kaç derecedir?
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Bu bölümdeki uygulamalar
 
 - 🧪 **ders 4 servo acilari** — [ders açıklaması](ders_4_servo_acilari/README.md) · [Arduino kodu](ders_4_servo_acilari/ders_4_servo_acilari.ino)

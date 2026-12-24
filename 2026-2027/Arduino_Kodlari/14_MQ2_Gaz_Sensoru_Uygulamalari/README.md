@@ -35,6 +35,8 @@ Gaz ortamı değiştikçe algılayıcı malzemenin elektriksel **direnci değiş
 
 İyi havalandırılan güvenli ortamda sensörün ısınma süresince sayısal okumalarını kaydet. Bir sensörün 'yüksek değer' üretmesi neden otomatik olarak 'kesin gaz türü' anlamına gelmez?
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Bu bölümdeki uygulama kodları
 
 - 🔧 [ders 14 01 led testi](ders_14_01_led_testi/ders_14_01_led_testi.ino) — [örnek açıklaması](ders_14_01_led_testi/README.md)

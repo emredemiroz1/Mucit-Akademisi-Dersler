@@ -36,6 +36,8 @@ Robotun sol ve sağ tekerlekleri ayrı ayrı dönebiliyorsa **diferansiyel sür�
 
 Bir kare çiz ve robotu dört köşe boyunca dolaştıracak ileri-dön-ileri algoritmasını oluştur. Motorların biri diğerinden hızlı dönerse yol nasıl değişir?
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Bu bölümdeki uygulama kodları
 
 - 🔧 [ders 8 temel robot hareketleri](ders_8_temel_robot_hareketleri/ders_8_temel_robot_hareketleri.ino) — [örnek açıklaması](ders_8_temel_robot_hareketleri/README.md)

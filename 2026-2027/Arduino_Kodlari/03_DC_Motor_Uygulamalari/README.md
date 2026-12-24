@@ -34,6 +34,8 @@ Bobinden akım geçince manyetik alan oluşur. Bu alan mıknatısların alanıyl
 
 Önce yavaş PWM, sonra yüksek PWM kullan. Robot havadayken yön değiştir; tekerleğin hangi yönde döndüğünü ve nedenini anlat.
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Bu bölümdeki uygulamalar
 
 - 🧪 **ders 3 motor hiz kontrol** — [ders açıklaması](ders_3_motor_hiz_kontrol/README.md) · [Arduino kodu](ders_3_motor_hiz_kontrol/ders_3_motor_hiz_kontrol.ino)

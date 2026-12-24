@@ -37,6 +37,8 @@ Buzzer, elektrik sinyalini mekanik **titreşime**, titreşimi de duyduğumuz **s
 
 Pasif buzzerda 262, 330 ve 392 Hz ile Do–Mi–Sol dene. `tone()` ile `delay()` arasındaki farkı gözle. Neden 523 Hz sesi 262 Hz'den daha ince?
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Bu bölümdeki uygulamalar
 
 - 🧪 **ders 2 buzzer melodi** — [ders açıklaması](ders_2_buzzer_melodi/README.md) · [Arduino kodu](ders_2_buzzer_melodi/ders_2_buzzer_melodi.ino)

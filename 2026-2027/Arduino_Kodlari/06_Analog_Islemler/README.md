@@ -34,6 +34,8 @@ ADC (**analog-dijital dönüştürücü**) girişteki gerilimi sayıya çevirir.
 
 Potansiyometreyi en sola, ortaya ve en sağa çevir. `analogRead()` değerlerini karşılaştır. Ortada neden yaklaşık yarı değeri görürsün?
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Bu bölümdeki uygulamalar
 
 - 🧪 **ders 6 pot led parlaklik** — [ders açıklaması](ders_6_pot_led_parlaklik/README.md) · [Arduino kodu](ders_6_pot_led_parlaklik/ders_6_pot_led_parlaklik.ino)

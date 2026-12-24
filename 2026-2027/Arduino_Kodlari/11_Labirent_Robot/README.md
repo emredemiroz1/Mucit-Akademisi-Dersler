@@ -38,6 +38,8 @@ Labirent çözen robotun sihri **algılama, karar verme ve hareketi tekrar etme*
 
 Kâğıda bir labirent çiz. Sağ duvar takibinin hata yapabileceği, ortasında bağımsız bir ada olan örneği çizebilir misin?
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Bu bölümdeki uygulama kodları
 
 - 🔧 [ders 11 sag duvar takip](ders_11_sag_duvar_takip/ders_11_sag_duvar_takip.ino) — [örnek açıklaması](ders_11_sag_duvar_takip/README.md)

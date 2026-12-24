@@ -6,6 +6,8 @@ Bu derste ekranda **3 boyutlu** şekiller çizip kendi oyunumuzu yapıyoruz.
 
 ![Kas Koşusu oyunu](Ornek_Goruntu.png)
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## Processing nedir?
 
 Arduino IDE'ye çok benzeyen, ücretsiz bir programlama ortamı. Kod bu kez kartta değil, **bilgisayarda** çalışır.

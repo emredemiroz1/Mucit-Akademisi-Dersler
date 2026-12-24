@@ -44,6 +44,8 @@ Ultrasonik sensör **TRIG** ile ses gönderir, **ECHO** süresinden mesafeyi hes
 
 Sensöre bir nesneyi yaklaştırırken A0 değerinin nasıl değiştiğini ölç. Okumaları tabloya yazıp 300 eşiğinin uygunluğunu değerlendir. Testi robotun tekerlekleri havadayken başlat.
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Uygulama
 
 - [📘 Engelden kaçan robotun fotoğraflı README'si](ders_10_engelden_kacan_robot/README.md)

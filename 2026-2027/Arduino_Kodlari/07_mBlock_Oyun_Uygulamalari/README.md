@@ -33,6 +33,8 @@ Bilgisayarda çalışan mBlock projesi seri bağlantıyla karta komut gönderebi
 
 Bir tuşla LED yakıp başka tuşla söndür. Ardından mBlock bağlantısı koparsa devrede ne olduğunu gözlemle.
 
+> 🧩 **mBlock kullanıyorsan:** bu dersin [bloklu hâli burada](mBlock/README.md).
+
 ## 📁 Bu bölümdeki uygulamalar
 
 - 🧪 **ders 7 klavyeden led kontrol** — [ders açıklaması](ders_7_klavyeden_led_kontrol/README.md) · [Arduino kodu](ders_7_klavyeden_led_kontrol/ders_7_klavyeden_led_kontrol.ino)
