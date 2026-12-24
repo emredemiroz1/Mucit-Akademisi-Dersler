@@ -6,6 +6,8 @@ MPU-6050, telefonunun ekranını çeviren sensörün benzeridir. Ne kadar eğild
 
 Sadece öğretmeninin sana verdiği ödevi yap.
 
+> 🧩 **mBlock kullanıyorsan:** ödevlerin [bloklu hâli burada](mBlock/README.md). Aşağıdakiler Arduino IDE içindir.
+
 | Ödev | Ne yapacaksın? | Gereken | Önce bak |
 |---|---|---|---|
 | [**1. Açı Avcısı**](Odev/Odev1_Aci_Avcisi/Odev1_Aci_Avcisi.ino) | Karton kapağın açısını ölç | Kart + MPU-6050 | [Eğim Oku](Ders/01_Egim_Oku/01_Egim_Oku.ino) |
