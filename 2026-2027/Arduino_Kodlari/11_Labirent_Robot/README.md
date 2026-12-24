@@ -8,9 +8,9 @@
 
 *📷 Labirent çözme stratejilerinin karşılaştırılması. Kaynak: [Randomperson321](https://commons.wikimedia.org/wiki/File:Pledge_Algorithm.png) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Görsel değiştirilmeden Commons üzerinden gösteriliyor.*
 
-![Gerçek mobil robot örneği (temsili; Mucitek değil)](https://commons.wikimedia.org/wiki/Special:FilePath/Line_follower.jpg)
+![Gerçek mobil robot örneği (temsili; MuciTech değil)](https://commons.wikimedia.org/wiki/Special:FilePath/Line_follower.jpg)
 
-*📷 Gerçek mobil robot örneği (temsili; Mucitek değil). Kaynak: [Marcmccomb](https://commons.wikimedia.org/wiki/File:Line_follower.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Görsel değiştirilmeden Commons üzerinden gösteriliyor.*
+*📷 Gerçek mobil robot örneği (temsili; MuciTech değil). Kaynak: [Marcmccomb](https://commons.wikimedia.org/wiki/File:Line_follower.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Görsel değiştirilmeden Commons üzerinden gösteriliyor.*
 
 ## 🧒 Meraklı Mucit: Ne işe yarar?
 
