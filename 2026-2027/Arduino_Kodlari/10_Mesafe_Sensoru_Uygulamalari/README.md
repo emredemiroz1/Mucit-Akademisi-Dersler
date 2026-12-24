@@ -6,13 +6,13 @@
 
 ![Sharp tipi analog kızılötesi mesafe sensörü örneği](https://commons.wikimedia.org/wiki/Special:FilePath/Sharp%20GP2Y0A21YK%20IR%20proximity%20sensor.jpg)
 
-*📷 Analog kızılötesi sensör **örneği**; Mucitek'teki fiziksel sensörün birebir modeli doğrulanmadı. [oomlout, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sharp_GP2Y0A21YK_IR_proximity_sensor.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+*📷 Analog kızılötesi sensör **örneği**; MuciTech'teki fiziksel sensörün birebir modeli doğrulanmadı. [oomlout, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sharp_GP2Y0A21YK_IR_proximity_sensor.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ## 🧒 Meraklı Mucit: Bir robot nasıl engel görür?
 
 Mesafe sensörleri görünmeyen kızılötesi ışık veya ultrasonik ses dalgaları kullanabilir. Fakat her sensörün **elektronik bağlantısı ve Arduino kodu** farklıdır.
 
-Bu dersin gerçek Arduino kodu **A0 analog girişinden** bir değer okur. **HC-SR04 TRIG/ECHO sensörü kullanmaz.** Bu yüzden örnek için analog çıkışlı sensör veya Mucitek'in buna uygun arayüzü gerekir. Tam sensör modeli mevcut koddan belirlenemez.
+Bu dersin gerçek Arduino kodu **A0 analog girişinden** bir değer okur. **HC-SR04 TRIG/ECHO sensörü kullanmaz.** Bu yüzden örnek için analog çıkışlı sensör veya MuciTech'in buna uygun arayüzü gerekir. Tam sensör modeli mevcut koddan belirlenemez.
 
 ## 🔬 Analog okumadaki mühendislik
 
