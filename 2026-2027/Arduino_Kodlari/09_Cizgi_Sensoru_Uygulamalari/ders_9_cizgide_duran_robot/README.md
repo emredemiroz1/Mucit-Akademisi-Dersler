@@ -2,7 +2,7 @@
 
 ![Gerçek elektronik parça veya robot: QTR-8RC Reflectance Sensor Array.JPG](https://commons.wikimedia.org/wiki/Special:FilePath/QTR-8RC%20Reflectance%20Sensor%20Array.JPG)
 
-*📷 [Will King2013](https://commons.wikimedia.org/wiki/File:QTR-8RC_Reflectance_Sensor_Array.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı Mucitek'tir; fotoğraf benzer mühendislik parçasını gösterir.*
+*📷 [Will King2013](https://commons.wikimedia.org/wiki/File:QTR-8RC_Reflectance_Sensor_Array.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Wikimedia Commons'tan gömülü orijinal görsel. Dersin kartı MuciTech'tir; fotoğraf benzer mühendislik parçasını gösterir.*
 
 ## 🎯 Bu uygulamanın amacı
 
