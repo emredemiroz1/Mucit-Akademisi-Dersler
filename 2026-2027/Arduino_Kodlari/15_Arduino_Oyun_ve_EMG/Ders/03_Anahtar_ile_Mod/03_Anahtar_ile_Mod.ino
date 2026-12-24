@@ -11,7 +11,7 @@
   GÖREV: Zor modda D13 yerine D11 yansın.
 */
 
-const int ANAHTAR = 2;    // Örnek 1'de anahtar D4 çıktıysa buraya 4 yaz
+const int ANAHTAR = 2;
 const int BUTON   = 7;
 const int LED     = 13;
 
