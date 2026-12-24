@@ -34,7 +34,7 @@ Bu klasör, yeni dönemde birlikte yazacağımız Arduino ve robotik kodları i�
 > [!IMPORTANT]
 > Ödevlerini yapay zekâya yazdırma. Yazdığın kodu ve çalışma mantığını kendin açıklayabilmelisin.
 
-**🎉 18 ana mühendislik dersi, 44 MuciTech Arduino uygulaması ve 6 ESP32 uygulaması = 50 kod uygulaması!** [Tüm kodları ve örnekleri aç](Arduino_Kodlari/README.md).
+**🎉 19 ana mühendislik dersi, 45 MuciTech Arduino uygulaması ve 6 ESP32 uygulaması = 51 kod uygulaması!** [Tüm kodları ve örnekleri aç](Arduino_Kodlari/README.md).
 
 ## 🧩 Kategoriler
 
@@ -58,6 +58,7 @@ Kodlar kitaptaki uygulama sırasına ve derste ilerleyeceğimiz konulara göre a
 16. 🧊 [16 Processing ile 3B Oyun](Arduino_Kodlari/16_Processing_3B_Oyun/README.md) · [📝 Ev ödevleri](Arduino_Kodlari/16_Processing_3B_Oyun/Odev/README.md)
 17. 💧 [17 Su Ölçme ve ev ödevleri](Arduino_Kodlari/17_Su_Olcme/README.md)
 18. 💡 [18 Işık ve Refleks ve ev ödevleri](Arduino_Kodlari/18_Isik_ve_Refleks/README.md)
+19. 🎛️ [19 Potansiyometre ve Uyarı ve ev ödevleri](Arduino_Kodlari/19_Potansiyometre_ve_Uyari/README.md)
 
 [🚀 ESP32 projelerinin gerçek kart, LED, buzzer ve servo fotoğraflı rehberi](Arduino_Kodlari/ESP32_Projeleri/README.md)
 
